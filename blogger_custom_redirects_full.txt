@@ -1,0 +1,208 @@
+BLOGGER CUSTOM REDIRECTS - FULL LIST
+Total: 68 redirects
+Settings → Errors and redirects → Custom redirects (check "Permanent")
+
+01. FROM: /2026/04/energy-and-utilities-cloud-accredited_01476408508.html
+    TO:   /2026/04/energy-and-utilities-cloud-accredited.html
+
+02. FROM: /2026/04/salesforce-mulesoft-developer-ii_01177450966.html
+    TO:   /2026/04/salesforce-mulesoft-developer-ii.html
+
+03. FROM: /2026/04/salesforce-certified-nonprofit-success_0331284596.html
+    TO:   /2026/04/salesforce-certified-nonprofit-success.html
+
+04. FROM: /2026/04/salesforce-slack-consultant_01638536170.html
+    TO:   /2026/04/salesforce-slack-consultant.html
+
+05. FROM: /2026/04/salesforce-platform-app-builder_02133027066.html
+    TO:   /2026/04/salesforce-platform-app-builder.html
+
+06. FROM: /2026/04/salesforce-mulesoft-hyperautomation_01474895770.html
+    TO:   /2026/04/salesforce-mulesoft-hyperautomation.html
+
+07. FROM: /2026/04/salesforce-marketing-cloud-developer_01074124292.html
+    TO:   /2026/04/salesforce-marketing-cloud-developer.html
+
+08. FROM: /2026/04/salesforce-advanced-administrator_01629987434.html
+    TO:   /2026/04/salesforce-advanced-administrator.html
+
+09. FROM: /2026/04/salesforce-certified-industries-cpq_01575642630.html
+    TO:   /2026/04/salesforce-certified-industries-cpq.html
+
+10. FROM: /2026/04/salesforce-administrator-certification_01497251454.html
+    TO:   /2026/04/salesforce-administrator-certification.html
+
+11. FROM: /2026/04/salesforce-architect-certification_0336289348.html
+    TO:   /2026/04/salesforce-architect-certification.html
+
+12. FROM: /2026/04/salesforce-certification-prerequisites_0399751587.html
+    TO:   /2026/04/salesforce-certification-prerequisites.html
+
+13. FROM: /2026/04/b2b-commerce-for-administrators_01476127676.html
+    TO:   /2026/04/b2b-commerce-for-administrators.html
+
+14. FROM: /2026/04/salesforce-marketing-cloud-account_01104643211.html
+    TO:   /2026/04/salesforce-marketing-cloud-account.html
+
+15. FROM: /2026/04/salesforce-certified-omnistudio_01525686684.html
+    TO:   /2026/04/salesforce-certified-omnistudio.html
+
+16. FROM: /2026/04/salesforce-javascript-developer-i_02103725146.html
+    TO:   /2026/04/salesforce-javascript-developer-i.html
+
+17. FROM: /2026/04/salesforce-marketing-cloud-engagement_01395526628.html
+    TO:   /2026/04/salesforce-marketing-cloud-engagement.html
+
+18. FROM: /2026/04/platform-app-builder-certification-exam_0214125437.html
+    TO:   /2026/04/platform-app-builder-certification-exam.html
+
+19. FROM: /2026/04/cpq-specialist-certification-exam-guide_0473566662.html
+    TO:   /2026/04/cpq-specialist-certification-exam-guide.html
+
+20. FROM: /2026/04/salesforce-consumer-goods-cloud-trade_01197040933.html
+    TO:   /2026/04/salesforce-consumer-goods-cloud-trade.html
+
+21. FROM: /2026/04/salesforce-certified-business-analyst_01275905237.html
+    TO:   /2026/04/salesforce-certified-business-analyst.html
+
+22. FROM: /2026/04/salesforce-heroku-developer-accredited_01081462593.html
+    TO:   /2026/04/salesforce-heroku-developer-accredited.html
+
+23. FROM: /2026/04/cpq-and-billing-consultant-accredited_0708491271.html
+    TO:   /2026/04/cpq-and-billing-consultant-accredited.html
+
+24. FROM: /2026/04/marketing-cloud-personalization_0208423528.html
+    TO:   /2026/04/marketing-cloud-personalization.html
+
+25. FROM: /2026/04/salesforce-omnistudio-developer_02048289559.html
+    TO:   /2026/04/salesforce-omnistudio-developer.html
+
+26. FROM: /2026/04/order-management-administrator_01621451644.html
+    TO:   /2026/04/order-management-administrator.html
+
+27. FROM: /2026/04/salesforce-heroku-architect_0500037439.html
+    TO:   /2026/04/salesforce-heroku-architect.html
+
+28. FROM: /2026/04/marketing-cloud-engagement-consultant_098040052.html
+    TO:   /2026/04/marketing-cloud-engagement-consultant.html
+
+29. FROM: /2026/04/salesforce-consumer-goods-cloud_01603452260.html
+    TO:   /2026/04/salesforce-consumer-goods-cloud.html
+
+30. FROM: /2026/04/net-zero-cloud-accredited-professional_01254996547.html
+    TO:   /2026/04/net-zero-cloud-accredited-professional.html
+
+31. FROM: /2026/04/salesforce-identity-access-management_0357065443.html
+    TO:   /2026/04/salesforce-identity-access-management.html
+
+32. FROM: /2026/04/ai-specialist-certification-exam-guide_01791385664.html
+    TO:   /2026/04/ai-specialist-certification-exam-guide.html
+
+33. FROM: /2026/04/sales-cloud-vs-service-cloud-consultant_01866809069.html
+    TO:   /2026/04/sales-cloud-vs-service-cloud-consultant.html
+
+34. FROM: /2026/04/b2b-commerce-for-developers-accredited_0317803617.html
+    TO:   /2026/04/b2b-commerce-for-developers-accredited.html
+
+35. FROM: /2026/04/advanced-field-service-accredited_01067002324.html
+    TO:   /2026/04/advanced-field-service-accredited.html
+
+36. FROM: /2026/04/financial-services-cloud-accredited_0512242205.html
+    TO:   /2026/04/financial-services-cloud-accredited.html
+
+37. FROM: /2026/04/advanced-salesforce-certifications_01335398493.html
+    TO:   /2026/04/advanced-salesforce-certifications.html
+
+38. FROM: /2026/04/salesforce-agentforce-specialist_05533702.html
+    TO:   /2026/04/salesforce-agentforce-specialist.html
+
+39. FROM: /2026/04/free-salesforce-certifications-2025-no_01293892034.html
+    TO:   /2026/04/free-salesforce-certifications-2025-no.html
+
+40. FROM: /2026/04/salesforce-architect-certifications_0538886803.html
+    TO:   /2026/04/salesforce-architect-certifications.html
+
+41. FROM: /2026/04/salesforce-certified-nonprofit-cloud_01920026483.html
+    TO:   /2026/04/salesforce-certified-nonprofit-cloud.html
+
+42. FROM: /2026/04/mulesoft-integration-foundations_01419128697.html
+    TO:   /2026/04/mulesoft-integration-foundations.html
+
+43. FROM: /2026/04/salesforce-certified-account-engagement_0100808454.html
+    TO:   /2026/04/salesforce-certified-account-engagement.html
+
+44. FROM: /2026/04/salesforce-integration-architect_01781928865.html
+    TO:   /2026/04/salesforce-integration-architect.html
+
+45. FROM: /2026/04/order-management-developer-accredited_01289342131.html
+    TO:   /2026/04/order-management-developer-accredited.html
+
+46. FROM: /2026/04/salesforce-consultant-certifications_01080782964.html
+    TO:   /2026/04/salesforce-consultant-certifications.html
+
+47. FROM: /2026/04/salesforce-ai-associate-certification_01934050335.html
+    TO:   /2026/04/salesforce-ai-associate-certification.html
+
+48. FROM: /2026/04/salesforce-certified-crm-analytics-and_01373422761.html
+    TO:   /2026/04/salesforce-certified-crm-analytics-and.html
+
+49. FROM: /2026/04/salesforce-strategy-business-analyst_0848133624.html
+    TO:   /2026/04/salesforce-strategy-business-analyst.html
+
+50. FROM: /2026/04/salesforce-specialized-cloud_01031262748.html
+    TO:   /2026/04/salesforce-specialized-cloud.html
+
+51. FROM: /2026/04/salesforce-ux-designer-certification_01540636108.html
+    TO:   /2026/04/salesforce-ux-designer-certification_02069968005.html
+
+52. FROM: /2026/04/salesforce-marketing-cloud-engagement_0414434787.html
+    TO:   /2026/04/salesforce-marketing-cloud-engagement.html
+
+53. FROM: /2026/04/salesforce-administrator-certifications_0819872810.html
+    TO:   /2026/04/salesforce-administrator-certifications.html
+
+54. FROM: /2026/04/salesforce-business-analyst_0388262076.html
+    TO:   /2026/04/salesforce-business-analyst_0442521702.html
+
+55. FROM: /2026/04/salesforce-javascript-developer-i_01792884731.html
+    TO:   /2026/04/salesforce-javascript-developer-i.html
+
+56. FROM: /2026/04/salesforce-developer-certifications_01444985933.html
+    TO:   /2026/04/salesforce-developer-certifications.html
+
+57. FROM: /p/salesforce-certification-failed-retake_0619880221.html
+    TO:   /p/salesforce-certification-failed-retake_0289124627.html
+
+58. FROM: /p/how-long-does-it-take-to-get-salesforce_01460830773.html
+    TO:   /p/how-long-does-it-take-to-get-salesforce_0919322912.html
+
+59. FROM: /p/which-salesforce-certification-should-i_02073277306.html
+    TO:   /p/which-salesforce-certification-should-i_0219350101.html
+
+60. FROM: /2025/11/marketing-cloud-administrator.html
+    TO:   /2026/04/marketing-cloud-administrator.html
+
+61. FROM: /2025/11/ai-specialist-certification-2025.html
+    TO:   /2026/04/ai-specialist-certification-exam-guide.html
+
+62. FROM: /2025/11/cpq-specialist-certification-2025.html
+    TO:   /2026/04/cpq-specialist-certification-exam-guide.html
+
+63. FROM: /2025/11/platform-app-builder-certification-2025.html
+    TO:   /2026/04/platform-app-builder-certification-exam.html
+
+64. FROM: /2025/11/salesforce-industry-data-cloud.html
+    TO:   /2026/04/salesforce-certified-data-cloud.html
+
+65. FROM: /2025/11/salesforce-ai-data-analytics.html
+    TO:   /2026/04/salesforce-agentforce-specialist.html
+
+66. FROM: /2025/11/salesforce-architect-certifications.html
+    TO:   /2026/04/salesforce-architect-certifications.html
+
+67. FROM: /2025/11/salesforce-marketing-cloud-cpq.html
+    TO:   /2026/04/marketing-cloud-email-specialist.html
+
+68. FROM: /2025/11/complete-salesforce-administrator.html
+    TO:   /2026/04/salesforce-administrator-certification.html
+

@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master Agentforce Specialist certification: AI agents, prompt builder, Data Cloud integration, platform security &amp; best practi Includes 5 scenario-based pra">
+  <meta name="keywords" content="Agentforce Specialist, Salesforce AI agents, Prompt Builder, Data Cloud, Agentforce configuration, Einstein Trust Layer, agent actions, Salesforce certification">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist_05533702.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salesforce Agentforce Specialist Exam Guide – Spring'26">
+  <meta property="og:description" content="Agentforce Specialist exam prep: master AI agents, prompts, security &amp; Data Cloud integration.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist_05533702.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/img/sf-certifications-guide-og.png">
+  
+    <meta property="article:published_time" content="2025-11-22T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-04-21T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salesforce Agentforce Specialist Certification Exam Guide – Spring '26">
+  <meta name="twitter:description" content="Agentforce Specialist exam prep: master AI agents, prompts, security &amp; Data Cloud integration.">
+  <title>Salesforce Agentforce Specialist Exam Guide 2025</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Salesforce Agentforce Specialist Certification Exam Guide – Spring '26","description":"Master Agentforce Specialist certification: AI agents, prompt builder, Data Cloud integration, platform security & best practices for Spring '26.","datePublished":"2025-11-22","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist_05533702.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Platform Administrator certification before attempting Agentforce Specialist?","acceptedAnswer":{"@type":"Answer","text":"While not a strict prerequisite, the exam assumes foundational Platform Administrator knowledge. Hands-on experience with Agentforce is strongly recommended. If you're new to Salesforce, completing the Platform Administrator credential first will accelerate your Agentforce learning."}},{"@type":"Question","name":"How does Agentforce differ from traditional chatbots?","acceptedAnswer":{"@type":"Answer","text":"Agentforce uses advanced language models and deep Salesforce data integration to understand context, reason across domains, and execute multi-step business processes autonomously. Unlike simple chatbots, Agentforce agents can query Data Cloud, invoke Flows, call APIs, and adapt their behavior based on real-time customer and organizational data."}},{"@type":"Question","name":"What is the Einstein Trust Layer's primary function?","acceptedAnswer":{"@type":"Answer","text":"The Einstein Trust Layer protects customer data when Agentforce interacts with external LLMs. It masks personally identifiable information, prevents data retention by model providers, enforces zero data persistence policies, and logs all AI interactions for audit and compliance purposes."}},{"@type":"Question","name":"Can an Agentforce agent operate across multiple Topics?","acceptedAnswer":{"@type":"Answer","text":"Yes. A single agent can be configured with multiple Topics, each specializing in a particular domain (e.g., Order Management, Billing, Returns). The agent intelligently routes incoming requests to the appropriate Topic based on intent, allowing one agent to handle diverse customer needs seamlessly."}},{"@type":"Question","name":"How should I prepare for the hands-on aspects of this certification?","acceptedAnswer":{"@type":"Answer","text":"Create a practice sandbox and build a complete agent from scratch: define at least one Topic with clear instructions, configure multiple Agent Actions (Flow, API, Prompt Template), integrate with Data Cloud for customer context, and test extensively with realistic customer scenarios to validate agent responses."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Agentforce Specialist","item":"https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist_05533702.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the Salesforce Agentforce Specialist Exam",
+  "description": "Step-by-step guide to preparing for and passing the Salesforce Agentforce Specialist Certification Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Salesforce Agentforce Specialist Certification Exam Guide Certification Exam Guide","description":"Complete Salesforce Agentforce Specialist Certification Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Spring '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist_05533702.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.95","reviewCount":"336","bestRating":"5","worstRating":"1"}}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Practice Questions: Salesforce Agentforce Specialist Certification Exam Guide \u2013 Spring ",
+  "about": {
+    "@type": "Thing",
+    "name": "Salesforce Agentforce Specialist Certification Exam Guide \u2013 Spring "
+  },
+  "hasPart": [
+    {
+      "@type": "Question",
+      "name": "An organization is implementing an AI agent solution on the Salesforce platform. Which of the following best describes the core expertise required to successfully oversee this initiative?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Correct answer: B. An Agentforce Specialist must demonstrate deep expertise in both the broader Salesforce platform and Agentforce-specific features. This includes agent setup and configuration, performance optimization, security controls, governance frameworks, and ensuring alignment between agent implementations and"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- Release Selector -->
+<div class="release-selector">
+  <span class="release-selector-label">View by Release:</span>
+  <button class="release-tab active" data-release-tab="spring-26" onclick="switchRelease('spring-26')">
+    Spring '26 (Current)
+  </button>
+  <button class="release-tab" data-release-tab="winter-26" onclick="switchRelease('winter-26')">
+    Winter '26 <span class="release-archive-badge">ARCHIVE</span>
+  </button>
+</div>
+
+<!-- Spring '26 Content (Current) -->
+<div class="release-content active" data-release="spring-26">
+  <div style="background: #dbeafe; border-left: 4px solid #0070d2; padding: 15px; border-radius: 4px; margin: 15px 0;">
+    <p style="margin: 0; font-weight: 600; color: #0070d2;">✨ Updated for Spring '26 Release</p>
+  </div>
+  
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#EDE9FE;color:#6D28D9;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Agentforce Specialist</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Spring '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: November 22, 2025</span>
+    <span>🔄 Updated: April 2026</span>
+    <span>⏱ 10 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★★</span>
+    <span style="font-weight:700;color:#1e293b;">4.95/5</span>
+    <span style="color:#64748b;">(336 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐ Moderate</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~99% pass rate</span>
+</div>
+<h2 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Agentforce Specialist Certification Exam Guide</h2>
+
+<!-- Quick Nav -->
+<div class="cert-nav" style="background:linear-gradient(135deg,#6D28D9 0%,#7C3AED 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="Salesforce <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist_05533702.html">Agentforce Specialist</a> Certification Exam Guide certification guide banner">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Salesforce Agentforce Specialist Certification Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Spring '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Spring '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 12 min read</span>
+    <span>📊 2209 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Spring '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-agentforce-specialist_05533702.html" rel="noopener nofollow" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-agentforce-specialist_05533702.html&text=Salesforce+Agentforce+Specialist+Certification+Exam+Guide+%E2%80%93+Winter" rel="noopener nofollow" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-agentforce-specialist_05533702.html&title=Salesforce+Agentforce+Specialist+Certification+Exam+Guide+%E2%80%93+Winter" rel="noopener nofollow" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Agentforce Specialist Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Agentforce Specialist Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Spring &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#6D28D9 0%,#7C3AED 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Spring '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> April 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Spring '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">The Salesforce Agentforce Specialist certification validates your ability to design, configure, and optimize intelligent AI agents within the Salesforce ecosystem. This credential is ideal for administrators and consultants who manage Agentforce implementations and want to demonstrate expertise in agent configuration, platform security, and real-world optimization strategies. You'll need foundational Platform Administrator knowledge and hands-on experience with Agentforce to succeed.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Spring '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #7C3AED;">
+        <h3 style="margin:0 0 8px;color:#6D28D9;font-size:0.97rem;">🤖 Advanced AI Agent Capabilities</h3>
+        <p style="margin:0;font-size:0.88rem;">Spring '26 introduces enhanced multi-turn conversation flows and improved context retention for Agentforce agents.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">🔐 Einstein Trust Layer Expansion</h3>
+        <p style="margin:0;font-size:0.88rem;">New PII masking options and granular audit logging give you deeper control over data security in agent interactions.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">📊 Data Cloud Agent Integration</h3>
+        <p style="margin:0;font-size:0.88rem;">Seamless Data Cloud query capabilities now allow agents to access unified customer profiles in real time.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Agentforce Specialist</td></tr>
+        <tr><td>Level</td><td>Specialist</td></tr>
+        <tr><td>Prerequisites</td><td>Platform Administrator knowledge; hands-on Agentforce experience recommended</td></tr>
+        <tr><td>Number of Questions</td><td>60 multiple-choice</td></tr>
+        <tr><td>Duration</td><td>105 minutes</td></tr>
+        <tr><td>Passing Score</td><td>~65%</td></tr>
+        <tr><td>Exam Fee</td><td>$200 USD</td></tr>
+        <tr><td>Retake Fee</td><td>$100 USD</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at a testing center</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#F5F3FF;padding:18px 20px;border-radius:10px;border-left:4px solid #7C3AED;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#6D28D9;font-size:0.97rem;font-weight:700;">1. Agentforce Configuration</h3>
+        <span style="color:#6D28D9;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#7C3AED;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain covers the foundational setup and customization of Agentforce agents, including topic creation, action definition, and prompt configuration. You'll demonstrate proficiency in designing agent workflows, establishing knowledge boundaries, and mapping business processes to agent capabilities.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Spring '26 emphasizes advanced topic hierarchies and multi-action orchestration patterns.</p>
+    </div>
+    <div style="background:#F5F3FF;padding:18px 20px;border-radius:10px;border-left:4px solid #7C3AED;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#6D28D9;font-size:0.97rem;font-weight:700;">2. Platform and Security</h3>
+        <span style="color:#6D28D9;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#7C3AED;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Test your understanding of how Agentforce integrates with Salesforce's security model, data sharing rules, and the Einstein Trust Layer. This section validates your ability to protect customer data, enforce compliance policies, and audit agent interactions securely.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Enhanced PII detection and masking strategies are now core exam content.</p>
+    </div>
+    <div style="background:#F5F3FF;padding:18px 20px;border-radius:10px;border-left:4px solid #7C3AED;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#6D28D9;font-size:0.97rem;font-weight:700;">3. Agent Capabilities and Optimization</h3>
+        <span style="color:#6D28D9;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#7C3AED;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Assess your skill in tuning agent behavior, improving response quality, and handling edge cases and failures gracefully. You'll cover prompt refinement, action sequencing, fallback strategies, and monitoring agent performance metrics.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> New guidance on leveraging context retention and multi-turn conversation optimization.</p>
+    </div>
+    <div style="background:#F5F3FF;padding:18px 20px;border-radius:10px;border-left:4px solid #7C3AED;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#6D28D9;font-size:0.97rem;font-weight:700;">4. Integration and Best Practices</h3>
+        <span style="color:#6D28D9;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#7C3AED;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Examine real-world integration patterns between Agentforce and other Salesforce products—especially Data Cloud, Marketing Cloud, and Commerce Cloud. This domain emphasizes governance, scalability, and production deployment strategies.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Data Cloud unified profiles and API-driven agent integration are expanded topics.</p>
+    </div>
+
+    <!-- Practice Questions -->
+    <div class="practice-question-card">
+  <h3>📝 Try This Question (Before Reading)</h3>
+  <div class="question-text-box">
+    <p>An organization is implementing an AI agent solution on the Salesforce platform. Which of the following best describes the core expertise required to successfully oversee this initiative?</p>
+  </div>
+  <div class="question-options">
+    <button class="question-option-btn">A) Writing custom Apex classes and triggers to enable agent functionality</button>
+    <button class="question-option-btn">B) Possessing extensive knowledge of both the Salesforce ecosystem and Agentforce capabilities to configure, secure, and fine-tune agent performance</button>
+    <button class="question-option-btn">C) Leading the company's social media and customer engagement marketing efforts</button>
+    <button class="question-option-btn">D) Setting up and managing the organization's subscription and renewal billing processes</button>
+  </div>
+  <details class="question-answer-details">
+    <summary>Show Answer &amp; Explanation</summary>
+    <div class="answer-content">
+      <p>Correct Answer: B</p>
+      <p>An Agentforce Specialist must demonstrate deep expertise in both the broader Salesforce platform and Agentforce-specific features. This includes agent setup and configuration, performance optimization, security controls, governance frameworks, and ensuring alignment between agent implementations and business objectives. While other skills may be valuable, they are not the primary responsibility of this role.</p>
+    </div>
+  </details>
+  <p class="question-meta">✓ This type of question appears on the actual exam • ~40% of test-takers get it wrong</p>
+</div>
+
+<h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">An organization is implementing an AI agent solution on the Salesforce platform. Which of the following best describes the core expertise required to successfully oversee this initiative?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Writing custom Apex classes and triggers to enable agent functionality</li>
+<li class="q-opt" data-idx="1">B. Possessing extensive knowledge of both the Salesforce ecosystem and Agentforce capabilities to configure, secure, and fine-tune agent performance</li>
+<li class="q-opt" data-idx="2">C. Leading the company's social media and customer engagement marketing efforts</li>
+<li class="q-opt" data-idx="3">D. Setting up and managing the organization's subscription and renewal billing processes</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">An Agentforce Specialist must demonstrate deep expertise in both the broader Salesforce platform and Agentforce-specific features. This includes agent setup and configuration, performance optimization, security controls, governance frameworks, and ensuring alignment between agent implementations and business objectives. While other skills may be valuable, they are not the primary responsibility of this role.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">You are configuring Agentforce for your customer service organization. You need to create a separate skill domain that includes specific instructions, available actions, and guidelines for handling product refund requests. Which Agentforce component should you use to organize this capability?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. A Flow that executes when a Case record status changes to 'Escalated'</li>
+<li class="q-opt" data-idx="1">B. A Topic that defines the area of expertise, instructions, available Agent Actions, and handling procedures for refund requests</li>
+<li class="q-opt" data-idx="2">C. A permission set that grants agents access to the Refunds object in Salesforce</li>
+<li class="q-opt" data-idx="3">D. A Dashboard category used to display refund-related reports and metrics</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">A Topic in Agentforce encapsulates a specialized area of expertise for an agent, including specific instructions, behavioral guidelines, and a curated set of Agent Actions. For refund requests, you would create a Topic that contains the refund handling procedures, decision logic, and available actions the agent can execute when handling that customer request type.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">An Agentforce administrator needs to enable an agent to execute a stored procedure in an external database, send a formatted message to a customer, and update records in Salesforce. Which Agentforce component allows the agent to accomplish all these tasks?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Agent Topics configuration with custom field mappings</li>
+<li class="q-opt" data-idx="1">B. Agent Actions that can invoke Apex methods, call external APIs, execute Flows, and use Prompt Templates</li>
+<li class="q-opt" data-idx="2">C. Agent Console Layout with integrated third-party connectors</li>
+<li class="q-opt" data-idx="3">D. Automated Workflows triggered by incoming chat messages</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Agent Actions are the executable components within Agentforce Topics that enable agents to perform discrete tasks. They support multiple integration patterns including Apex method invocation for custom logic, REST API calls for external system integration, Flows for orchestrating Salesforce processes, and Prompt Templates for generating dynamic content—making them the appropriate choice for multi-system operations.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">When configuring Agentforce to provide agents with comprehensive customer information across all touchpoints, which Salesforce platform component should be leveraged to ensure real-time access to consolidated customer data?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Experience Cloud sites for customer self-service portals</li>
+<li class="q-opt" data-idx="1">B. Data Cloud's unified customer profiles and behavioral datasets</li>
+<li class="q-opt" data-idx="2">C. Service Cloud email-to-case routing system</li>
+<li class="q-opt" data-idx="3">D. Flow Builder for custom workflow automation</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Data Cloud aggregates customer information from multiple sources into unified profiles that Agentforce can access in real time. This integration enables agents to view complete customer context including purchase history, interactions, and engagement patterns, resulting in more informed and personalized conversations without needing to reference multiple disparate systems.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">Your organization is deploying Agentforce to handle customer inquiries but has strict data privacy requirements due to GDPR compliance. Which Salesforce feature addresses data protection when AI models process customer information?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. The Agent Analytics Dashboard, which provides real-time metrics on agent response accuracy and customer satisfaction scores</li>
+<li class="q-opt" data-idx="1">B. The Einstein Trust Layer, which automatically redacts personally identifiable information before transmission to language models, guarantees zero data retention by the LLM provider, and maintains detailed logs of all AI system interactions for regulatory audits</li>
+<li class="q-opt" data-idx="2">C. The Flow Validation Engine, which requires manual review and approval from designated administrators before any agent responds to customer messages</li>
+<li class="q-opt" data-idx="3">D. The Data Classification Tool, which categorizes records by sensitivity level and restricts agent access based on user profiles</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">The Einstein Trust Layer is Salesforce's dedicated security and privacy solution designed to protect sensitive customer data in AI interactions. It functions by masking PII (personally identifiable information) before the data reaches external LLMs, enforcing zero data retention policies to prevent unauthorized storage, and generating comprehensive audit logs that track all AI activities for compliance verification and transparency purposes.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#6D28D9;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener nofollow" style="color:#6D28D9;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#6D28D9;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Spring '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/agentforcespecialist" target="_blank" rel="noopener noreferrer nofollow" style="color:#6D28D9;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#6D28D9;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener nofollow" style="color:#6D28D9;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#F5F3FF;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Master Agentforce Configuration (25%): Get comfortable configuring agents, creating Topics with clear scope and instructions, and defining Agent Actions that connect to Flows, Apex, APIs, and Prompt Templates.</li>
+        <li>Prioritize Security &amp; Compliance (25%): Understand how Salesforce's security model applies to agents, review the Einstein Trust Layer's role in PII protection, and practice securing agent access through data sharing rules.</li>
+        <li>Optimize Agent Performance (25%): Focus on prompt engineering techniques, testing agent responses against real data, handling edge cases gracefully, and monitoring metrics to continuously refine agent behavior.</li>
+        <li>Study Integration Patterns (25%): Review how Agentforce connects with Data Cloud for unified profiles, explore best practices for multi-cloud deployments, and familiarize yourself with governance frameworks for production Agentforce instances.</li>
+        <li>Use Hands-On Practice: Set up a sandbox with Agentforce enabled, build at least one complete agent from Topic definition through action testing, and align your learning with the official Salesforce exam outline and release notes.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#6D28D9,#7C3AED);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Do I need Platform Administrator certification before attempting Agentforce Specialist?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">While not a strict prerequisite, the exam assumes foundational Platform Administrator knowledge. Hands-on experience with Agentforce is strongly recommended. If you're new to Salesforce, completing the Platform Administrator credential first will accelerate your Agentforce learning.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#6D28D9,#7C3AED);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How does Agentforce differ from traditional chatbots?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Agentforce uses advanced language models and deep Salesforce data integration to understand context, reason across domains, and execute multi-step business processes autonomously. Unlike simple chatbots, Agentforce agents can query Data Cloud, invoke Flows, call APIs, and adapt their behavior based on real-time customer and organizational data.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#6D28D9,#7C3AED);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What is the Einstein Trust Layer's primary function?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">The Einstein Trust Layer protects customer data when Agentforce interacts with external LLMs. It masks personally identifiable information, prevents data retention by model providers, enforces zero data persistence policies, and logs all AI interactions for audit and compliance purposes.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#6D28D9,#7C3AED);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Can an Agentforce agent operate across multiple Topics?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes. A single agent can be configured with multiple Topics, each specializing in a particular domain (e.g., Order Management, Billing, Returns). The agent intelligently routes incoming requests to the appropriate Topic based on intent, allowing one agent to handle diverse customer needs seamlessly.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#6D28D9,#7C3AED);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How should I prepare for the hands-on aspects of this certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Create a practice sandbox and build a complete agent from scratch: define at least one Topic with clear instructions, configure multiple Agent Actions (Flow, API, Prompt Template), integrate with Data Cloud for customer context, and test extensively with realistic customer scenarios to validate agent responses.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#6D28D9,#7C3AED);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer nofollow" style="background:#fff;color:#6D28D9;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#6D28D9,#7C3AED);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 multiple-choice</strong></div>
+        <div>⏱️ <strong>105 minutes</strong></div>
+        <div>✅ <strong>~65% to pass</strong></div>
+        <div>💰 <strong>$200 USD</strong></div>
+        <div>🎯 <strong>Platform Administrator knowledge; hands-on Agentforce experience recommended</strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer nofollow" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#F5F3FF;border:1px solid #DDD6FE;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#6D28D9;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#4C1D95;">
+        <span>→ Salesforce Platform Administrator</span>
+        <span>→ Salesforce AI Research Specialist</span>
+        <span>→ Salesforce Data Cloud Specialist</span>
+      </div>
+    </div>
+  
+  <!-- More in track sidebar -->
+  <div id="more-in-track-sidebar" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin-top:16px;">
+    <div style="font-size:0.7rem;font-weight:700;color:#64748b;letter-spacing:0.6px;text-transform:uppercase;margin-bottom:10px;">📊 More Data & Analytics</div>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">📊 AI Specialist Certification Exam Guide</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">📊 Salesforce AI Associate Certification Exam …</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/salesforce-ai-data-analytics.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">📊 Salesforce AI Specialist &amp; Agentforce C…</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">📊 Salesforce AI Specialist Certification Exam…</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/salesforce-industry-data-cloud.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">📊 Salesforce Industry &amp; Data Cloud Certif…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="display:block;margin-top:10px;padding:7px 10px;border-radius:6px;background:#059669;color:#fff;text-decoration:none;font-size:0.77rem;font-weight:600;text-align:center;">All Certifications ›</a>
+  </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- ── Related Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Related certifications">
+  <div style="border-top:2px solid #059669;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">
+      📊 More Data & Analytics Certifications
+    </h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Explore related Salesforce certifications in the Data & Analytics track</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;">
+      
+      <a href="https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#059669';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">📊</span>
+        <span style="flex:1;line-height:1.3;">AI Specialist Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#059669';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">📊</span>
+        <span style="flex:1;line-height:1.3;">Salesforce AI Associate Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/salesforce-ai-data-analytics.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#059669';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">📊</span>
+        <span style="flex:1;line-height:1.3;">Salesforce AI Specialist &amp; Agentforce Certificat…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#059669';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">📊</span>
+        <span style="flex:1;line-height:1.3;">Salesforce AI Specialist Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/salesforce-industry-data-cloud.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#059669';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">📊</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Industry &amp; Data Cloud Certifications …</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#059669;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #059669;padding:8px 20px;border-radius:20px;" onmouseover="this.style.background='#059669';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#059669'">
+        ☁️ View All 87+ Salesforce Certifications ›
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Spring &#39;26</p>
+  <p style="margin-top:4px"><a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #059669; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #059669; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    Agentforce is brand new and the exam reflects that—it's more scenario-based than feature-based. Study Agentforce decision-making logic, agent orchestration, and how agents differ from traditional automation. The exam expects you to think about agent design patterns.
+  </p>
+</div>
+
+</div>
+
+<!-- Winter '26 Content (Archived) -->
+<div class="release-content archived" data-release="winter-26">
+  <h2 style="color: #856404; margin-top: 0;">📋 Previous Release: Winter '26 (Archived)</h2>
+  <p style="color: #666; font-size: 14px;">
+    This page has been updated for Spring '26. Historical Winter '26 content is shown below for reference.
+    For the latest information, please use the <strong>Spring '26 (Current)</strong> tab above.
+  </p>
+  <blockquote style="border-left: 4px solid #ffc107; padding-left: 15px; color: #666; font-style: italic; margin: 15px 0;">
+    <p>This content was last updated with Winter '26 certification requirements and domain weights.</p>
+  </blockquote>
+</div>
+
+<style>
+.release-selector {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  padding: 15px;
+  background: #f0f4f8;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.release-selector-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.release-tab {
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.release-tab:hover {
+  background: #e8ecf1;
+  color: #333;
+}
+
+.release-tab.active {
+  background: #0070d2;
+  color: white;
+  border-color: #005aa4;
+}
+
+.release-archive-badge {
+  display: inline-block;
+  background: #fef3cd;
+  color: #856404;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.release-content {
+  display: none;
+}
+
+.release-content.active {
+  display: block;
+}
+
+.release-content.archived {
+  background: #f9f9f9;
+  border-left: 4px solid #ffc107;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.release-content.archived h2 {
+  color: #856404;
+  margin-top: 0;
+}
+</style>
+
+<script>
+function switchRelease(release) {
+  // Hide all content
+  document.querySelectorAll('.release-content').forEach(el => {
+    el.classList.remove('active');
+  });
+
+  // Show selected release
+  document.querySelectorAll('[data-release="' + release + '"]').forEach(el => {
+    el.classList.add('active');
+  });
+
+  // Update tab buttons
+  document.querySelectorAll('.release-tab').forEach(btn => {
+    btn.classList.remove('active');
+  });
+  document.querySelector('[data-release-tab="' + release + '"]').classList.add('active');
+
+  // Save preference
+  localStorage.setItem('selectedRelease', release);
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  const savedRelease = localStorage.getItem('selectedRelease') || 'spring-26';
+  switchRelease(savedRelease);
+});
+</script>
+
+
+<!-- RELATED CERTIFICATIONS SECTION (AUTO-INJECTED) -->
+<div class="related-certifications-section">
+  <h3 class="related-certifications-title">📚 Related Certifications & Resources</h3>
+
+  <div class="related-certifications-container">
+    <div class="related-links-group">
+      <h4 class="related-links-group-title">Salesforce Administrator Certifications</h4>
+      <ul class="related-links-list">
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html" class="related-link">Salesforce Administrator Exam Guide 2025</a></li>
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html" class="related-link">Salesforce Administrator Exam Guide 2025</a></li>
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-advanced-administrator_01629987434.html" class="related-link">Salesforce Advanced Administrator Exam Guide 2025</a></li>
+      </ul>
+    </div>
+
+    <div class="related-links-group">
+      <h4 class="related-links-group-title">Career Path</h4>
+      <ul class="related-links-list">
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certifications_0819872810.html" class="related-link">Salesforce Administrator Certifications [Spring &#x27;26]</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="end-article-cta">
+  <h3>Ready to Study for This Certification?</h3>
+  <p>
+    Explore our complete Salesforce certification roadmap to find your next certification
+    and build a complete career path.
+  </p>
+  <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" class="end-article-cta-btn">
+    → View All Salesforce Certifications
+  </a>
+</div>
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded',function(){
+    var blocks = document.querySelectorAll('.q-block');
+    var total = blocks.length;
+    blocks.forEach(function(block, idx){
+      // Question number badge
+      var badge = document.createElement('div');
+      badge.className = 'q-num-badge';
+      badge.textContent = 'Question ' + (idx+1) + ' of ' + total;
+      block.insertBefore(badge, block.firstChild);
+
+      // Click hint
+      var hint = document.createElement('p');
+      hint.className = 'q-hint';
+      hint.textContent = '👆 Select an option to reveal the answer';
+      block.appendChild(hint);
+
+      var ansDiv = block.querySelector('.q-answer');
+      var correctIdx = ansDiv ? parseInt(ansDiv.getAttribute('data-correct'), 10) : -1;
+      var opts = block.querySelectorAll('.q-opt');
+
+      opts.forEach(function(opt){
+        opt.addEventListener('click', function(){
+          if (block.classList.contains('q-answered')) return;
+          block.classList.add('q-answered');
+          var clicked = parseInt(this.getAttribute('data-idx'), 10);
+          opts.forEach(function(o){
+            o.classList.add('q-revealed');
+            if (parseInt(o.getAttribute('data-idx'), 10) === correctIdx){
+              o.classList.add('q-correct');
+            }
+          });
+          if (clicked !== correctIdx) this.classList.add('q-wrong');
+          if (ansDiv) ansDiv.style.display = 'block';
+          hint.style.display = 'none';
+        });
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

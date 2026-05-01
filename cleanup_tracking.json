@@ -1,0 +1,20 @@
+{
+  "cleanup_start": "2026-04-20T12:54:47.575942",
+  "status": "INITIATED",
+  "urls_requested_for_removal": 45,
+  "urls_removed": 0,
+  "urls_pending": 45,
+  "urls_failed": 0,
+  "timeline": {
+    "start": "2026-04-20T12:54:47.575948",
+    "estimated_completion": "Apr 22, 2026 (48 hours)",
+    "steps_completed": []
+  },
+  "actions": [
+    {
+      "timestamp": "2026-04-20T12:54:47.576176",
+      "type": "INIT",
+      "details": "Cleanup tracking initialized"
+    }
+  ]
+}

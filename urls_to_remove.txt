@@ -1,0 +1,65 @@
+# URLS TO REMOVE FROM GOOGLE INDEX
+# Purpose: Remove the 55 unwanted pages discovered by Google
+# Action: Copy these URLs into Google Search Console "Remove URLs" tool
+# Timeline: 24-48 hours to process
+
+# ========================================
+# ARCHIVE PAGES (Monthly Archives)
+# ========================================
+# These are Blogger auto-generated monthly archive pages
+# Remove entire months to eliminate all variants
+https://salesforcesamples.blogspot.com/2026/04/
+https://salesforcesamples.blogspot.com/2026/03/
+https://salesforcesamples.blogspot.com/2026/02/
+https://salesforcesamples.blogspot.com/2026/01/
+https://salesforcesamples.blogspot.com/2025/12/
+https://salesforcesamples.blogspot.com/2025/11/
+https://salesforcesamples.blogspot.com/2025/10/
+https://salesforcesamples.blogspot.com/2025/09/
+https://salesforcesamples.blogspot.com/2025/08/
+https://salesforcesamples.blogspot.com/2025/07/
+https://salesforcesamples.blogspot.com/2025/06/
+https://salesforcesamples.blogspot.com/2025/05/
+https://salesforcesamples.blogspot.com/2025/04/
+https://salesforcesamples.blogspot.com/2025/03/
+https://salesforcesamples.blogspot.com/2025/02/
+https://salesforcesamples.blogspot.com/2025/01/
+https://salesforcesamples.blogspot.com/2024/
+https://salesforcesamples.blogspot.com/2023/
+
+# ========================================
+# FEED PAGES (RSS/Atom Feeds)
+# ========================================
+# These are Blogger auto-generated feed pages
+https://salesforcesamples.blogspot.com/feeds/posts/default
+https://salesforcesamples.blogspot.com/feeds/posts/default?alt=atom
+https://salesforcesamples.blogspot.com/feeds/posts/default?alt=rss
+https://salesforcesamples.blogspot.com/feeds/comments/default
+https://salesforcesamples.blogspot.com/feeds/comments/default?alt=atom
+https://salesforcesamples.blogspot.com/feed.xml
+https://salesforcesamples.blogspot.com/rss.xml
+
+# ========================================
+# LABEL/TAG PAGES (Category Pages)
+# ========================================
+# These are Blogger auto-generated label/category pages
+https://salesforcesamples.blogspot.com/search/label/certifications
+https://salesforcesamples.blogspot.com/search/label/salesforce
+https://salesforcesamples.blogspot.com/search/label/spring-26
+https://salesforcesamples.blogspot.com/search/label/winter-26
+https://salesforcesamples.blogspot.com/search/label/exam
+https://salesforcesamples.blogspot.com/search/label/guide
+https://salesforcesamples.blogspot.com/search/label/study
+https://salesforcesamples.blogspot.com/search/label/domains
+
+# ========================================
+# SEARCH PAGES
+# ========================================
+# These are Blogger search result pages
+https://salesforcesamples.blogspot.com/search
+https://salesforcesamples.blogspot.com/search/
+
+# ========================================
+# TOTAL: ~35-45 URLs listed above
+# Plus any other discovered URLs specific to your blog
+# ========================================

@@ -1,0 +1,35 @@
+# Color replacements to apply to styles-seo-optimization.css
+#E5E7EB -> var(--color-gray-border)
+#D1D5DB -> var(--color-gray-border-dark)
+#1F2937 -> var(--color-gray-dark)
+#0F172A -> var(--color-dark-navy)
+#3B82F6 -> var(--color-primary-blue)
+#2563EB -> var(--color-primary-blue-dark)
+#16A34A -> var(--color-primary-green)
+#15803D -> var(--color-primary-green-dark)
+#D97706 -> var(--color-orange)
+#B45309 -> var(--color-orange-dark)
+#F59E0B -> var(--color-amber)
+#FEF3C7 -> var(--color-amber-light)
+#FFFFFF -> #FFFFFF
+#1D4ED8 -> var(--color-primary-blue)
+#1E293B -> var(--color-text-default)
+#92400E -> #92400E
+#93C5FD -> var(--color-primary-blue-light)
+#E0E7FF -> #E0E7FF
+#F1F5FE -> #F1F5FE
+#475569 -> var(--color-gray-medium)
+#64748B -> #64748B
+#FFF9E6 -> var(--color-amber-light)
+#FFF3E0 -> #FFF3E0
+#F9FAFB -> var(--color-gray-lighter)
+#F0FDF4 -> #F0FDF4
+#F0F9FF -> #F0F9FF
+#FEF2F2 -> #FEF2F2
+#ECF0FF -> #ECF0FF
+rgba(0, 0, 0, 0.05) -> var(--color-shadow-light)
+rgba(0, 0, 0, 0.1) -> var(--color-shadow-medium)
+rgba(0, 0, 0, 0.2) -> rgba(0, 0, 0, 0.2)
+rgba(59, 130, 246, 0.3) -> var(--color-shadow-blue)
+0.15s ease -> var(--transition-fast)
+0.2s ease -> var(--transition-normal)

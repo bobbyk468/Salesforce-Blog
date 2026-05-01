@@ -1,0 +1,33 @@
+{
+  "name": "salesforce-blog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "generate-index": "tsx generate-index.ts",
+    "seo-tracks": "tsx seo-track-pages.ts",
+    "generate-seo-patches": "tsx generate-seo-patches.ts",
+    "upgrade-all-pages": "tsx generate-all-cert-pages.ts",
+    "upgrade-all-pages-preview": "tsx generate-all-cert-pages.ts preview",
+    "upgrade-all-pages-poll": "tsx generate-all-cert-pages.ts poll",
+    "upgrade-all-pages-test": "tsx generate-all-cert-pages.ts test",
+    "generate-cert-pages": "tsx generate-cert-pages.ts",
+    "start": "tsx blog-processor.ts",
+    "preview": "tsx blog-processor.ts preview",
+    "poll": "tsx blog-processor.ts poll",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@types/node": "^25.3.5",
+    "@types/xml2js": "^0.4.14",
+    "docx": "^9.6.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "xml2js": "^0.6.2"
+  }
+}

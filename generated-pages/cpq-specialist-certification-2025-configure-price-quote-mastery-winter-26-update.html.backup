@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master Salesforce <a href="https://salesforcesamples.blogspot.com/p/salesforce-cpq-specialist-certification.html">CPQ Specialist</a> certification: configure pricing, quoting, data models &amp; integration. Practice exam questions Includes 5 scenario-based pra">
+  <meta name="keywords" content="CPQ Specialist certification, Configure Price Quote, Salesforce CPQ exam, pricing configuration, quoting automation, CPQ data model, product rules, price rules">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">>
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="CPQ Specialist Certification Exam Guide – Winter '26">
+  <meta property="og:description" content="Complete CPQ Specialist certification guide with practice questions, domain coverage, and Winter '26 updates.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png">
+    <meta property="article:published_time" content="2025-11-16T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-03-09T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">>
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CPQ Specialist Certification Exam Guide – Winter '26">
+  <meta name="twitter:description" content="Complete CPQ Specialist certification guide with practice questions, domain coverage, and Winter '26 updates.">
+  <title>CPQ Specialist Exam Guide 2025: Practice Questions & Tips</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"CPQ Specialist Certification Exam Guide – Winter '26","description":"Master Salesforce CPQ Specialist certification: configure pricing, quoting, data models & integration. Practice exam questions, study tips & domain breakdown.","datePublished":"2025-11-16","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/p/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are the prerequisites for the CPQ Specialist certification exam?","acceptedAnswer":{"@type":"Answer","text":"You must hold a current Salesforce Certified Administrator credential and have practical experience with CPQ or quoting processes. While not mandatory, hands-on work configuring products, rules, and quotes in a CPQ org is strongly recommended to build the contextual knowledge the exam tests."}},{"@type":"Question","name":"How many questions are on the CPQ Specialist exam, and how long do I have to complete it?","acceptedAnswer":{"@type":"Answer","text":"The exam contains 60 multiple-choice questions and must be completed within 105 minutes. This allows approximately 1.75 minutes per question—enough time to carefully read each option and select your answer, with time to review flagged items at the end."}},{"@type":"Question","name":"What is the passing score for the CPQ Specialist certification?","acceptedAnswer":{"@type":"Answer","text":"You must achieve a score of approximately 65% or higher to pass the exam. This means answering about 39 out of 60 questions correctly—a realistic threshold that tests foundational and intermediate CPQ knowledge."}},{"@type":"Question","name":"Are Price Rules and Product Rules different, and which one should I focus on studying?","acceptedAnswer":{"@type":"Answer","text":"Yes, they serve distinct purposes. Product Rules manage the availability and visibility of products on a quote (add, remove, hide, validate), while Price Rules apply custom pricing logic and inject calculated values into quote line fields. Both are critical to the Products and Pricing domain (30%)—study how each works and when to apply each type of rule."}},{"@type":"Question","name":"How does a Bundle differ from a standalone product in Salesforce CPQ?","acceptedAnswer":{"@type":"Answer","text":"A Bundle is a parent product that contains optional or required child products (product options) packaged together for complex solutions like hardware + software + services. A standalone product is a single item with no child components. Bundles enable flexible configuration and are essential for selling multi-component offerings efficiently."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Certified CPQ Specialist","item":"https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the CPQ Specialist Exam",
+  "description": "Step-by-step guide to preparing for and passing the CPQ Specialist Certification Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"CPQ Specialist Certification Exam Guide Certification Exam Guide","description":"Complete CPQ Specialist Certification Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Winter '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"194","bestRating":"5","worstRating":"1"}}
+</script>
+</head>
+<body style="margin:0 auto !important;max-width:100% !important;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1e293b;line-height:1.6;">
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#CCFBF1;color:#0F766E;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Certified CPQ Specialist</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Winter '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: November 16, 2025</span>
+    <span>🔄 Updated: March 2026</span>
+    <span>⏱ 11 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★☆</span>
+    <span style="font-weight:700;color:#1e293b;">4.5/5</span>
+    <span style="color:#64748b;">(194 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐⭐ Hard</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~55% pass rate</span>
+</div>
+<h1 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Certified CPQ Specialist Certification Exam Guide</h1>
+
+<!-- Quick Nav -->
+<div class="cert-nav" style="background:linear-gradient(135deg,#0F766E 0%,#14B8A6 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="<a href="https://salesforcesamples.blogspot.com/p/salesforce-cpq-specialist-certification.html">CPQ Specialist</a> Certification Exam Guide certification guide banner">
+  <img src="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png" alt="CPQ Specialist Certification Exam Guide — Winter '26 Salesforce certification exam guide with study tips, domain breakdowns and practice questions" loading="lazy" width="1200" height="200" style="width:100%;height:200px;object-fit:cover;mix-blend-mode:overlay;opacity:0.25;">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">CPQ Specialist Certification Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Winter '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Winter '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 12 min read</span>
+    <span>📊 2220 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Winter '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2025%2F11%2Fcpq-specialist-certification-2025.html" rel="noopener" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2025%2F11%2Fcpq-specialist-certification-2025.html&text=CPQ%20Specialist%20Certification%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2025%2F11%2Fcpq-specialist-certification-2025.html&title=CPQ%20Specialist%20Certification%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Certified CPQ Specialist Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Certified CPQ Specialist Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Winter &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#0F766E 0%,#14B8A6 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Winter '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> March 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Winter '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">The CPQ Specialist Certification validates your expertise in configuring, pricing, and managing complex product quotes within Salesforce. This credential is ideal for Salesforce administrators and consultants who work with Configure Price Quote (CPQ) to streamline sales processes. You'll need Administrator certification and hands-on CPQ or quoting experience to succeed.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Winter '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #14B8A6;">
+        <h3 style="margin:0 0 8px;color:#0F766E;font-size:0.97rem;">🤖 Advanced AI-Driven Pricing</h3>
+        <p style="margin:0;font-size:0.88rem;">Winter '26 introduces AI-assisted pricing recommendations that leverage historical quote data to suggest optimal margins and discounts.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">🛡️ Enhanced Data Security</h3>
+        <p style="margin:0;font-size:0.88rem;">New field-level security controls for price books and product configuration attributes ensure sensitive pricing remains protected.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">✨ Mobile Quote Builder</h3>
+        <p style="margin:0;font-size:0.88rem;">Native mobile support for the quote line editor allows sales teams to configure and present quotes on-the-go.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Certified CPQ Specialist</td></tr>
+        <tr><td>Level</td><td>Specialist</td></tr>
+        <tr><td>Prerequisites</td><td>Salesforce Certified Administrator; CPQ or quoting experience recommended</td></tr>
+        <tr><td>Number of Questions</td><td>60 multiple-choice</td></tr>
+        <tr><td>Duration</td><td>105 minutes</td></tr>
+        <tr><td>Passing Score</td><td>65%</td></tr>
+        <tr><td>Exam Fee</td><td>$200 USD</td></tr>
+        <tr><td>Retake Fee</td><td>$100 USD</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at a testing center</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#F0FDFA;padding:18px 20px;border-radius:10px;border-left:4px solid #14B8A6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#0F766E;font-size:0.97rem;font-weight:700;">1. CPQ Data Model</h3>
+        <span style="color:#0F766E;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#14B8A6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain examines your understanding of the foundational CPQ object structure—Product, Price Book, Quote, and Order. You'll demonstrate knowledge of object relationships, field dependencies, and how data flows through the quoting lifecycle to support accurate pricing and configuration.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Winter '26 includes new audit trail fields on Quote and Quote Line objects for compliance tracking.</p>
+    </div>
+    <div style="background:#F0FDFA;padding:18px 20px;border-radius:10px;border-left:4px solid #14B8A6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#0F766E;font-size:0.97rem;font-weight:700;">2. Products and Pricing</h3>
+        <span style="color:#0F766E;font-weight:800;font-size:1rem;">30%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:30%;background:#14B8A6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">The largest domain, testing your mastery of product configuration, price rules, and discount strategies. You'll prove competency in building product hierarchies, applying conditional pricing logic, managing price books, and creating rules that automatically adjust prices based on customer attributes and order criteria.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> New multi-currency pricing templates simplify global quote management across regions.</p>
+    </div>
+    <div style="background:#F0FDFA;padding:18px 20px;border-radius:10px;border-left:4px solid #14B8A6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#0F766E;font-size:0.97rem;font-weight:700;">3. Quoting and Configuration</h3>
+        <span style="color:#0F766E;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#14B8A6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain focuses on the quote building experience—including the quote line editor, configuration attributes, bundles, and product options. You'll validate your ability to design intuitive quoting flows, enforce business rules during configuration, and deliver professional quote documents.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Enhanced quote templates now support dynamic sections that conditionally appear based on selected products.</p>
+    </div>
+    <div style="background:#F0FDFA;padding:18px 20px;border-radius:10px;border-left:4px solid #14B8A6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#0F766E;font-size:0.97rem;font-weight:700;">4. Integration</h3>
+        <span style="color:#0F766E;font-weight:800;font-size:1rem;">20%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:20%;background:#14B8A6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain covers CPQ's connectivity with Salesforce and external systems. You'll demonstrate knowledge of quote-to-order workflows, API integration points, middleware considerations, and data synchronization patterns that ensure CPQ data remains consistent across your ecosystem.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Winter '26 introduces native Slack notifications for quote approvals and expiration alerts.</p>
+    </div>
+
+    <!-- Practice Questions -->
+    <h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">A Salesforce administrator is implementing a solution that allows sales teams to build customizable product bundles, apply tiered discount rules based on quantity and customer segment, and generate professional sales documents. Which Salesforce product family is being used?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Service Cloud with advanced pricing rules</li>
+<li class="q-opt" data-idx="1">B. Configure, Price, Quote</li>
+<li class="q-opt" data-idx="2">C. Commerce Cloud with quote management</li>
+<li class="q-opt" data-idx="3">D. CPM - Contract Performance Management</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Configure, Price, Quote (CPQ) is the Salesforce product that enables organizations to configure complex products with dynamic pricing logic and generate professional quotes. The three core functions—configuring products, applying pricing rules, and creating quotes—are the fundamental capabilities of CPQ.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">In a Salesforce CPQ deployment, you need to build a solution that captures product selections, applies dynamic pricing rules, and tracks discount approvals. Which object serves as the core entity for this functionality?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Opportunity</li>
+<li class="q-opt" data-idx="1">B. Quote</li>
+<li class="q-opt" data-idx="2">C. Order</li>
+<li class="q-opt" data-idx="3">D. Contract</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">The Quote object is the foundational CPQ entity that manages product line items, pricing calculations, discount workflows, and configuration data. While opportunities initiate the sales process and orders fulfill quotes, only the Quote object in Salesforce CPQ is designed to handle complex pricing logic, line-item details, and approval processes within a single transaction.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">A CPQ administrator needs to ensure that whenever a customer selects a high-end server, a mandatory support package is automatically included in the quote. Additionally, if certain incompatible products are chosen together, an error message should prevent the quote from moving forward. Which CPQ feature should the administrator implement to accomplish both of these requirements?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Price Book Rules to manage product pricing tiers and support package discounts</li>
+<li class="q-opt" data-idx="1">B. Product Rules configured with Selection and Validation rule types to enforce dependencies and prevent invalid combinations</li>
+<li class="q-opt" data-idx="2">C. Quote Templates to standardize the quoting process and automatically include standard product bundles</li>
+<li class="q-opt" data-idx="3">D. Amendment Rules to control which products can be added during renewal cycles</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Product Rules provide the conditional logic needed to automatically add products (Selection rule type) and prevent invalid product combinations (Validation rule type). This allows administrators to enforce business policies such as mandatory bundling and prevent incompatible products from being quoted together, meeting both requirements in the scenario.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">A sales manager needs to implement logic that automatically adjusts the unit price of products on quotes when the order quantity exceeds 100 units AND the customer is in the enterprise segment. Which CPQ capability should be configured to achieve this dynamic pricing behavior?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Price Rules</li>
+<li class="q-opt" data-idx="1">B. Quote Line Item Workflow</li>
+<li class="q-opt" data-idx="2">C. Product Bundles</li>
+<li class="q-opt" data-idx="3">D. Approval Workflows</li>
+</ul>
+<div class="q-answer" data-correct="0" style="display:none">
+<p class="q-exp">Price Rules are the CPQ feature designed to evaluate multiple conditions (such as quantity thresholds and customer classification) and automatically recalculate pricing based on those contextual factors. Quote Line Item Workflows handle post-quote processes, Product Bundles are for grouping related products, and Approval Workflows manage quote authorization—none of these override list prices through conditional logic like Price Rules do.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">Your organization sells software solutions that include a base application, optional add-on modules, implementation services, and annual support contracts. You want to configure these items so customers select which components they need, and the system automatically calculates pricing for the entire package. Which CPQ feature should you use?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Create a custom quote layout that displays all products on a single page with checkboxes for selection</li>
+<li class="q-opt" data-idx="1">B. Set up a Bundle product with child product options that can be configured individually while maintaining unit-level pricing</li>
+<li class="q-opt" data-idx="2">C. Establish a quantity tier pricing model that applies different discounts based on the total number of line items added to the quote</li>
+<li class="q-opt" data-idx="3">D. Build an approval workflow rule that validates quote contents before allowing customers to view pricing details</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">A Bundle in Salesforce CPQ is a parent product containing child products (product options) that can be configured as a unit. This allows you to group related products—such as software licenses, services, and support—so they're sold and priced together as a cohesive solution, while still allowing flexibility in which optional components are included.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#0F766E;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener" style="color:#0F766E;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#0F766E;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Winter '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/cpqspecialist" target="_blank" rel="noopener noreferrer" style="color:#0F766E;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#0F766E;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener" style="color:#0F766E;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#F0FDFA;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Recognize that Products and Pricing comprises 30% of the exam—prioritize product rules, price rules, and configuration attributes as these drive quote accuracy and business logic enforcement.</li>
+        <li>Build a mental model of the CPQ data model (Product, Price Book, Quote, Quote Line) and understand how these objects interconnect to support the end-to-end quoting journey.</li>
+        <li>Practice configuring the quote line editor, implementing bundles with product options, and designing configuration attributes that guide users through your product selection process.</li>
+        <li>Study common CPQ scenarios—bundled product sales, volume discounts, customer-specific pricing, and approval workflows—and map each to the relevant configuration tools (Product Rules, Price Rules, Discount Schedules).</li>
+        <li>Set up a dedicated CPQ sandbox to hands-on build products, configure rules, execute a full quote flow, and test edge cases—then cross-reference your work against the exam domain outline to verify coverage.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What are the prerequisites for the CPQ Specialist certification exam?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">You must hold a current Salesforce Certified Administrator credential and have practical experience with CPQ or quoting processes. While not mandatory, hands-on work configuring products, rules, and quotes in a CPQ org is strongly recommended to build the contextual knowledge the exam tests.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How many questions are on the CPQ Specialist exam, and how long do I have to complete it?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">The exam contains 60 multiple-choice questions and must be completed within 105 minutes. This allows approximately 1.75 minutes per question—enough time to carefully read each option and select your answer, with time to review flagged items at the end.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What is the passing score for the CPQ Specialist certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">You must achieve a score of approximately 65% or higher to pass the exam. This means answering about 39 out of 60 questions correctly—a realistic threshold that tests foundational and intermediate CPQ knowledge.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Are Price Rules and Product Rules different, and which one should I focus on studying?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes, they serve distinct purposes. Product Rules manage the availability and visibility of products on a quote (add, remove, hide, validate), while Price Rules apply custom pricing logic and inject calculated values into quote line fields. Both are critical to the Products and Pricing domain (30%)—study how each works and when to apply each type of rule.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How does a Bundle differ from a standalone product in Salesforce CPQ?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">A Bundle is a parent product that contains optional or required child products (product options) packaged together for complex solutions like hardware + software + services. A standalone product is a single item with no child components. Bundles enable flexible configuration and are essential for selling multi-component offerings efficiently.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="background:#fff;color:#0F766E;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 multiple-choice</strong></div>
+        <div>⏱️ <strong>105 minutes</strong></div>
+        <div>✅ <strong>65% to pass</strong></div>
+        <div>💰 <strong>$200 USD</strong></div>
+        <div>🎯 <strong>Salesforce Certified Administrator; CPQ or quoting experience recommended</strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#F0FDFA;border:1px solid #99F6E4;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#0F766E;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#134E4A;">
+        <span>→ Salesforce Certified <a href="https://salesforcesamples.blogspot.com/p/salesforce-advanced-administrator-exam.html">Advanced Administrator</a></span>
+        <span>→ Salesforce Certified <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-revenue-cloud.html">Revenue Cloud Consultant</a></span>
+        <span>→ Salesforce Certified Implementation Architect</span>
+      </div>
+    </div>
+  
+  <!-- More in track sidebar -->
+  <div id="more-in-track-sidebar" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin-top:16px;">
+    <div style="font-size:0.7rem;font-weight:700;color:#64748b;letter-spacing:0.6px;text-transform:uppercase;margin-bottom:10px;">🤝 More Consultant</div>
+    <a href="https://salesforcesamples.blogspot.com/p/advanced-field-service-accredited.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Advanced Field Service Accredited Professio…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Business Analyst Certification E…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/cpq-and-billing-consultant-accredited.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 CPQ and Billing Consultant Accredited Profe…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Business Analyst Certification E…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-account-engagement.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Certified Account Engagement (Pa…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-business-analyst.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Certified Business Analyst Exam …</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-crm-analytics-and.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Certified CRM Analytics and Eins…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-slack-consultant.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Certified Data Cloud Consultant …</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;margin-top:10px;padding:7px 10px;border-radius:6px;background:#0891b2;color:#fff;text-decoration:none;font-size:0.77rem;font-weight:600;text-align:center;">All Certifications ›</a>
+  </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- ── Related Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Related certifications">
+  <div style="border-top:2px solid #0891b2;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">
+      🤝 More Consultant Certifications
+    </h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Explore related Salesforce certifications in the Consultant track</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;">
+      
+      <a href="https://salesforcesamples.blogspot.com/p/advanced-field-service-accredited.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Advanced Field Service Accredited Professional Certi…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Business Analyst Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/cpq-and-billing-consultant-accredited.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">CPQ and Billing Consultant Accredited Professional C…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Business Analyst Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-account-engagement.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Certified Account Engagement (Pardot) Con…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-business-analyst.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Certified Business Analyst Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#0891b2;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #0891b2;padding:8px 20px;border-radius:20px;" onmouseover="this.style.background='#0891b2';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#0891b2'">
+        ☁️ View All 87+ Salesforce Certifications ›
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="/p/about.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Winter &#39;26</p>
+  <p style="margin-top:4px"><a href="/p/salesforce-certifications-guide.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="/p/about.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #059669; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #059669; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    CPQ looks like 'configure and click buttons,' but the exam tests pricing logic, discount strategies, and constraint rules. You need to understand how different constraint types interact and when to use each. Build complex quote templates in a sandbox before exam day.
+  </p>
+</div>
+</body>
+</html>

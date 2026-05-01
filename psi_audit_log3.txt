@@ -1,0 +1,157 @@
+Fetching all blog URLs from Blogger API...
+Found 121 pages/posts
+
+[5/121] Perf: 95  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MC Engagement Foundations Exam Gui
+[3/121] Perf: 95  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Tableau Data Analyst Exam Guide 20
+[2/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Tableau Desktop Foundations Exam G
+[4/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Sales Foundations Exam Guide 2026
+[1/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce AI Associate Certification Exam Gu
+[6/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Technical Architect Review Board G
+[8/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Tableau Architect Exam Guide 2026
+[10/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  MuleSoft Platform Integration Architect Exam 
+[9/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Salesforce System Architect Exam Guide 2026
+[7/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Technical Architect Evaluation Exa
+[11/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MuleSoft Platform Architect I Exam
+[12/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Application Architect Exam Guide 2
+[14/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MuleSoft Integration Foundations E
+[13/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Tableau Consultant Exam Guide 2026
+[15/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MuleSoft Catalyst Consultant Exam 
+[18/121] Perf: 97  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Certification Sitemap 2026 – All 1
+[16/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Salesforce Tableau Server Administrator Exam 
+[17/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Platform Foundations Exam Guide 20
+[19/121] Perf: 97  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Certification Salary Guide 2026
+[20/121] Perf: 96  A11y: 92  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Certification Glossary 2026: 60+ K
+[21/121] Perf: 97  A11y: 92  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Exam Retake Policy & Recovery Plan
+[24/121] Perf: 97  A11y: 91  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  About KrishnaMohan – Salesforce Certification
+[22/121] Perf: 96  A11y: 92  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  How Long Does It Take to Get a Salesforce Cer
+[23/121] Perf: 96  A11y: 92  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Which Salesforce Certification to Get First? 
+[25/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce CTA Certification Path 2026
+[27/121] Perf: 97  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Process Automation Accredited Professional Ex
+[26/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Public Sector Solutions AP Exam Guide 2026
+[28/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Order Management Developer AP Exam Guide 2026
+[29/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Order Management Administrator AP Exam Guide 
+[30/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Net Zero Cloud Accredited Professional Exam G
+[31/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Media Cloud AP Exam Guide 2026
+[33/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Marketing Cloud Personalization AP Exam Guide
+[32/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Marketing Cloud Intelligence AP Exam Guide 20
+[34/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  MC Advanced Cross-Channel AP Exam Guide 2026
+[35/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Manufacturing Cloud AP Exam Guide 
+[36/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Salesforce Loyalty Management AP Exam Guide 2
+[39/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Financial Services Cloud AP Exam Guide 2026
+[38/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Health Cloud AP Exam Guide 2026
+[37/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Heroku Developer AP Exam Guide 202
+[40/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Energy & Utilities Cloud AP Exam Guide 2026
+[41/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  CPQ and Billing Consultant AP Exam Guide 2026
+[42/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Salesforce Contact Center AP Exam Guide 2026
+[44/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Consumer Goods Cloud AP Exam Guide
+[43/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Consumer Goods Cloud TPM AP Exam Guide 2026
+[45/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Communications Cloud AP Exam Guide
+[47/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  B2B Commerce for Administrators AP Exam Guide
+[46/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  B2B Commerce for Developers AP Exam Guide 202
+[49/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Accredited Professional Credential
+[48/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Advanced Field Service AP Exam Guide 2026
+[50/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Heroku Architect Exam Guide 2026
+[51/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce B2C Commerce Architect Exam Guide 
+[52/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce B2C Solution Architect Exam Guide 
+[54/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Development Lifecycle Architect Ex
+[53/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Salesforce B2B Solution Architect Exam Guide 
+[55/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Sharing & Visibility Architect Exa
+[57/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Identity & Access Management Archi
+[56/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Salesforce Integration Architect Exam Guide 2
+[58/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Platform Data Architect Exam Guide
+[60/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Platform Strategy Designer Exam Gu
+[59/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Business Analyst Certification Exa
+[61/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce UX Designer Exam Guide 2026
+[62/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MC Engagement Developer Exam Guide
+[64/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  MC Engagement Administrator Exam Guide 2026
+[63/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  MC Engagement Consultant Exam Guide 2026
+[65/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Marketing Cloud Email Specialist E
+[66/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MC Account Engagement Specialist 2
+[67/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MC Account Engagement Consultant 2
+[68/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Sales Professional Credential Exam
+[69/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  MuleSoft Hyperautomation Developer Exam Guide
+[70/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MuleSoft Developer II Exam Guide 2
+[72/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MuleSoft Developer Exam Guide 2026
+[71/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Salesforce Agentforce Specialist Exam Guide 2
+[73/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Slack Developer Exam Guide 2026
+[74/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce B2B Commerce Developer Exam Guide 
+[75/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Industries CPQ Developer Exam Guid
+[76/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce JavaScript Developer I Exam Guide 
+[77/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce OmniStudio Developer Exam Guide 20
+[78/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MC Developer Exam Guide 2026 (MCE-
+[80/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce B2C Commerce Cloud Developer Exam 
+[81/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Platform Developer II Exam Guide 2
+[83/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Slack Administrator Certification 
+[82/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Platform Developer I Exam Guide 20
+[84/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.1s  LCP:2.3s  Salesforce Slack Consultant Exam Guide 2026
+[88/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Education Cloud Consultant Exam Gu
+[85/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Nonprofit Success Pack Consultant 
+[87/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce OmniStudio Consultant Exam Guide 2
+[86/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MC Engagement Consultant Exam Guid
+[79/121] Perf: 97  A11y: 94  BP:100  SEO:100  FCP:1.9s  LCP:1.9s  Salesforce Platform App Builder Exam Guide 20
+[90/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce CRM Analytics & Einstein Consultan
+[91/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Data Cloud Consultant Exam Guide 2
+[89/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Nonprofit Cloud Consultant Exam Gu
+[92/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Revenue Cloud Consultant Exam Guid
+[93/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Field Service Consultant Exam Guid
+[94/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Experience Cloud Consultant Exam G
+[96/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Service Cloud Consultant Exam Guid
+[95/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Account Engagement Consultant Exam
+[97/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Sales Cloud Consultant Exam Guide 
+[98/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Marketing Cloud Administrator Exam
+[99/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce AI Specialist Certification Exam G
+[101/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce CPQ Specialist Certification Exam 
+[100/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Business Analyst Certification Exa
+[103/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Administrator Certification Exam G
+[102/121] Perf: 96  A11y: 94  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Advanced Administrator Exam Guide 
+[104/121] Perf: 96  A11y: 92  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  All Salesforce Certifications 2026
+[105/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Sales Professional Certifications 
+[106/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Designer Certifications 2026
+[107/121] Perf: 97  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Consultant Certifications 2026
+[108/121] Perf: 97  A11y:100  BP:100  SEO:100  FCP:2.0s  LCP:2.0s  Salesforce Marketer Certifications 2026
+[110/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Architect Certifications 2026
+[109/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.1s  LCP:2.1s  Salesforce Developer Certifications 2026
+[111/121] Perf: 97  A11y:100  BP:100  SEO:100  FCP:2.0s  LCP:2.0s  Salesforce Administrator Certifications 2026
+[112/121] Perf: 97  A11y: 97  BP:100  SEO:100  FCP:2.0s  LCP:2.0s  All Salesforce Certifications 2026
+[113/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MC Admin Certification Exam Guide 
+[114/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce AI Specialist Certification Exam G
+[115/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce CPQ Specialist Certification Exam 
+[116/121] Perf: 96  A11y: 96  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Platform App Builder Certification
+[117/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Industry & Data Cloud Certificatio
+[119/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Architect Certifications 2025 – Ma
+[118/121] Perf: 94  A11y:100  BP:100  SEO:100  FCP:2.3s  LCP:2.3s  Salesforce AI Specialist &amp; Agentforce Cer
+[120/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce MC & CPQ Certifications 2025 Study
+[121/121] Perf: 96  A11y:100  BP:100  SEO:100  FCP:2.2s  LCP:2.2s  Salesforce Certification Guide 2025
+
+Full results saved to psi_results.json
+
+======================================================================
+SUMMARY — 121 pages audited (MOBILE)
+======================================================================
+
+PERFORMANCE  avg=96  below-90=0
+
+ACCESSIBILITY  avg=97  below-90=0
+
+BEST-PRACTICES  avg=100  below-90=0
+
+SEO  avg=100  below-90=0
+
+======================================================================
+TOP FAILING AUDITS (across all pages)
+======================================================================
+  121 pages  Network dependency tree
+  121 pages  Reduce unused JavaScript
+  121 pages  Document request latency
+  121 pages  Render blocking requests
+  121 pages  Avoid multiple page redirects
+  121 pages  Use efficient cache lifetimes
+  121 pages  Minify CSS
+  121 pages  First Contentful Paint
+   64 pages  Background and foreground colors do not have a sufficient contrast ratio.
+    8 pages  Links rely on color to be distinguishable.
+    2 pages  Speed Index
+    1 pages  Touch targets do not have sufficient size or spacing.
+    1 pages  Forced reflow
+    1 pages  Max Potential First Input Delay
+    1 pages  Document does not have a main landmark.

@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salesforce Certifications Blog – Complete Setup Guide</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f0f4f8; color: #1a1a1a; line-height: 1.6; }
+  .page { max-width: 960px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-size: 1.8rem; font-weight: 800; color: #032d60; border-bottom: 4px solid #0070d2; padding-bottom: 12px; margin-bottom: 8px; }
+  .meta { font-size: .85rem; color: #666; margin-bottom: 32px; }
+  h2 { font-size: 1.25rem; font-weight: 700; color: #032d60; margin: 36px 0 12px; padding: 10px 14px; background: #e8f0fe; border-left: 4px solid #0070d2; border-radius: 0 6px 6px 0; }
+  h3 { font-size: 1rem; font-weight: 700; color: #0070d2; margin: 20px 0 8px; }
+  p { margin-bottom: 10px; }
+  ul, ol { margin: 8px 0 14px 24px; }
+  li { margin-bottom: 5px; }
+  code { background: #e8ecf0; padding: 2px 6px; border-radius: 3px; font-family: 'Courier New', monospace; font-size: .88em; color: #c0392b; }
+  pre { background: #1e2533; color: #e8eaf6; padding: 18px 20px; border-radius: 8px; overflow-x: auto; margin: 12px 0 20px; font-family: 'Courier New', monospace; font-size: .85rem; line-height: 1.55; }
+  pre code { background: none; color: inherit; padding: 0; font-size: inherit; }
+  .card { background: #fff; border-radius: 10px; border: 1px solid #dee2e6; padding: 18px 22px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+  .warn { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 12px 16px; border-radius: 0 6px 6px 0; margin: 12px 0; }
+  .info { background: #e3f2fd; border-left: 4px solid #0070d2; padding: 12px 16px; border-radius: 0 6px 6px 0; margin: 12px 0; }
+  .ok { background: #e8f5e9; border-left: 4px solid #10b981; padding: 12px 16px; border-radius: 0 6px 6px 0; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: .88rem; }
+  th { background: #032d60; color: #fff; padding: 8px 12px; text-align: left; }
+  td { padding: 7px 12px; border-bottom: 1px solid #dee2e6; }
+  tr:nth-child(even) td { background: #f8f9fa; }
+  .toc { background: #fff; border-radius: 10px; border: 1px solid #dee2e6; padding: 18px 22px; margin-bottom: 30px; }
+  .toc ol { margin-left: 20px; }
+  .toc li { margin-bottom: 4px; }
+  .toc a { color: #0070d2; text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  .step { display: flex; gap: 12px; margin-bottom: 10px; align-items: flex-start; }
+  .step-num { background: #0070d2; color: #fff; border-radius: 50%; width: 26px; height: 26px; min-width: 26px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .82rem; margin-top: 2px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: .75rem; font-weight: 700; margin-left: 6px; }
+  .badge-green { background: #e8f5e9; color: #10b981; }
+  .badge-yellow { background: #fff8e1; color: #f59e0b; }
+  .badge-red { background: #fce4ec; color: #e53e3e; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>Salesforce Certifications Guide – Complete Blog Setup</h1>
+<p class="meta">Blog: <strong>salesforcesamples.blogspot.com</strong> &nbsp;|&nbsp; Blog ID: <code>2970751047681084253</code> &nbsp;|&nbsp; Last updated: March 2026</p>
+
+<div class="toc">
+  <strong>Table of Contents</strong>
+  <ol>
+    <li><a href="#overview">Overview & Architecture</a></li>
+    <li><a href="#theme">Theme & Custom CSS</a></li>
+    <li><a href="#widget">Homepage Widget (HTML/JS)</a></li>
+    <li><a href="#navtabs">Navigation Tab URLs</a></li>
+    <li><a href="#api">Blogger API Upload Script</a></li>
+    <li><a href="#pending">Pending Posts (21 remaining)</a></li>
+    <li><a href="#steps">Manual Steps Checklist</a></li>
+    <li><a href="#troubleshooting">Troubleshooting & Known Issues</a></li>
+  </ol>
+</div>
+
+<!-- ===== SECTION 1 ===== -->
+<h2 id="overview">1. Overview &amp; Architecture</h2>
+<div class="card">
+  <h3>How the blog is structured</h3>
+  <ul>
+    <li><strong>~124 posts</strong> — one per Salesforce certification (study guides, exam details)</li>
+    <li><strong>Static pages</strong> — Certifications Index, About, Beginner Guide, Study Time, Retake Policy, Glossary</li>
+    <li><strong>Homepage</strong> — shows a custom certification directory widget (not the post feed)</li>
+    <li><strong>Nav tabs</strong> — link to "hub" posts that list certifications by track</li>
+  </ul>
+
+  <h3>Key design decisions</h3>
+  <ul>
+    <li>Homepage widget is a Blogger gadget (HTML/JavaScript) placed in the <strong>Cross-Column 2</strong> section</li>
+    <li>The widget JS detects the homepage via <code>window.location.pathname === '/'</code> and adds the class <code>sf-homepage</code> to <code>&lt;body&gt;</code></li>
+    <li>CSS uses <code>body.sf-homepage</code> to hide the post feed (date headers, post cards, pagination) on the homepage only</li>
+    <li>All other pages show full post content — no truncation</li>
+  </ul>
+
+  <div class="warn">
+    <strong>Important — Blogger body class bug:</strong> The theme JavaScript does <code>body.className.replace('loading', '')</code> and never adds <code>item-page</code>, <code>single</code>, or any post-type class. Any CSS that targets <code>body.item-page</code> or <code>body.single</code> will NEVER fire. Use only classes that you add yourself via JavaScript.
+  </div>
+</div>
+
+<!-- ===== SECTION 2 ===== -->
+<h2 id="theme">2. Theme &amp; Custom CSS</h2>
+<div class="card">
+  <p>Go to <strong>Blogger → Theme → Customize → Advanced → Add CSS</strong> and paste the full CSS below (replace everything).</p>
+  <p>Alternatively: <strong>Theme → Edit HTML</strong> → find <code>&lt;/head&gt;</code> → paste the CSS inside a <code>&lt;style&gt;</code> tag.</p>
+
+  <div class="info">File: <code>blogger-custom.css</code> in your local project folder</div>
+
+<pre><code>/* ===== SALESFORCE CERTIFICATIONS GUIDE – CUSTOM THEME ===== */
+
+/* === HEADER === */
+.header-outer {
+  background: linear-gradient(135deg, #032d60 0%, #0070d2 100%) !important;
+  border-bottom: 4px solid #00a1e0 !important;
+}
+.Header h1, .Header h1 a {
+  color: #ffffff !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 2rem !important;
+  text-shadow: none !important;
+  font-weight: 800 !important;
+}
+.Header .description, .Header .description span {
+  color: rgba(255,255,255,0.85) !important;
+  font-size: 1rem !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+}
+.header-inner .Header .titlewrapper,
+.header-inner .Header .descriptionwrapper {
+  padding: 16px 30px 6px !important;
+}
+
+/* === BODY / BACKGROUND === */
+body {
+  background: #eef2f7 !important;
+  background-image: none !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  color: #1a1a1a !important;
+  padding: 0 !important;
+}
+.content-outer {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12) !important;
+}
+.content-inner { background: #f8f9fa !important; }
+
+/* === NAVIGATION TABS === */
+.tabs-inner .widget ul {
+  background: #032d60 !important;
+  border-bottom: 3px solid #00a1e0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+}
+.tabs-inner .widget li a {
+  color: rgba(255,255,255,0.85) !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  padding: 11px 14px !important;
+  border: none !important;
+  border-right: 1px solid rgba(255,255,255,0.12) !important;
+  text-transform: none !important;
+  transition: background 0.2s !important;
+}
+.tabs-inner .widget li.selected a,
+.tabs-inner .widget li a:hover {
+  background: #00a1e0 !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+div.widget > h2,
+div.widget h2.title {
+  color: #032d60 !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 0.8rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  border-bottom: 2px solid #0070d2 !important;
+  padding-bottom: 6px !important;
+  margin-bottom: 12px !important;
+}
+
+/* === POST CARDS === */
+.post-outer {
+  background: #ffffff !important;
+  border-radius: 10px !important;
+  border: 1px solid #dee2e6 !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06) !important;
+  overflow: hidden !important;
+  margin-bottom: 16px !important;
+}
+h3.post-title {
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+  padding: 14px 18px 10px !important;
+  border-bottom: 1px solid #f0f4f8 !important;
+}
+h3.post-title a { color: #032d60 !important; text-decoration: none !important; }
+h3.post-title a:hover { color: #0070d2 !important; text-decoration: underline !important; }
+
+/* Post body: full content by default (single post pages) */
+.post-body {
+  padding: 10px 18px !important;
+  font-size: 0.85rem !important;
+  color: #555 !important;
+  line-height: 1.5 !important;
+}
+/* Hide embedded style/script text leaking as visible content */
+.post-body style, .post-body script, .post-body noscript { display: none !important; }
+
+/* "Read more" footer */
+.post-footer {
+  background: #f8f9fa !important;
+  border-top: 1px solid #dee2e6 !important;
+  padding: 10px 18px !important;
+  font-size: 0.8rem !important;
+}
+
+/* === DATE HEADER === */
+h2.date-header span {
+  background: #032d60 !important;
+  color: #fff !important;
+  padding: 3px 12px !important;
+  border-radius: 4px !important;
+  font-size: 0.72rem !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  letter-spacing: 0.04em !important;
+}
+
+/* === LINKS === */
+a:link { color: #0070d2 !important; }
+a:visited { color: #5e6e82 !important; }
+a:hover { color: #032d60 !important; }
+
+/* === PAGINATION === */
+.blog-pager {
+  background: transparent !important;
+  padding: 20px 0 !important;
+  text-align: center !important;
+}
+.blog-pager-older-link, .blog-pager-newer-link, .home-link {
+  background: #0070d2 !important;
+  color: #fff !important;
+  padding: 9px 18px !important;
+  border-radius: 6px !important;
+  font-weight: 600 !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 0.85rem !important;
+  text-decoration: none !important;
+  margin: 0 4px !important;
+}
+.blog-pager-older-link:hover, .blog-pager-newer-link:hover { background: #032d60 !important; }
+
+/* === FOOTER === */
+.footer-outer { background: #032d60 !important; }
+.footer-outer .widget-content { color: rgba(255,255,255,0.7) !important; font-size: 0.82rem !important; text-align: center !important; padding: 16px !important; }
+.footer-outer a { color: #7fc6e8 !important; }
+
+/* === MAIN CONTENT AREA === */
+.main-inner { background: #f8f9fa !important; padding-top: 16px !important; }
+.column-center-inner { max-width: 760px !important; }
+
+/* === SIDEBAR === */
+.sidebar .widget { background: #fff !important; border-radius: 8px !important; border: 1px solid #dee2e6 !important; padding: 16px !important; margin-bottom: 16px !important; }
+
+/* Remove brown background from body background repeat */
+body, .body-fauxcolumn-outer .fauxcolumn-inner { background-image: none !important; }
+
+/* ===================================================
+   HOMEPAGE — hide post feed, show widget only
+   sf-homepage class is added by the widget JS
+   =================================================== */
+body.sf-homepage .post-outer,
+body.sf-homepage h2.date-header,
+body.sf-homepage .blog-pager {
+  display: none !important;
+}</code></pre>
+</div>
+
+<!-- ===== SECTION 3 ===== -->
+<h2 id="widget">3. Homepage Widget (HTML/JavaScript)</h2>
+<div class="card">
+  <p>This widget is placed as a <strong>HTML/JavaScript gadget</strong> in <strong>Layout → Cross-Column 2</strong>.</p>
+  <p>To update: <strong>Layout → click the gadget pencil icon → replace all content → Save</strong></p>
+  <div class="info">File: <code>homepage-widget.html</code> in your local project folder</div>
+
+  <div class="ok">
+    <strong>How homepage detection works:</strong><br>
+    The script checks <code>window.location.pathname === '/'</code>. If true (homepage), it adds <code>sf-homepage</code> to <code>document.body</code>. The CSS rule <code>body.sf-homepage .post-outer { display: none }</code> then hides the post feed, showing only the certification directory widget.
+  </div>
+
+  <h3>Key JavaScript section (homepage detection + body class)</h3>
+<pre><code>(function(){
+  // Only show widget on the homepage
+  var path=window.location.pathname;
+  var isHome=(path==='/'||path===''||path==='/index.html');
+  if(!isHome){
+    var el=document.getElementById('sfcert-dir');
+    if(el)el.style.display='none';
+    return;
+  }
+  // Mark body so CSS hides the post feed on homepage
+  document.body.classList.add('sf-homepage');
+
+  function sfToggle(hd){
+    var box=hd.parentElement;
+    var links=box.querySelector('.track-links');
+    var open=links.classList.toggle('open');
+    hd.classList.toggle('open',open);
+  }
+  window.sfToggle=sfToggle;
+
+  // Search/filter logic
+  var inp=document.getElementById('sfcert-search');
+  if(!inp)return;
+  inp.addEventListener('input',function(){
+    var q=this.value.toLowerCase().trim();
+    var boxes=document.querySelectorAll('#sfcert-tracks .track-box');
+    boxes.forEach(function(box){
+      var links=box.querySelectorAll('.track-links a');
+      var vis=0;
+      links.forEach(function(a){
+        var match=!q||a.textContent.toLowerCase().includes(q);
+        a.classList.toggle('cert-hidden',!match);
+        if(match)vis++;
+      });
+      box.classList.toggle('track-hidden',q&&vis===0);
+      if(q&&vis>0){
+        box.querySelector('.track-links').classList.add('open');
+        box.querySelector('.track-hd').classList.add('open');
+      }
+    });
+  });
+})();</code></pre>
+</div>
+
+<!-- ===== SECTION 4 ===== -->
+<h2 id="navtabs">4. Navigation Tab URLs</h2>
+<div class="card">
+  <p>Nav tabs are configured in <strong>Layout → Pages widget</strong>. Update each tab to point to the correct blog post URL (not static page URLs like <code>/p/salesforce-administrator.html</code> — those are empty).</p>
+
+  <div class="warn">The old <code>/p/salesforce-administrator.html</code>-style URLs pointed to blank static pages. The correct URLs are the blog posts listed below.</div>
+
+  <table>
+    <tr><th>Tab Name</th><th>Correct URL</th></tr>
+    <tr><td>All Tracks</td><td><code>https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html</code></td></tr>
+    <tr><td>Administrator</td><td><code>https://salesforcesamples.blogspot.com/2026/03/salesforce-administrator-certifications.html</code></td></tr>
+    <tr><td>Consultant</td><td><code>https://salesforcesamples.blogspot.com/2026/03/salesforce-consultant-certifications.html</code></td></tr>
+    <tr><td>Developer</td><td><code>https://salesforcesamples.blogspot.com/2026/03/salesforce-developer-certifications.html</code></td></tr>
+    <tr><td>Architect</td><td><code>https://salesforcesamples.blogspot.com/2026/03/salesforce-architect-certifications.html</code></td></tr>
+    <tr><td>Marketer</td><td><code>https://salesforcesamples.blogspot.com/2026/03/salesforce-marketer-certifications-2025.html</code></td></tr>
+    <tr><td>Designer</td><td><code>https://salesforcesamples.blogspot.com/2026/03/salesforce-designer-certifications-2025.html</code></td></tr>
+    <tr><td>Accredited Professional</td><td><code>https://salesforcesamples.blogspot.com/2026/03/salesforce-accredited-professional.html</code></td></tr>
+  </table>
+</div>
+
+<!-- ===== SECTION 5 ===== -->
+<h2 id="api">5. Blogger API Upload Script</h2>
+<div class="card">
+  <p>File: <code>blogger_upload.py</code> — uploads local HTML files to Blogger via the API.</p>
+
+  <h3>One-time Setup</h3>
+  <ol>
+    <li>Go to <a href="https://console.cloud.google.com/" target="_blank">console.cloud.google.com</a></li>
+    <li>Create/select a project → <strong>APIs &amp; Services → Library → Blogger API v3 → Enable</strong></li>
+    <li>Go to <strong>APIs &amp; Services → Credentials → Create Credentials → OAuth 2.0 Client ID</strong></li>
+    <li>Choose <strong>Desktop app</strong> → Create → Download JSON → save as <code>credentials.json</code> in the project folder</li>
+    <li>Run: <code>pip3 install google-auth-oauthlib google-api-python-client</code></li>
+  </ol>
+
+  <h3>Running the upload</h3>
+<pre><code># First run — opens browser for Google login
+python3 blogger_upload.py
+
+# Subsequent runs — uses saved token.json (no browser needed)
+python3 blogger_upload.py</code></pre>
+
+  <h3>What it does</h3>
+  <ul>
+    <li><strong>Step 1:</strong> Updates ~120 existing posts using IDs from <code>/tmp/post_file_map.json</code></li>
+    <li><strong>Step 2:</strong> Creates 5 new static pages (About, Beginner Guide, Study Time, Retake Policy, Glossary)</li>
+    <li><strong>Step 3:</strong> Updates the certifications index page</li>
+  </ul>
+
+  <div class="warn">
+    <strong>API Quota:</strong> Blogger API allows ~100 requests per 100 seconds and has a daily quota. If you get 429 errors, wait until the next day and re-run. The script has built-in retry logic and rate limiting (0.6s between requests, 5s pause every 10 requests).
+  </div>
+
+  <h3>Post-file map fix (stale IDs)</h3>
+  <p>If posts were deleted and recreated, the IDs in <code>post_file_map.json</code> become stale and return 404. To fix:</p>
+<pre><code># Fetch all live posts and re-match by title
+import json, re
+from pathlib import Path
+
+# 1. Fetch live posts from Blogger API
+service = get_service()
+all_posts = []
+token = None
+while True:
+    resp = service.posts().list(blogId=BLOG_ID, maxResults=500,
+                                pageToken=token, status='live').execute()
+    all_posts.extend(resp.get('items', []))
+    token = resp.get('nextPageToken')
+    if not token:
+        break
+
+# 2. Normalize titles and match to local files
+def normalize(t):
+    return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
+
+live_by_title = {normalize(p['title']): p for p in all_posts}
+
+# 3. Build new map file from generated-pages/ directory
+BLOG_DIR = Path('generated-pages')
+matches = []
+for f in BLOG_DIR.glob('*.html'):
+    content = f.read_text(encoding='utf-8')
+    m = re.search(r'&lt;meta property="og:title" content="([^"]*)"', content)
+    if not m:
+        continue
+    title = m.group(1)
+    key = normalize(title)
+    if key in live_by_title:
+        matches.append({
+            'file': f.name,
+            'post_id': live_by_title[key]['id'],
+            'post_title': title
+        })
+
+with open('/tmp/post_file_map.json', 'w') as out:
+    json.dump({'matches': matches}, out, indent=2)</code></pre>
+</div>
+
+<!-- ===== SECTION 6 ===== -->
+<h2 id="pending">6. Pending Posts (21 still to create)</h2>
+<div class="card">
+  <p>These posts could not be created due to API quota exhaustion. Re-run the upload script the next day when quota resets.</p>
+  <div class="warn">These are in <code>generated-pages/</code> locally but do NOT yet exist on Blogger. The homepage widget links to <code>/p/...</code> static page URLs for these — they will show 404 until the posts are created.</div>
+
+  <table>
+    <tr><th>#</th><th>Certification</th><th>Track</th><th>Status</th></tr>
+    <tr><td>1</td><td>Net Zero Cloud Accredited Professional</td><td>Accredited Professional</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>2</td><td>Order Management Administrator AP</td><td>Accredited Professional</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>3</td><td>Order Management Developer AP</td><td>Accredited Professional</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>4</td><td>AI Associate</td><td>Associate</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>5</td><td>B2B Commerce Developer</td><td>Developer</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>6</td><td>B2B Solution Architect</td><td>Architect</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>7</td><td>Nonprofit Cloud Consultant</td><td>Consultant</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>8</td><td>Nonprofit Success Pack Consultant</td><td>Consultant</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>9</td><td>OmniStudio Consultant</td><td>Consultant</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>10</td><td>Certified Technical Architect (CTA)</td><td>Architect</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>11</td><td>Health Cloud Accredited Professional</td><td>Accredited Professional</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>12</td><td>Heroku Architect</td><td>Architect</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>13</td><td>Heroku Developer Accredited Professional</td><td>Accredited Professional</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>14</td><td>Marketing Cloud Certifications Comparison</td><td>Marketer</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>15</td><td>MuleSoft Developer I</td><td>Developer</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>16</td><td>MuleSoft Developer II</td><td>Developer</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>17</td><td>OmniStudio Developer</td><td>Developer</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>18</td><td>Platform Developer I</td><td>Developer</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>19</td><td>Platform Foundations</td><td>Associate</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>20</td><td>Slack Administrator</td><td>Administrator</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+    <tr><td>21</td><td>Slack Consultant</td><td>Consultant</td><td><span class="badge badge-yellow">Pending</span></td></tr>
+  </table>
+</div>
+
+<!-- ===== SECTION 7 ===== -->
+<h2 id="steps">7. Manual Steps Checklist</h2>
+<div class="card">
+  <h3>Apply CSS changes</h3>
+  <div class="step"><div class="step-num">1</div><div>Go to <strong>Blogger → Theme → Customize → Advanced → Add CSS</strong></div></div>
+  <div class="step"><div class="step-num">2</div><div>Select all existing CSS and delete it</div></div>
+  <div class="step"><div class="step-num">3</div><div>Paste the full CSS from Section 2 (or from <code>blogger-custom.css</code>)</div></div>
+  <div class="step"><div class="step-num">4</div><div>Click <strong>Apply to Blog</strong></div></div>
+
+  <h3 style="margin-top:20px">Apply widget changes</h3>
+  <div class="step"><div class="step-num">1</div><div>Go to <strong>Blogger → Layout</strong></div></div>
+  <div class="step"><div class="step-num">2</div><div>Find the gadget called <em>"Salesforce Certifications D..."</em> in <strong>Cross-Column 2</strong></div></div>
+  <div class="step"><div class="step-num">3</div><div>Click the pencil (edit) icon</div></div>
+  <div class="step"><div class="step-num">4</div><div>Select all content and replace with the full content from <code>homepage-widget.html</code></div></div>
+  <div class="step"><div class="step-num">5</div><div>Click <strong>Save</strong></div></div>
+
+  <h3 style="margin-top:20px">Fix nav tab URLs</h3>
+  <div class="step"><div class="step-num">1</div><div>Go to <strong>Blogger → Layout → Pages widget → Edit</strong></div></div>
+  <div class="step"><div class="step-num">2</div><div>Update each tab URL using the table in Section 4</div></div>
+  <div class="step"><div class="step-num">3</div><div>Save</div></div>
+
+  <h3 style="margin-top:20px">Create 21 pending posts</h3>
+  <div class="step"><div class="step-num">1</div><div>Wait for Blogger API daily quota to reset (midnight Pacific time)</div></div>
+  <div class="step"><div class="step-num">2</div><div>Run <code>python3 blogger_upload.py</code> — the script will skip already-updated posts and only create the missing ones</div></div>
+  <div class="step"><div class="step-num">3</div><div>Verify all 21 are created at <a href="https://salesforcesamples.blogspot.com" target="_blank">salesforcesamples.blogspot.com</a></div></div>
+
+  <h3 style="margin-top:20px">Submit sitemap to Google</h3>
+  <div class="step"><div class="step-num">1</div><div>Go to <a href="https://search.google.com/search-console" target="_blank">Google Search Console</a></div></div>
+  <div class="step"><div class="step-num">2</div><div>Add property: <code>salesforcesamples.blogspot.com</code></div></div>
+  <div class="step"><div class="step-num">3</div><div>Go to <strong>Sitemaps</strong> → Submit: <code>https://salesforcesamples.blogspot.com/sitemap.xml</code></div></div>
+</div>
+
+<!-- ===== SECTION 8 ===== -->
+<h2 id="troubleshooting">8. Troubleshooting &amp; Known Issues</h2>
+<div class="card">
+
+  <h3>Issue: Blog shows "Invalid expression ' == index'" error</h3>
+  <div class="info"><strong>Cause:</strong> The live theme XML got corrupted (can happen after manual theme edits).<br>
+  <strong>Fix:</strong> Go to <strong>Blogger → Theme → three-dot menu → Restore → upload <code>theme-2970751047681084253.xml</code></strong> from your local project folder.</div>
+
+  <h3>Issue: Post content is blank / only title shows</h3>
+  <div class="info"><strong>Cause:</strong> CSS was hiding <code>.post-body</code> content. Make sure you are using the latest CSS from Section 2 which removes all content truncation. The old CSS had <code>max-height: 72px; overflow: hidden</code> on <code>.post-body</code> which should be removed.<br>
+  <strong>Fix:</strong> Re-apply the CSS from Section 2.</div>
+
+  <h3>Issue: Nav tab shows blank page</h3>
+  <div class="info"><strong>Cause:</strong> The tab is pointing to an empty static page (e.g., <code>/p/salesforce-administrator.html</code>).<br>
+  <strong>Fix:</strong> Update the tab URL to the actual blog post URL from the table in Section 4.</div>
+
+  <h3>Issue: Homepage still shows post list instead of widget</h3>
+  <div class="info"><strong>Cause:</strong> Either the widget gadget hasn't been saved yet, or the CSS hasn't been applied.<br>
+  <strong>Fix:</strong><br>
+  1. Confirm the gadget content was saved (Layout → Cross-Column 2 gadget → Edit → verify the JS is there)<br>
+  2. Confirm the CSS was applied (Customize → Add CSS → verify the <code>body.sf-homepage</code> rule is there)<br>
+  3. Hard-refresh the browser: Cmd+Shift+R (Mac) or Ctrl+Shift+R (Windows)</div>
+
+  <h3>Issue: API upload returns 429 (quota exceeded)</h3>
+  <div class="info"><strong>Cause:</strong> Blogger API daily quota hit (typically ~1000 write requests/day per project).<br>
+  <strong>Fix:</strong> Wait until midnight Pacific time and re-run. The script handles retries automatically. You can also create a new Google Cloud project with a new OAuth credential to get a fresh quota.</div>
+
+  <h3>Issue: API upload returns 404 for post updates</h3>
+  <div class="info"><strong>Cause:</strong> Post IDs in <code>post_file_map.json</code> are stale — posts were deleted and recreated with new IDs.<br>
+  <strong>Fix:</strong> Use the re-matching script from Section 5 to fetch live posts and rebuild the map file.</div>
+
+  <h3>Issue: Widget added to layout but disappeared after theme restore</h3>
+  <div class="info"><strong>Cause:</strong> Theme XML restores can sometimes reset layout gadgets (not always — depends on whether layout data is embedded in the XML).<br>
+  <strong>Fix:</strong> Go to <strong>Layout → Add a Gadget → Cross-Column 2 section → HTML/JavaScript</strong> → paste the full content from <code>homepage-widget.html</code> → Save.</div>
+
+  <h3>CSS body class reference</h3>
+  <table>
+    <tr><th>Body class</th><th>When it's set</th><th>Who sets it</th></tr>
+    <tr><td><code>loading</code></td><td>While page is loading</td><td>Theme JS (Blogger)</td></tr>
+    <tr><td><code>sf-homepage</code></td><td>When pathname is <code>/</code></td><td>Our widget JS</td></tr>
+    <tr><td><code>item-page</code></td><td>NEVER</td><td>Was supposed to be set by theme JS, but the JS has a bug and never sets it</td></tr>
+    <tr><td><code>single</code></td><td>NEVER</td><td>Same as above — do not use in CSS</td></tr>
+  </table>
+</div>
+
+<div style="margin-top:40px;padding:16px;background:#032d60;border-radius:10px;color:rgba(255,255,255,.8);font-size:.82rem;text-align:center">
+  Salesforce Certifications Guide · salesforcesamples.blogspot.com · Blog ID: 2970751047681084253 · Updated March 2026
+</div>
+
+</div><!-- .page -->
+</body>
+</html>

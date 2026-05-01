@@ -1,0 +1,197 @@
+/* ===== SALESFORCE CERTIFICATIONS GUIDE – CUSTOM THEME ===== */
+
+/* === HEADER === */
+.header-outer {
+  background: linear-gradient(135deg, #032d60 0%, #0070d2 100%) !important;
+  border-bottom: 4px solid #00a1e0 !important;
+}
+.Header h1, .Header h1 a {
+  color: #ffffff !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 2rem !important;
+  text-shadow: none !important;
+  font-weight: 800 !important;
+}
+.Header .description, .Header .description span {
+  color: rgba(255,255,255,0.85) !important;
+  font-size: 1rem !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+}
+.header-inner .Header .titlewrapper,
+.header-inner .Header .descriptionwrapper {
+  padding: 16px 30px 6px !important;
+}
+
+/* === BODY / BACKGROUND === */
+body {
+  background: #eef2f7 !important;
+  background-image: none !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  color: #1a1a1a !important;
+  padding: 0 !important;
+}
+.content-outer {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12) !important;
+}
+.content-inner { background: #f8f9fa !important; }
+
+/* === NAVIGATION TABS === */
+.tabs-inner .widget ul {
+  background: #032d60 !important;
+  border-bottom: 3px solid #00a1e0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+}
+.tabs-inner .widget li a {
+  color: rgba(255,255,255,0.85) !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  padding: 11px 14px !important;
+  border: none !important;
+  border-right: 1px solid rgba(255,255,255,0.12) !important;
+  text-transform: none !important;
+  transition: background 0.2s !important;
+}
+.tabs-inner .widget li.selected a,
+.tabs-inner .widget li a:hover {
+  background: #00a1e0 !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+div.widget > h2,
+div.widget h2.title {
+  color: #032d60 !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 0.8rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  border-bottom: 2px solid #0070d2 !important;
+  padding-bottom: 6px !important;
+  margin-bottom: 12px !important;
+}
+
+/* === POST CARDS === */
+.post-outer {
+  background: #ffffff !important;
+  border-radius: 10px !important;
+  border: 1px solid #dee2e6 !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06) !important;
+  overflow: hidden !important;
+  margin-bottom: 16px !important;
+}
+h3.post-title {
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  margin: 0 !important;
+  padding: 14px 18px 10px !important;
+  border-bottom: 1px solid #f0f4f8 !important;
+}
+h3.post-title a { color: #032d60 !important; text-decoration: none !important; }
+h3.post-title a:hover { color: #0070d2 !important; text-decoration: underline !important; }
+
+/* Post body: ALWAYS show full content — override any old truncation rules */
+.post-body,
+.entry-content,
+div.post-body {
+  max-height: none !important;
+  height: auto !important;
+  overflow: visible !important;
+  padding: 10px 18px !important;
+  font-size: 0.85rem !important;
+  color: #555 !important;
+  line-height: 1.5 !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  clip: auto !important;
+  position: static !important;
+}
+/* Kill any fade-out gradient overlay from old CSS */
+.post-body::after,
+.post-body::before,
+.entry-content::after,
+.entry-content::before {
+  display: none !important;
+  content: none !important;
+  height: 0 !important;
+  background: none !important;
+}
+/* Hide embedded style/script text leaking as visible content */
+.post-body style, .post-body script, .post-body noscript { display: none !important; }
+
+/* "Read more" footer */
+.post-footer {
+  background: #f8f9fa !important;
+  border-top: 1px solid #dee2e6 !important;
+  padding: 10px 18px !important;
+  font-size: 0.8rem !important;
+}
+
+/* === DATE HEADER === */
+h2.date-header span {
+  background: #032d60 !important;
+  color: #fff !important;
+  padding: 3px 12px !important;
+  border-radius: 4px !important;
+  font-size: 0.72rem !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  letter-spacing: 0.04em !important;
+}
+
+/* === LINKS === */
+a:link { color: #0070d2 !important; }
+a:visited { color: #5e6e82 !important; }
+a:hover { color: #032d60 !important; }
+
+/* === PAGINATION === */
+.blog-pager {
+  background: transparent !important;
+  padding: 20px 0 !important;
+  text-align: center !important;
+}
+.blog-pager-older-link, .blog-pager-newer-link, .home-link {
+  background: #0070d2 !important;
+  color: #fff !important;
+  padding: 9px 18px !important;
+  border-radius: 6px !important;
+  font-weight: 600 !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: 0.85rem !important;
+  text-decoration: none !important;
+  margin: 0 4px !important;
+}
+.blog-pager-older-link:hover, .blog-pager-newer-link:hover { background: #032d60 !important; }
+
+/* === FOOTER === */
+.footer-outer { background: #032d60 !important; }
+.footer-outer .widget-content { color: rgba(255,255,255,0.7) !important; font-size: 0.82rem !important; text-align: center !important; padding: 16px !important; }
+.footer-outer a { color: #7fc6e8 !important; }
+
+/* === MAIN CONTENT AREA === */
+.main-inner { background: #f8f9fa !important; padding-top: 16px !important; }
+.column-center-inner { max-width: 760px !important; }
+
+/* === SIDEBAR === */
+.sidebar .widget { background: #fff !important; border-radius: 8px !important; border: 1px solid #dee2e6 !important; padding: 16px !important; margin-bottom: 16px !important; }
+
+/* Remove brown background from body background repeat */
+body, .body-fauxcolumn-outer .fauxcolumn-inner { background-image: none !important; }
+
+/* ===================================================
+   HOMEPAGE — hide post feed, show widget only
+   sf-homepage class is added by the widget JS
+   =================================================== */
+
+/* Make sure posts are VISIBLE on all pages first */
+.post-outer { display: block !important; }
+
+/* Then hide only on homepage */
+body.sf-homepage .post-outer,
+body.sf-homepage h2.date-header,
+body.sf-homepage .blog-pager {
+  display: none !important;
+}

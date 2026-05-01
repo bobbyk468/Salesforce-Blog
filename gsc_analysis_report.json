@@ -1,0 +1,100 @@
+{
+  "analyzed_date": "2026-04-20T13:34:32.616795",
+  "total_issues": 102,
+  "critical_count": 65,
+  "issues": {
+    "Redirect error": {
+      "count": 64,
+      "source": "Website",
+      "status": "Started",
+      "severity": "CRITICAL",
+      "description": "URLs with broken redirect chains or malformed redirects"
+    },
+    "Page with redirect": {
+      "count": 14,
+      "source": "Website",
+      "status": "Started",
+      "severity": "MEDIUM",
+      "description": "Pages that redirect to another URL (may be intentional)"
+    },
+    "Blocked by robots.txt": {
+      "count": 5,
+      "source": "Website",
+      "status": "Started",
+      "severity": "INFO",
+      "description": "Pages blocked by robots.txt (expected with new robots.txt)"
+    },
+    "Not found (404)": {
+      "count": 1,
+      "source": "Website",
+      "status": "Started",
+      "severity": "CRITICAL",
+      "description": "Pages that return 404 error"
+    },
+    "Crawled - currently not indexed": {
+      "count": 5,
+      "source": "Google systems",
+      "status": "Started",
+      "severity": "MEDIUM",
+      "description": "Pages crawled but not added to index (may index later)"
+    },
+    "Alternate page with proper canonical tag": {
+      "count": 3,
+      "source": "Website",
+      "status": "Passed",
+      "severity": "OK",
+      "description": "Duplicate pages with correct canonical tags (expected)"
+    },
+    "Discovered - currently not indexed": {
+      "count": 10,
+      "source": "Google systems",
+      "status": "Passed",
+      "severity": "LOW",
+      "description": "Pages found but not crawled yet (will be indexed naturally)"
+    }
+  },
+  "action_items": [
+    {
+      "priority": 1,
+      "issue": "Redirect error",
+      "pages": 64,
+      "action": "Fix broken redirects"
+    },
+    {
+      "priority": 2,
+      "issue": "Not found (404)",
+      "pages": 1,
+      "action": "Identify and fix 404 page"
+    },
+    {
+      "priority": 3,
+      "issue": "Page with redirect",
+      "pages": 14,
+      "action": "Monitor (expected)"
+    },
+    {
+      "priority": 4,
+      "issue": "Crawled - not indexed",
+      "pages": 5,
+      "action": "Monitor"
+    },
+    {
+      "priority": 5,
+      "issue": "Blocked by robots.txt",
+      "pages": 5,
+      "action": "No action (expected)"
+    },
+    {
+      "priority": 6,
+      "issue": "Discovered - not indexed",
+      "pages": 10,
+      "action": "Wait (expected)"
+    },
+    {
+      "priority": 7,
+      "issue": "Canonical tags",
+      "pages": 3,
+      "action": "No action (expected)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Robots.txt for salesforcesamples.blogspot.com
+
+User-agent: *
+Disallow: /201
+Disallow: /202
+Disallow: /*/
+Disallow: /feeds/
+Disallow: /feed.xml
+Disallow: /search/
+Disallow: /admin/
+Disallow: /blogger-admin/
+Crawl-delay: 1
+
+User-agent: Googlebot
+Allow: /

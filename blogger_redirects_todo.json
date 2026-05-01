@@ -1,0 +1,68 @@
+{
+  "blogger_custom_redirects": [
+    {
+      "from": "/2025/11/complete-salesforce-certification.html",
+      "to": "/2026/04/complete-salesforce-certification.html",
+      "type": "301",
+      "note": "Old Nov 2025 post → new 2026 version (404 → live)"
+    },
+    {
+      "from": "/2025/11/salesforce-consultant-certifications.html",
+      "to": "/2026/04/salesforce-consultant-certifications_01080782964.html",
+      "type": "301",
+      "note": "Old Nov 2025 post → new 2026 version (404 → live)"
+    },
+    {
+      "from": "/2025/11/which-salesforce-architect.html",
+      "to": "/2026/04/salesforce-architect-certification_0336289348.html",
+      "type": "301",
+      "note": "Old Nov 2025 post → new 2026 version (404 → live)"
+    },
+    {
+      "from": "/2026/04/salesforce-ux-designer-certification_01540636108.html",
+      "to": "/2026/04/ux-designer-cert-exam-guide-salesforce.html",
+      "type": "301",
+      "note": "Old phantom URL → real live post (updated from previous stale mapping)"
+    },
+    {
+      "from": "/2026/04/salesforce-ux-designer-certification_02069968005.html",
+      "to": "/p/salesforce-ux-designer-exam-guide.html",
+      "type": "301",
+      "note": "Old phantom URL → real live page"
+    },
+    {
+      "from": "/2026/04/salesforce-communications-cloud_0518264635.html",
+      "to": "/2026/04/communications-cloud-ap-cert-exam-guide.html",
+      "type": "301",
+      "note": "Old phantom URL → real live post"
+    },
+    {
+      "from": "/2026/04/salesforce-business-analyst_0442521702.html",
+      "to": "/2026/04/salesforce-business-analyst_0388262076.html",
+      "type": "301",
+      "note": "Non-existent URL → canonical live post (was backwards before)"
+    },
+    {
+      "from": "/2026/04/salesforce-marketing-cloud-engagement_0414434787.html",
+      "to": "/2026/04/salesforce-marketing-cloud-engagement.html",
+      "type": "301"
+    },
+    {
+      "from": "/2026/04/salesforce-administrator-certifications_0819872810.html",
+      "to": "/2026/04/salesforce-administrator-certifications.html",
+      "type": "301"
+    },
+    {
+      "from": "/2026/04/salesforce-javascript-developer-i_01792884731.html",
+      "to": "/2026/04/salesforce-javascript-developer-i.html",
+      "type": "301"
+    },
+    {
+      "from": "/2026/04/salesforce-developer-certifications_01444985933.html",
+      "to": "/2026/04/salesforce-developer-certifications.html",
+      "type": "301"
+    }
+  ],
+  "canonical_dirty_urls": [],
+  "notes": "All phantom/old URLs resolved. Canonical dirty URLs fixed in HTML files and stable_url_mapping.json."
+}

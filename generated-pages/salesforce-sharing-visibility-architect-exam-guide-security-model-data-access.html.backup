@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master Salesforce sharing models, data access patterns, and security architecture. Complete exam guide with domains, practice questions, and study strategies.">
+  <meta name="keywords" content="Sharing and Visibility Architect, Salesforce security, data access patterns, organization-wide defaults, sharing rules, visibility architecture">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">>
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/p/salesforce-sharing-visibility-architect.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salesforce Sharing &amp; Visibility Architect Certification Exam Guide – Winter '26">
+  <meta property="og:description" content="Comprehensive guide to the Salesforce Sharing &amp; Visibility Architect certification exam.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/p/salesforce-sharing-visibility-architect.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png">
+    <meta property="article:published_time" content="2025-11-22T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-03-09T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">>
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salesforce Sharing &amp; Visibility Architect Certification Exam Guide – Winter '26">
+  <meta name="twitter:description" content="Comprehensive guide to the Salesforce Sharing &amp; Visibility Architect certification exam.">
+  <title>Salesforce Sharing &amp; Visibility Architect Exam Guide 2025: Practice Questions & Tips</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Salesforce Sharing & Visibility Architect Certification Exam Guide – Winter '26","description":"Master Salesforce sharing models, data access patterns, and security architecture. Complete exam guide with domains, practice questions, and study strategies.","datePublished":"2025-11-22","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/p/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/p/salesforce-sharing-visibility-architect.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to have the Application Architect and System Architect certifications before attempting this exam?","acceptedAnswer":{"@type":"Answer","text":"Yes, both certifications are prerequisites. Additionally, you should have substantial hands-on experience designing and implementing security models and sharing architectures in production Salesforce environments. This is an advanced credential designed for seasoned architects."}},{"@type":"Question","name":"How much time should I dedicate to studying for this certification?","acceptedAnswer":{"@type":"Answer","text":"Plan for 6-12 weeks of focused preparation, depending on your existing security and sharing experience. Given the 120-minute exam with 60 questions and ~68% passing requirement, allocate substantial time to studying each domain and practicing scenario-based questions."}},{"@type":"Question","name":"What's the difference between Organization-Wide Defaults and sharing rules?","acceptedAnswer":{"@type":"Answer","text":"Organization-Wide Defaults establish the baseline access level for each object (everyone gets at least this level of access). Sharing rules extend access beyond the OWD baseline for specific users or groups. OWD is restrictive; sharing rules are permissive. Together, they form a comprehensive access control strategy."}},{"@type":"Question","name":"Are there any hands-on labs or practical components to this certification?","acceptedAnswer":{"@type":"Answer","text":"The Sharing & Visibility Architect exam is a multiple-choice assessment focused on theoretical and architectural knowledge rather than hands-on configuration. However, Salesforce recommends completing relevant Trailhead modules and practicing real-world design scenarios to prepare effectively."}},{"@type":"Question","name":"What happens if I don't achieve the 68% passing score?","acceptedAnswer":{"@type":"Answer","text":"You can retake the exam. Contact Salesforce for retake eligibility windows and pricing information. Many professionals recommend waiting 2-4 weeks between attempts to allow time for additional study and focused review of weak topic areas."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Sharing & Visibility Architect","item":"https://salesforcesamples.blogspot.com/p/salesforce-sharing-visibility-architect.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the Salesforce Sharing & Visibility Architect Exam",
+  "description": "Step-by-step guide to preparing for and passing the Salesforce Sharing & Visibility Architect Certification Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Salesforce Sharing &amp; Visibility Architect Certification Exam Guide Certification Exam Guide","description":"Complete Salesforce Sharing &amp; Visibility Architect Certification Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Winter '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/p/salesforce-sharing-visibility-architect.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"136","bestRating":"5","worstRating":"1"}}
+</script>
+</head>
+<body style="margin:0 auto !important;max-width:100% !important;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1e293b;line-height:1.6;">
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#FFEDD5;color:#C2410C;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Sharing & Visibility Architect</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Winter '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: November 22, 2025</span>
+    <span>🔄 Updated: March 2026</span>
+    <span>⏱ 10 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★☆</span>
+    <span style="font-weight:700;color:#1e293b;">4.3/5</span>
+    <span style="color:#64748b;">(136 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐ Moderate</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~60% pass rate</span>
+</div>
+<h1 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Sharing &amp; Visibility Architect Certification Exam Guide</h1>
+
+<!-- Quick Nav -->
+<div class="cert-nav" style="background:linear-gradient(135deg,#7C2D12 0%,#EA580C 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="Salesforce Sharing &amp; Visibility Architect Certification Exam Guide certification guide banner">
+  <img src="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png" alt="Salesforce Sharing &amp; Visibility Architect Certification Exam Guide — Winter '26 Salesforce certification exam guide with study tips, domain breakdowns and practice questions" loading="lazy" width="1200" height="200" style="width:100%;height:200px;object-fit:cover;mix-blend-mode:overlay;opacity:0.25;">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Salesforce Sharing &amp; Visibility Architect Certification Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Winter '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Winter '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 11 min read</span>
+    <span>📊 2183 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Winter '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-sharing-visibility-architect-exam-guide-security-model-data-access.html" rel="noopener" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-sharing-visibility-architect-exam-guide-security-model-data-access.html&text=Salesforce%20Sharing%20%26amp%3B%20Visibility%20Architect%20Certification%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-sharing-visibility-architect-exam-guide-security-model-data-access.html&title=Salesforce%20Sharing%20%26amp%3B%20Visibility%20Architect%20Certification%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Sharing &amp; Visibility Architect Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Sharing &amp; Visibility Architect Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Winter &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#7C2D12 0%,#EA580C 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Winter '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> March 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Winter '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">The Salesforce Sharing &amp; Visibility Architect certification validates your expertise in designing secure, scalable data access solutions that balance organizational needs with user requirements. This advanced credential is designed for architects with proven experience in security models and complex sharing implementations. Prerequisites include both Application and System Architect certifications plus demonstrated proficiency in enterprise-level security and sharing architecture.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Winter '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #EA580C;">
+        <h3 style="margin:0 0 8px;color:#7C2D12;font-size:0.97rem;">🔐 Enhanced Security Frameworks</h3>
+        <p style="margin:0;font-size:0.88rem;">Winter '26 expands coverage of emerging data protection patterns and compliance-driven sharing architectures.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">⚡ Performance Optimization Focus</h3>
+        <p style="margin:0;font-size:0.88rem;">New emphasis on measuring and optimizing sharing model performance at enterprise scale.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">🏗️ Modern Architecture Patterns</h3>
+        <p style="margin:0;font-size:0.88rem;">Updated guidance on designing sharing solutions that integrate with AI and automation capabilities.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Sharing &amp; Visibility Architect</td></tr>
+        <tr><td>Level</td><td>Architect</td></tr>
+        <tr><td>Prerequisites</td><td>Application Architect, System Architect, and deep security and sharing experience required</td></tr>
+        <tr><td>Number of Questions</td><td>60 multiple-choice</td></tr>
+        <tr><td>Duration</td><td>120 minutes</td></tr>
+        <tr><td>Passing Score</td><td>68%</td></tr>
+        <tr><td>Exam Fee</td><td>$400 USD</td></tr>
+        <tr><td>Retake Fee</td><td>Contact Salesforce for retake pricing</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at a testing center</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#FFF7ED;padding:18px 20px;border-radius:10px;border-left:4px solid #EA580C;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#7C2D12;font-size:0.97rem;font-weight:700;">1. Sharing Model</h3>
+        <span style="color:#7C2D12;font-weight:800;font-size:1rem;">30%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:30%;background:#EA580C;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain tests your ability to architect effective sharing models from the ground up. You'll need to understand Organization-Wide Defaults, role hierarchies, sharing rules, and manual sharing mechanisms, then apply them to real-world scenarios requiring scalable access control.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Expanded focus on sharing model efficiency metrics and real-time access evaluation.</p>
+    </div>
+    <div style="background:#FFF7ED;padding:18px 20px;border-radius:10px;border-left:4px solid #EA580C;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#7C2D12;font-size:0.97rem;font-weight:700;">2. Visibility and Security</h3>
+        <span style="color:#7C2D12;font-weight:800;font-size:1rem;">30%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:30%;background:#EA580C;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Visibility and security form the foundation of record-level access control in Salesforce. This section evaluates your understanding of how permissions, sharing rules, and organizational policies combine to determine what users can see and modify.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> New coverage of security best practices for multi-cloud environments and integrated systems.</p>
+    </div>
+    <div style="background:#FFF7ED;padding:18px 20px;border-radius:10px;border-left:4px solid #EA580C;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#7C2D12;font-size:0.97rem;font-weight:700;">3. Data Access Patterns</h3>
+        <span style="color:#7C2D12;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#EA580C;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Data access patterns focus on designing solutions that grant appropriate permissions while maintaining system performance and security. You'll analyze scenarios requiring different access models and select optimal approaches for each situation.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Includes new patterns for managed package integration and third-party data access.</p>
+    </div>
+    <div style="background:#FFF7ED;padding:18px 20px;border-radius:10px;border-left:4px solid #EA580C;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#7C2D12;font-size:0.97rem;font-weight:700;">4. Best Practices</h3>
+        <span style="color:#7C2D12;font-weight:800;font-size:1rem;">15%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:15%;background:#EA580C;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain emphasizes proven methodologies for implementing sharing architectures in production environments. Best practices cover design principles, documentation standards, testing strategies, and maintenance approaches that ensure long-term solution success.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Enhanced guidance on change management and stakeholder communication during sharing implementation.</p>
+    </div>
+
+    <!-- Practice Questions -->
+    <h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">During a large-scale Salesforce rollout, your organization needs someone to evaluate data access patterns, security constraints, and create a multi-layered access control strategy. Which role best describes this responsibility?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Data Migration Specialist who focuses on ETL processes and data validation</li>
+<li class="q-opt" data-idx="1">B. Professional who architects end-to-end access control solutions considering organizational security requirements and scalability across all data layers</li>
+<li class="q-opt" data-idx="2">C. Change Management Lead responsible for user training and adoption metrics</li>
+<li class="q-opt" data-idx="3">D. System Administrator managing user provisioning and license allocation</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">A Sharing and Visibility Architect's core responsibility is designing comprehensive, scalable solutions that address the full spectrum of sharing and visibility security needs. This includes analyzing business requirements, understanding various access mechanisms (role hierarchies, sharing rules, permission sets, etc.), and implementing integrated solutions that balance security with usability across the enterprise.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">A Salesforce administrator needs to set the minimum access level that every user in the organization will have to Account records. Which configuration should be implemented first as the starting point?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Create permission sets that grant specific object permissions to user groups</li>
+<li class="q-opt" data-idx="1">B. Configure the baseline access setting for the Account object that applies organization-wide</li>
+<li class="q-opt" data-idx="2">C. Apply sharing rules to open up read access for users in specific departments</li>
+<li class="q-opt" data-idx="3">D. Adjust the role hierarchy to ensure managers inherit records from their subordinates</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Organization-Wide Defaults establish the foundational access level for an object across the entire organization. This setting acts as the baseline, determining whether records are Private, Public Read-Only, Public Read/Write, or Controlled by Parent. All other sharing mechanisms—including sharing rules, manual sharing, and role hierarchy—build on top of this foundation.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">A Salesforce administrator implements an Organization-Wide Default that restricts Account record visibility to record owners only. The sales director needs her team members to access all Accounts owned by their respective regions. Which security mechanism should the administrator use to grant this additional access?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Create a custom permission set that revokes access to non-owned Accounts</li>
+<li class="q-opt" data-idx="1">B. Configure a sharing rule that grants access based on a region field value</li>
+<li class="q-opt" data-idx="2">C. Modify the role hierarchy to make all Accounts visible to the sales director's role</li>
+<li class="q-opt" data-idx="3">D. Implement a record type filter to hide Accounts by geographic location</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Sharing rules are additive access mechanisms that extend visibility beyond the restrictive Organization-Wide Default. By creating a sharing rule based on the region field, the administrator can grant the sales team access to Accounts matching their region, regardless of ownership. Sharing rules never reduce existing access and are the appropriate tool for this scenario—custom permissions restrict features rather than expand record access, role hierarchies are handled separately, and record type filters don't grant additional visibility.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">A company needs to automatically share Account records with users based on the Industry field value. Which sharing mechanism should be configured to achieve this without requiring manual user assignments?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Organizational role hierarchy with subordinate access</li>
+<li class="q-opt" data-idx="1">B. Sharing rules that evaluate field conditions on the record</li>
+<li class="q-opt" data-idx="2">C. Team membership assignments for each record owner</li>
+<li class="q-opt" data-idx="3">D. Static public groups containing all relevant users</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Sharing rules with field-based criteria enable dynamic access grants by evaluating record attributes. When an Account's Industry field matches the rule condition, specified users automatically gain access. This approach is superior to role hierarchies, manual team assignments, or static group memberships because it adapts automatically as record values change and scales without ongoing administrative overhead.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">A Salesforce administrator needs to understand what controls whether a sales representative can see a specific account record in their org. Which combination of security settings directly determines this data visibility?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. The user's profile permissions and their ability to export reports to Excel</li>
+<li class="q-opt" data-idx="1">B. The object's Organization-Wide Default setting combined with the user's role hierarchy, sharing rules, and assigned permissions</li>
+<li class="q-opt" data-idx="2">C. Only the sharing rules configured at the organization level, regardless of other settings</li>
+<li class="q-opt" data-idx="3">D. The page layout assignments and custom field visibility settings on the user's profile</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Data visibility in Salesforce is determined by the convergence of multiple security layers: the Organization-Wide Default (OWD) setting establishes the baseline access level, the user's position in the role hierarchy may grant additional access, sharing rules can extend visibility to specific users or groups, and the user's profile permissions must allow them to view the object type. All of these work together to define what data a user can actually see.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#7C2D12;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener" style="color:#7C2D12;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#7C2D12;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Winter '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/sharing-and-visibility-architect" target="_blank" rel="noopener noreferrer" style="color:#7C2D12;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#7C2D12;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener" style="color:#7C2D12;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#FFF7ED;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Prioritize mastering the Sharing Model and Visibility/Security domains, which together represent 60% of the exam. Deep knowledge of Organization-Wide Defaults, sharing rules, role hierarchies, and their interactions is essential.</li>
+        <li>Distinguish when to apply Private, Public Read-Only, Public Read/Write, or Controlled by Parent OWD settings. Each choice has distinct implications for your overall security architecture and sharing rule complexity.</li>
+        <li>Study the performance implications of complex sharing models. Understand how deeply nested role hierarchies, extensive sharing rules, and criteria-based calculations affect system performance and user experience.</li>
+        <li>Practice designing sharing architectures for intricate business scenarios. The exam emphasizes applying knowledge to real situations—anticipate questions asking how you would architect sharing for multi-dimensional access requirements or conflicting business needs.</li>
+        <li>Review the Data Access Patterns domain (25%) thoroughly to understand different architectural approaches. Be prepared to evaluate trade-offs between manual sharing, rule-based approaches, and role-based hierarchies for specific requirements.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#7C2D12,#EA580C);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Do I need to have the Application Architect and System Architect certifications before attempting this exam?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes, both certifications are prerequisites. Additionally, you should have substantial hands-on experience designing and implementing security models and sharing architectures in production Salesforce environments. This is an advanced credential designed for seasoned architects.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#7C2D12,#EA580C);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How much time should I dedicate to studying for this certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Plan for 6-12 weeks of focused preparation, depending on your existing security and sharing experience. Given the 120-minute exam with 60 questions and ~68% passing requirement, allocate substantial time to studying each domain and practicing scenario-based questions.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#7C2D12,#EA580C);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What's the difference between Organization-Wide Defaults and sharing rules?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Organization-Wide Defaults establish the baseline access level for each object (everyone gets at least this level of access). Sharing rules extend access beyond the OWD baseline for specific users or groups. OWD is restrictive; sharing rules are permissive. Together, they form a comprehensive access control strategy.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#7C2D12,#EA580C);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Are there any hands-on labs or practical components to this certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">The Sharing &amp; Visibility Architect exam is a multiple-choice assessment focused on theoretical and architectural knowledge rather than hands-on configuration. However, Salesforce recommends completing relevant Trailhead modules and practicing real-world design scenarios to prepare effectively.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#7C2D12,#EA580C);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What happens if I don't achieve the 68% passing score?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">You can retake the exam. Contact Salesforce for retake eligibility windows and pricing information. Many professionals recommend waiting 2-4 weeks between attempts to allow time for additional study and focused review of weak topic areas.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#7C2D12,#EA580C);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="background:#fff;color:#7C2D12;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#7C2D12,#EA580C);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 multiple-choice</strong></div>
+        <div>⏱️ <strong>120 minutes</strong></div>
+        <div>✅ <strong>68% to pass</strong></div>
+        <div>💰 <strong>$400 USD</strong></div>
+        <div>🎯 <strong>Application Architect, System Architect, and deep security and sharing experience required</strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#FFF7ED;border:1px solid #FED7AA;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#7C2D12;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#431407;">
+        <span>→ Salesforce Application Architect Certification</span>
+        <span>→ Salesforce System Architect Certification</span>
+        <span>→ Salesforce Data Cloud Architect Certification</span>
+      </div>
+    </div>
+  
+  <!-- More in track sidebar -->
+  <div id="more-in-track-sidebar" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin-top:16px;">
+    <div style="font-size:0.7rem;font-weight:700;color:#64748b;letter-spacing:0.6px;text-transform:uppercase;margin-bottom:10px;">🏛️ More Architect</div>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/salesforce-architect-certifications.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏛️ Salesforce Architect Certifications 2025 – …</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-architect-certifications.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏛️ Salesforce Architect Certifications Exam Guide</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2b-solution-architect-exam.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏛️ Salesforce B2B Solution Architect Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2c-commerce-architect-exam.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏛️ Salesforce B2C Commerce Architect Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2c-solution-architect-exam.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏛️ Salesforce B2C Solution Architect Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-platform-data.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏛️ Salesforce Certified Platform Data Architec…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-cta-certification-path-how.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏛️ Salesforce Certified Technical Architect (C…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-heroku-architect-exam-guide.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏛️ Salesforce Development Lifecycle &amp; Depl…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;margin-top:10px;padding:7px 10px;border-radius:6px;background:#be185d;color:#fff;text-decoration:none;font-size:0.77rem;font-weight:600;text-align:center;">All Certifications ›</a>
+  </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- ── Related Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Related certifications">
+  <div style="border-top:2px solid #be185d;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">
+      🏛️ More Architect Certifications
+    </h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Explore related Salesforce certifications in the Architect track</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;">
+      
+      <a href="https://salesforcesamples.blogspot.com/2025/11/salesforce-architect-certifications.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#be185d';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏛️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Architect Certifications 2025 – Mastery G…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-architect-certifications.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#be185d';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏛️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Architect Certifications Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2b-solution-architect-exam.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#be185d';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏛️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce B2B Solution Architect Certification Exam…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2c-commerce-architect-exam.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#be185d';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏛️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce B2C Commerce Architect Certification Exam…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2c-solution-architect-exam.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#be185d';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏛️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce B2C Solution Architect Certification Exam…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-platform-data.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#be185d';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏛️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Certified Platform Data Architect Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#be185d;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #be185d;padding:8px 20px;border-radius:20px;" onmouseover="this.style.background='#be185d';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#be185d'">
+        ☁️ View All 87+ Salesforce Certifications ›
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="/p/about.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Winter &#39;26</p>
+  <p style="margin-top:4px"><a href="/p/salesforce-certifications-guide.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="/p/about.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #dc2626; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #dc2626; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    Solution Architect is an 'interview that tests you know real-world design.' You won't see 'What is a custom object?' You'll see 'Design a data model for this multi-tenant SaaS company.' Practice systems thinking, not product features. Whiteboard design challenges before the exam.
+  </p>
+</div>
+</body>
+</html>

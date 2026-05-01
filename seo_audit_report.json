@@ -1,0 +1,5908 @@
+{
+  "date": "2026-04-21",
+  "pages": 126,
+  "summary": {
+    "modified_time": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    },
+    "quiz_schema": {
+      "pass": 122,
+      "fail": 0,
+      "na": 4
+    },
+    "faqpage_schema": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    },
+    "h1_hierarchy": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    },
+    "viewport": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    },
+    "breadcrumb": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    },
+    "article_schema": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    },
+    "open_graph": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    },
+    "anchor_text": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    },
+    "canonical": {
+      "pass": 126,
+      "fail": 0,
+      "na": 0
+    }
+  },
+  "details": [
+    {
+      "file": "about-krishnamohan-salesforce.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "N/A (no practice Qs)"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "2 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "13/13 specific (100%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "advanced-field-service-accredited-professional-exam-guide-winter-26-domains-samp.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "ai-specialist-certification-2025-einstein-ai-implementation-winter-26-updates-pr.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "26/28 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "b2b-commerce-for-administrators-accredited-professional-exam-guide-winter-26.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "b2b-commerce-for-developers-accredited-professional-exam-guide-winter-26.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "business-analyst-certification-2025-requirements-gathering-process-analysis-wint.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "complete-salesforce-administrator-certification-guide-2025-study-tips-exam-detai.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "complete-salesforce-certification-roadmap-2025-master-guide-to-all-87-certificat.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "N/A (no practice Qs)"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "2 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/32 specific (100%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "cpq-and-billing-consultant-accredited-professional-exam-guide-winter-26-domains-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "cpq-specialist-certification-2025-configure-price-quote-mastery-winter-26-update.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "energy-and-utilities-cloud-accredited-professional-exam-guide-winter-26-domains-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "financial-services-cloud-accredited-professional-exam-guide-winter-26-domains-sa.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "free-salesforce-certifications-2025-complete-guide-to-no-cost-no-prerequisite-ex.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "mainpage.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "21/23 specific (91%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "marketing-cloud-administrator-certification-2025-email-campaign-management-winte.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "marketing-cloud-advanced-cross-channel-accredited-professional-exam-guide-winter.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "marketing-cloud-engagement-foundations.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "33/35 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "marketing-cloud-intelligence-accredited-professional-exam-guide-winter-26-data-h.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "marketing-cloud-personalization-accredited-professional-exam-guide-winter-26-rea.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "media-cloud-accredited-professional-exam-guide-winter-26-ad-sales-rights-campaig.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "mulesoft-integration-foundations.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "22/24 specific (92%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "net-zero-cloud-accredited-professional-exam-guide-winter-26-emissions-data-repor.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "order-management-administrator-accredited-professional-exam-guide-winter-26-orde.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "order-management-developer-accredited-professional-exam-guide-winter-26-extensib.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "platform-app-builder-certification-2025-declarative-development-winter-26-update.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "process-automation-accredited-professional-exam-guide-winter-26-flow-orchestrati.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "public-sector-solutions-accredited-professional-exam-guide-winter-26-licensing-c.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "sales-professional-certifications.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-accredited-professional-credentials-guide-all-ap-exams.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-administrator-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-administrator-certifications-2025-complete-path-from-beginner-to-adva.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "34/36 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-administrator-certifications.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "33/35 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-advanced-administrator-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-advanced-certification-guide-2025-marketing-personalization-technical.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-agentforce-specialist-exam-guide-winter-26-ai-agents-prompt-builder-d.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "25/27 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-ai-associate.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-ai-data-analytics-certifications-2025-ai-specialist-agentforce-tablea.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-ai-specialist-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-architect-certifications-2025-application-system-integration-identity.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-architect-certifications.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-associate-foundations-certifications-2025-your-entry-level-roadmap.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-b2b-commerce-developer-exam-guide-winter-26-architecture-apis-customi.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-b2b-solution-architect-exam-guide-multi-cloud-b2b-architectures.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-b2c-commerce-architect-exam-guide-sfcc-architecture-multi-site-design.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-b2c-commerce-cloud-developer-exam-guide-ccd-101-winter-26-objectives-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-b2c-commerce-developer-exam-guide-winter-26-sfra-cartridges-ocapi.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-b2c-solution-architect-exam-guide-multi-cloud-b2c-experiences.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-business-analyst-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certification-failed-retake.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "N/A (no practice Qs)"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "4 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "14/14 specific (100%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certification-prerequisites-and-career-pathways-2025-strategic-planni.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "33/35 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certifications-guide-all-certification-tracks.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "N/A (no practice Qs)"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "2 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "98/99 specific (99%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-account-engagement-pardot-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-business-analyst-exam-guide-winter-26-domains-sample-questi.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-crm-analytics-and-einstein-discovery-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-data-cloud-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-education-cloud-consultant-exam.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-experience-cloud-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-field-service-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-industries-cpq-developer-exam-guide-winter-26-syllabus-prac.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-marketing-cloud-engagement-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "33/35 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-nonprofit-cloud-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-nonprofit-success-pack-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-omnistudio-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-platform-data-architect-exam-guide-study-plan.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-revenue-cloud-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-certified-slack-developer-exam-guide-winter-26-syllabus-practice-ques.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-communications-cloud-accredited-professional-exam-guide-winter-26-dom.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-consultant-certifications-sales-cloud-vs-service-cloud-which-should-y.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-consultant-certifications.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-consumer-goods-cloud-accredited-professional-exam-guide-winter-26-dom.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-consumer-goods-cloud-trade-promotion-management-ap-winter-26-domains-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-contact-center-accredited-professional-exam-guide-winter-26-domains-s.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-cpq-specialist-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-cta-certification-path-how-to-become-a-salesforce-technical-architect.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-designer-certifications.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-developer-certifications-2025-platform-developer-i-ii-complete-master.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "33/35 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-developer-certifications.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "34/36 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-development-lifecycle-deployment-architect-exam-guide-devops-release-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-education-nonprofit-cloud-certifications-2025-mission-driven-technolo.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-health-cloud-accredited-professional-exam-guide-winter-26-domains-sam.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-heroku-architect-exam-guide-apps-data-services-integrations.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-heroku-developer-accredited-professional-exam-guide-winter-26-domains.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-identity-access-management-architect-exam-guide-sso-oauth-security.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-industry-data-cloud-certifications-2025-manufacturing-financial-servi.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-integration-architect-exam-guide-apis-events-integration-patterns.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-javascript-developer-i-exam-guide-winter-26-domains-js-topics-practic.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-javascript-developer-i-js-dev-101-exam-guide-winter-26-syllabus-quest.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-javascript-specialized-developer-certifications-2025-b2c-commerce-mul.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-loyalty-management-accredited-professional-exam-guide-winter-26-domai.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-manufacturing-cloud-accredited-professional-exam-guide-winter-26-doma.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketer-certifications.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-account-engagement-consultant-exam-guide-winter-26-sy.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-account-engagement-specialist-exam-guide-winter-26-sy.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-administrator-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-certifications-2025-email-specialist-vs-administrator.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-cpq-certifications-2025-email-specialist-administrato.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-developer-exam-guide-2025-ampscript-apis-data-modelin.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-developer-exam-guide-mce-dev-201-winter-26-objectives.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-email-specialist-exam-guide-winter-26-syllabus-practi.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-engagement-administrator-exam-guide-winter-26-objecti.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-engagement-consultant-exam-guide-winter-26-journeys-d.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-engagement-consultant-exam-guide-winter-26-objectives.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-marketing-cloud-engagement-developer-exam-guide-winter-26-ampscript-a.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-mulesoft-developer-exam-guide-mule-dev-201-winter-26-apis-dataweave-i.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-mulesoft-developer-ii-exam-guide-mule-dev-301-winter-26-apis-security.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-mulesoft-hyperautomation-developer-exam-guide-mule-dev-202-winter-26-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-omnistudio-developer-exam-guide-plat-dev-210-winter-26-domains-practi.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-platform-app-builder-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-platform-app-builder-exam-guide-crt-402-winter-26-syllabus-practice-q.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-platform-developer-exam-guide-winter-26-syllabus-questions.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-platform-developer-i-certification-your-path-from-admin-to-developer-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-platform-developer-ii-pdii-exam-guide-winter-26-syllabus-questions.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-platform-foundations.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "19/21 specific (90%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-platform-strategy-designer-exam-guide-winter-26-domains-sample-questi.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-sales-cloud-consultant-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-sales-professional-certifications-boost-your-quota-attainment-and-ear.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "32/34 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-sales-professional-credential-exam-guide-winter-26-skills-objectives-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-service-cloud-consultant-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-sharing-visibility-architect-exam-guide-security-model-data-access.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "27/29 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-slack-administrator-certification-exam-guide.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "28/30 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-slack-consultant.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-specialized-cloud-certifications-2025-sales-service-experience-field-.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-strategy-business-analyst-certifications-2025-consultant-skills-requi.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "31/33 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-ux-designer-certification-2025-design-beautiful-user-experiences-that.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "30/32 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "salesforce-ux-designer-exam-guide-winter-26-objectives-ux-methods-practice-quest.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "29/31 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "file": "which-salesforce-architect-certification-should-you-get-first-complete-compariso.html",
+      "modified_time": {
+        "ok": true,
+        "detail": "2026-04-21"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "faqpage_schema": {
+        "ok": true,
+        "detail": "6 Qs"
+      },
+      "h1_hierarchy": {
+        "ok": true,
+        "detail": "1 H1 \u2713"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "article_schema": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "open_graph": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "34/36 specific (94%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    }
+  ],
+  "live": [
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": true,
+        "detail": "N/A (no practice Qs)"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "25/26 specific (96%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/media-cloud-accredited-professional.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "42/45 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-sales-professional.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "42/45 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "42/45 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-education-nonprofit-cloud.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "42/45 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-architect.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "39/42 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-intelligence-accredited.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "40/43 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/energy-and-utilities-cloud-accredited_01476408508.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "42/45 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-developer-ii_01177450966.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "39/42 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/slack-administrator-certification-exam.html",
+      "modified_time": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "quiz_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "faqpage_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "h1_hierarchy": {
+        "ok": false,
+        "detail": "2 H1s (too many)"
+      },
+      "viewport": {
+        "ok": true,
+        "detail": "OK"
+      },
+      "breadcrumb": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "article_schema": {
+        "ok": false,
+        "detail": "MISSING"
+      },
+      "open_graph": {
+        "ok": false,
+        "detail": "no og:title, no og:desc"
+      },
+      "anchor_text": {
+        "ok": true,
+        "detail": "40/43 specific (93%)"
+      },
+      "canonical": {
+        "ok": true,
+        "detail": "OK"
+      }
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Salesforce Certification Roadmap 2026 – Visual career path from beginner to Certified Technical Architect (CTA). Step-by-step progression for Admin, Developer, Consultant, and Architect tracks.">
+  <meta property="og:title" content="Salesforce Certification Roadmap 2026 – Beginner to Architect">
+  <meta property="og:description" content="Visual step-by-step Salesforce career path from Associate to CTA. See every cert, prerequisite, and timeline for Admin, Developer, Consultant, and Architect tracks.">
+  <title>Salesforce Certification Roadmap 2026 – Beginner to Architect | Career Path Guide</title>
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/2026/04/complete-salesforce-certification.html">
+</head>
+<body>
+<style>
+:root {
+  --admin:#0070d2;--dev:#16a34a;--consult:#7c3aed;--arch:#dc2626;--spec:#d97706;--entry:#64748b;
+  --bg:#f8fafc;--card:#fff;--border:#e2e8f0;--text:#1e293b;--muted:#64748b;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.5;}
+a{color:inherit;text-decoration:none;}
+.rm-wrap{max-width:960px;margin:0 auto;padding:24px 16px 60px;}
+
+/* Header */
+.rm-hero{background:linear-gradient(135deg,#0f2544 0%,#1e4db7 60%,#0891b2 100%);border-radius:16px;padding:40px 32px;color:#fff;margin-bottom:32px;position:relative;overflow:hidden;}
+.rm-hero::after{content:'';position:absolute;right:-60px;top:-60px;width:240px;height:240px;background:rgba(255,255,255,0.05);border-radius:50%;}
+.rm-hero h1{font-size:1.9rem;font-weight:800;margin-bottom:10px;line-height:1.2;}
+.rm-hero p{color:rgba(255,255,255,0.78);font-size:1rem;max-width:560px;margin-bottom:20px;}
+.rm-badges{display:flex;flex-wrap:wrap;gap:8px;}
+.rm-badge{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);color:#fff;padding:5px 14px;border-radius:20px;font-size:0.78rem;font-weight:600;}
+
+/* Legend */
+.rm-legend{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+.rm-leg{display:flex;align-items:center;gap:7px;font-size:0.82rem;font-weight:600;background:#fff;padding:6px 14px;border-radius:20px;box-shadow:0 1px 4px rgba(0,0,0,0.08);}
+.rm-leg-dot{width:12px;height:12px;border-radius:50%;flex-shrink:0;}
+
+/* Level labels */
+.rm-level{display:flex;align-items:center;gap:12px;margin:28px 0 14px;}
+.rm-level-line{flex:1;height:2px;background:var(--border);}
+.rm-level-badge{background:var(--text);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.8px;text-transform:uppercase;padding:4px 14px;border-radius:20px;white-space:nowrap;}
+
+/* Track rows */
+.rm-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:8px;}
+
+/* Cert cards */
+.rm-card{background:var(--card);border:2px solid var(--border);border-radius:12px;padding:14px 16px;position:relative;transition:transform .18s,box-shadow .18s;cursor:pointer;}
+.rm-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,0.1);}
+.rm-card a{display:block;color:inherit;}
+.rm-card .rm-track-dot{position:absolute;top:12px;right:12px;width:10px;height:10px;border-radius:50%;}
+.rm-card .rm-cert-icon{font-size:1.4rem;margin-bottom:6px;}
+.rm-card .rm-cert-name{font-size:0.88rem;font-weight:700;color:var(--text);line-height:1.3;margin-bottom:4px;}
+.rm-card .rm-cert-meta{font-size:0.72rem;color:var(--muted);display:flex;flex-direction:column;gap:2px;}
+.rm-card .rm-cert-time{font-size:0.7rem;background:#f1f5f9;color:#475569;padding:2px 8px;border-radius:10px;display:inline-block;margin-top:6px;font-weight:600;}
+.rm-card.admin{border-color:rgba(0,112,210,0.3);background:rgba(0,112,210,0.03);}
+.rm-card.admin:hover{border-color:var(--admin);}
+.rm-card.dev{border-color:rgba(22,163,74,0.3);background:rgba(22,163,74,0.03);}
+.rm-card.dev:hover{border-color:var(--dev);}
+.rm-card.consult{border-color:rgba(124,58,237,0.3);background:rgba(124,58,237,0.03);}
+.rm-card.consult:hover{border-color:var(--consult);}
+.rm-card.arch{border-color:rgba(220,38,38,0.3);background:rgba(220,38,38,0.03);}
+.rm-card.arch:hover{border-color:var(--arch);}
+.rm-card.spec{border-color:rgba(217,119,6,0.3);background:rgba(217,119,6,0.03);}
+.rm-card.spec:hover{border-color:var(--spec);}
+.rm-card.entry{border-color:rgba(100,116,139,0.3);background:rgba(100,116,139,0.03);}
+.rm-card.entry:hover{border-color:var(--entry);}
+.rm-card.highlight{border-width:2.5px;}
+
+/* Arrow connector */
+.rm-arrow{text-align:center;color:#94a3b8;font-size:1.4rem;margin:4px 0;line-height:1;}
+
+/* Section separator */
+.rm-section-title{font-size:1rem;font-weight:700;color:var(--text);margin:32px 0 12px;padding:8px 16px;background:#fff;border-radius:8px;border-left:4px solid var(--border);box-shadow:0 1px 3px rgba(0,0,0,0.06);}
+
+/* Track section */
+.rm-tracks{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:24px;}
+.rm-track{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--border);box-shadow:0 1px 4px rgba(0,0,0,0.05);}
+.rm-track-header{display:flex;align-items:center;gap:10px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border);}
+.rm-track-icon{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;}
+.rm-track-label{font-size:1rem;font-weight:700;}
+.rm-track-desc{font-size:0.75rem;color:var(--muted);}
+.rm-track-list{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.rm-track-item{display:flex;align-items:flex-start;gap:8px;}
+.rm-track-num{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.68rem;font-weight:800;color:#fff;flex-shrink:0;margin-top:2px;}
+.rm-track-cert{flex:1;}
+.rm-track-cert a{font-size:0.82rem;font-weight:600;color:var(--text);transition:color .15s;}
+.rm-track-cert a:hover{text-decoration:underline;}
+.rm-track-cert .rm-prereq{font-size:0.7rem;color:var(--muted);margin-top:1px;}
+.rm-step-arrow{color:#c4b5fd;text-align:left;padding-left:10px;font-size:0.9rem;line-height:1;margin:2px 0;}
+
+/* CTA section */
+.rm-cta-box{background:linear-gradient(135deg,#7c1515,#dc2626);border-radius:14px;padding:24px 28px;color:#fff;margin:28px 0;display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+.rm-cta-icon{font-size:2.8rem;flex-shrink:0;}
+.rm-cta-text h3{font-size:1.2rem;font-weight:800;margin-bottom:6px;}
+.rm-cta-text p{font-size:0.85rem;color:rgba(255,255,255,0.82);margin-bottom:14px;}
+.rm-cta-btn{display:inline-block;background:#fff;color:#dc2626;font-weight:700;padding:8px 20px;border-radius:8px;font-size:0.85rem;transition:opacity .15s;}
+.rm-cta-btn:hover{opacity:0.9;}
+
+/* Timeline sidebar info */
+.rm-timeline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:24px 0;}
+.rm-tl-card{background:#fff;border-radius:10px;padding:14px;border:1px solid var(--border);text-align:center;}
+.rm-tl-months{font-size:1.6rem;font-weight:800;color:var(--admin);line-height:1;}
+.rm-tl-label{font-size:0.75rem;color:var(--muted);margin-top:4px;}
+.rm-tl-note{font-size:0.7rem;color:#475569;margin-top:6px;font-weight:600;}
+
+/* Footer nav */
+.rm-footer{background:#fff;border-radius:12px;padding:20px 24px;border:1px solid var(--border);margin-top:32px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;}
+.rm-footer-links{display:flex;flex-wrap:wrap;gap:12px;}
+.rm-footer-links a{font-size:0.82rem;color:var(--admin);font-weight:600;}
+.rm-footer-links a:hover{text-decoration:underline;}
+.rm-author{font-size:0.75rem;color:var(--muted);}
+
+@media(max-width:720px){
+  .rm-tracks{grid-template-columns:1fr;}
+  .rm-hero h1{font-size:1.5rem;}
+  .rm-hero{padding:28px 20px;}
+  .rm-row{grid-template-columns:1fr 1fr;}
+  .rm-cta-box{flex-direction:column;}
+}
+@media(max-width:480px){
+  .rm-row{grid-template-columns:1fr;}
+  .rm-timeline-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+
+<div class="rm-wrap">
+
+  <!-- Hero -->
+  <div class="rm-hero">
+    <h1>Salesforce Certification Roadmap 2026</h1>
+    <p>Your complete visual career path — from zero experience to Certified Technical Architect. Follow any track: Admin, Developer, Consultant, or Architect.</p>
+    <div class="rm-badges">
+      <span class="rm-badge">87+ Certifications Mapped</span>
+      <span class="rm-badge">Spring '26 Updated</span>
+      <span class="rm-badge">4 Career Tracks</span>
+      <span class="rm-badge">Beginner → Expert</span>
+    </div>
+  </div>
+
+  <!-- Legend -->
+  <div class="rm-legend">
+    <div class="rm-leg"><div class="rm-leg-dot" style="background:var(--entry)"></div>Entry / No Prereqs</div>
+    <div class="rm-leg"><div class="rm-leg-dot" style="background:var(--admin)"></div>Administrator Track</div>
+    <div class="rm-leg"><div class="rm-leg-dot" style="background:var(--dev)"></div>Developer Track</div>
+    <div class="rm-leg"><div class="rm-leg-dot" style="background:var(--consult)"></div>Consultant Track</div>
+    <div class="rm-leg"><div class="rm-leg-dot" style="background:var(--spec)"></div>Specialist Track</div>
+    <div class="rm-leg"><div class="rm-leg-dot" style="background:var(--arch)"></div>Architect Track</div>
+  </div>
+
+  <!-- ===== LEVEL 1: ENTRY ===== -->
+  <div class="rm-level">
+    <div class="rm-level-line"></div>
+    <div class="rm-level-badge" style="background:var(--entry)">Level 1 &nbsp;·&nbsp; Entry — No Prerequisites</div>
+    <div class="rm-level-line"></div>
+  </div>
+
+  <div class="rm-row">
+    <div class="rm-card entry">
+      <div class="rm-track-dot" style="background:var(--entry)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-associate-foundations.html">
+        <div class="rm-cert-icon">🌱</div>
+        <div class="rm-cert-name">Salesforce Associate</div>
+        <div class="rm-cert-meta">
+          <span>No prerequisites</span>
+          <span>60 mins · 40 questions</span>
+        </div>
+        <span class="rm-cert-time">Start here →</span>
+      </a>
+    </div>
+    <div class="rm-card entry">
+      <div class="rm-track-dot" style="background:var(--entry)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-foundations.html">
+        <div class="rm-cert-icon">🔷</div>
+        <div class="rm-cert-name">Platform Foundations Accredited Professional</div>
+        <div class="rm-cert-meta">
+          <span>No prerequisites</span>
+          <span>Free credential</span>
+        </div>
+        <span class="rm-cert-time">Optional foundation</span>
+      </a>
+    </div>
+    <div class="rm-card entry">
+      <div class="rm-track-dot" style="background:var(--entry)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-ai-associate-certification_01934050335.html">
+        <div class="rm-cert-icon">🤖</div>
+        <div class="rm-cert-name">AI Associate</div>
+        <div class="rm-cert-meta">
+          <span>No prerequisites</span>
+          <span>45 mins · free retake</span>
+        </div>
+        <span class="rm-cert-time">AI entry point</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="rm-arrow">↓</div>
+
+  <!-- ===== LEVEL 2: FOUNDATION ===== -->
+  <div class="rm-level">
+    <div class="rm-level-line"></div>
+    <div class="rm-level-badge" style="background:var(--admin)">Level 2 &nbsp;·&nbsp; Foundation — The Gateway Cert</div>
+    <div class="rm-level-line"></div>
+  </div>
+
+  <div class="rm-row" style="max-width:360px;margin-left:auto;margin-right:auto;">
+    <div class="rm-card admin highlight">
+      <div class="rm-track-dot" style="background:var(--admin)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html">
+        <div class="rm-cert-icon">⚙️</div>
+        <div class="rm-cert-name">Salesforce Administrator</div>
+        <div class="rm-cert-meta">
+          <span>Recommended prereq: Associate</span>
+          <span>105 mins · 60 questions · 65% pass</span>
+        </div>
+        <span class="rm-cert-time" style="background:#dbeafe;color:#1d4ed8;">Gateway to all tracks</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="rm-arrow">↓ &nbsp; All tracks branch from here</div>
+
+  <!-- ===== LEVEL 3: INTERMEDIATE - 4 tracks ===== -->
+  <div class="rm-level">
+    <div class="rm-level-line"></div>
+    <div class="rm-level-badge">Level 3 &nbsp;·&nbsp; Intermediate — Choose Your Track</div>
+    <div class="rm-level-line"></div>
+  </div>
+
+  <div class="rm-tracks">
+
+    <!-- ADMIN TRACK -->
+    <div class="rm-track">
+      <div class="rm-track-header">
+        <div class="rm-track-icon" style="background:rgba(0,112,210,0.1);">⚙️</div>
+        <div>
+          <div class="rm-track-label" style="color:var(--admin)">Administrator Track</div>
+          <div class="rm-track-desc">Platform config, automation, governance</div>
+        </div>
+      </div>
+      <ul class="rm-track-list">
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--admin)">1</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-advanced-administrator_01629987434.html">Advanced Administrator</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+        <div class="rm-step-arrow">↓</div>
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--admin)">2</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html">Platform App Builder</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+        <div class="rm-step-arrow">↓</div>
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--admin)">3</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/cpq-specialist-certification-exam-guide_0473566662.html">CPQ Specialist</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- DEVELOPER TRACK -->
+    <div class="rm-track">
+      <div class="rm-track-header">
+        <div class="rm-track-icon" style="background:rgba(22,163,74,0.1);">💻</div>
+        <div>
+          <div class="rm-track-label" style="color:var(--dev)">Developer Track</div>
+          <div class="rm-track-desc">Apex, LWC, APIs, integrations</div>
+        </div>
+      </div>
+      <ul class="rm-track-list">
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--dev)">1</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer-i.html">Platform Developer I</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+        <div class="rm-step-arrow" style="color:#86efac;">↓</div>
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--dev)">2</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer-ii.html">Platform Developer II</a>
+            <div class="rm-prereq">Requires: Platform Developer I</div>
+          </div>
+        </li>
+        <div class="rm-step-arrow" style="color:#86efac;">↓</div>
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--dev)">3</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-javascript-developer-i_02103725146.html">JavaScript Developer I</a>
+            <div class="rm-prereq">Requires: Administrator or PD1</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- CONSULTANT TRACK -->
+    <div class="rm-track">
+      <div class="rm-track-header">
+        <div class="rm-track-icon" style="background:rgba(124,58,237,0.1);">🤝</div>
+        <div>
+          <div class="rm-track-label" style="color:var(--consult)">Consultant Track</div>
+          <div class="rm-track-desc">Implementations, client delivery</div>
+        </div>
+      </div>
+      <ul class="rm-track-list">
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--consult)">1</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-sales-cloud-consultant.html">Sales Cloud Consultant</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+        <div class="rm-step-arrow" style="color:#c4b5fd;">↓</div>
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--consult)">2</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-service-cloud-consultant.html">Service Cloud Consultant</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+        <div class="rm-step-arrow" style="color:#c4b5fd;">↓</div>
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--consult)">3</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-business-analyst_0442521702.html">Business Analyst</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- SPECIALIST TRACK -->
+    <div class="rm-track">
+      <div class="rm-track-header">
+        <div class="rm-track-icon" style="background:rgba(217,119,6,0.1);">⭐</div>
+        <div>
+          <div class="rm-track-label" style="color:var(--spec)">Specialist Track</div>
+          <div class="rm-track-desc">Marketing, AI, vertical clouds</div>
+        </div>
+      </div>
+      <ul class="rm-track-list">
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--spec)">1</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-email-specialist.html">Marketing Cloud Email Specialist</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+        <div class="rm-step-arrow" style="color:#fde68a;">↓</div>
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--spec)">2</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/ai-specialist-certification-exam-guide_01791385664.html">AI Specialist</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+        <div class="rm-step-arrow" style="color:#fde68a;">↓</div>
+        <li class="rm-track-item">
+          <div class="rm-track-num" style="background:var(--spec)">3</div>
+          <div class="rm-track-cert">
+            <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist_05533702.html">Agentforce Specialist</a>
+            <div class="rm-prereq">Requires: Administrator</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- ===== LEVEL 4: ADVANCED ===== -->
+  <div class="rm-level">
+    <div class="rm-level-line"></div>
+    <div class="rm-level-badge">Level 4 &nbsp;·&nbsp; Advanced — Deepening Expertise</div>
+    <div class="rm-level-line"></div>
+  </div>
+
+  <div class="rm-row">
+    <div class="rm-card consult">
+      <div class="rm-track-dot" style="background:var(--consult)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-experience-cloud.html">
+        <div class="rm-cert-icon">🌐</div>
+        <div class="rm-cert-name">Experience Cloud Consultant</div>
+        <div class="rm-cert-meta"><span>Requires: Administrator</span></div>
+        <span class="rm-cert-time">Consultant</span>
+      </a>
+    </div>
+    <div class="rm-card dev">
+      <div class="rm-track-dot" style="background:var(--dev)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-developer.html">
+        <div class="rm-cert-icon">🔗</div>
+        <div class="rm-cert-name">MuleSoft Developer I</div>
+        <div class="rm-cert-meta"><span>Requires: Admin or Developer</span></div>
+        <span class="rm-cert-time">Developer</span>
+      </a>
+    </div>
+    <div class="rm-card spec">
+      <div class="rm-track-dot" style="background:var(--spec)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-data-cloud.html">
+        <div class="rm-cert-icon">☁️</div>
+        <div class="rm-cert-name">Data Cloud Consultant</div>
+        <div class="rm-cert-meta"><span>Requires: Administrator</span></div>
+        <span class="rm-cert-time">Specialist</span>
+      </a>
+    </div>
+    <div class="rm-card consult">
+      <div class="rm-track-dot" style="background:var(--consult)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-experience-cloud.html">
+        <div class="rm-cert-icon">📊</div>
+        <div class="rm-cert-name">Field Service Consultant</div>
+        <div class="rm-cert-meta"><span>Requires: Administrator + Service Cloud</span></div>
+        <span class="rm-cert-time">Consultant</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="rm-arrow">↓ &nbsp; Path to Architect begins here</div>
+
+  <!-- ===== LEVEL 5: ARCHITECT PREREQS ===== -->
+  <div class="rm-level">
+    <div class="rm-level-line"></div>
+    <div class="rm-level-badge" style="background:var(--arch)">Level 5 &nbsp;·&nbsp; Architect Prerequisites</div>
+    <div class="rm-level-line"></div>
+  </div>
+
+  <p style="font-size:0.82rem;color:var(--muted);margin-bottom:14px;background:#fff8f0;border-left:3px solid var(--arch);padding:8px 14px;border-radius:4px;">
+    The <strong>Application Architect</strong> requires Platform Developer I + II + App Builder + Admin.
+    The <strong>System Architect</strong> requires 4 domain-specific certs below.
+    Both roll up into the <strong>CTA</strong>.
+  </p>
+
+  <div class="rm-row">
+    <div class="rm-card arch">
+      <div class="rm-track-dot" style="background:var(--arch)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-integration-architect_01781928865.html">
+        <div class="rm-cert-icon">🔌</div>
+        <div class="rm-cert-name">Integration Architect</div>
+        <div class="rm-cert-meta"><span>Domain Architect cert</span><span>Prereq for System Architect</span></div>
+        <span class="rm-cert-time">Architect domain</span>
+      </a>
+    </div>
+    <div class="rm-card arch">
+      <div class="rm-track-dot" style="background:var(--arch)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-sharing-visibility-architect.html">
+        <div class="rm-cert-icon">🔐</div>
+        <div class="rm-cert-name">Sharing &amp; Visibility Architect</div>
+        <div class="rm-cert-meta"><span>Domain Architect cert</span><span>Prereq for System Architect</span></div>
+        <span class="rm-cert-time">Architect domain</span>
+      </a>
+    </div>
+    <div class="rm-card arch">
+      <div class="rm-track-dot" style="background:var(--arch)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-identity-access-management_0357065443.html">
+        <div class="rm-cert-icon">🛡️</div>
+        <div class="rm-cert-name">Identity &amp; Access Management Architect</div>
+        <div class="rm-cert-meta"><span>Domain Architect cert</span><span>Prereq for System Architect</span></div>
+        <span class="rm-cert-time">Architect domain</span>
+      </a>
+    </div>
+    <div class="rm-card arch">
+      <div class="rm-track-dot" style="background:var(--arch)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-development-lifecycle.html">
+        <div class="rm-cert-icon">🔄</div>
+        <div class="rm-cert-name">Development Lifecycle &amp; Deployment Architect</div>
+        <div class="rm-cert-meta"><span>Domain Architect cert</span><span>Prereq for System Architect</span></div>
+        <span class="rm-cert-time">Architect domain</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="rm-arrow">↓</div>
+
+  <!-- ===== LEVEL 6: ARCHITECT ===== -->
+  <div class="rm-level">
+    <div class="rm-level-line"></div>
+    <div class="rm-level-badge" style="background:var(--arch)">Level 6 &nbsp;·&nbsp; Architect Credentials</div>
+    <div class="rm-level-line"></div>
+  </div>
+
+  <div class="rm-row" style="max-width:600px;margin-left:auto;margin-right:auto;">
+    <div class="rm-card arch highlight">
+      <div class="rm-track-dot" style="background:var(--arch)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-architect-certifications_0538886803.html">
+        <div class="rm-cert-icon">🏛️</div>
+        <div class="rm-cert-name">Application Architect</div>
+        <div class="rm-cert-meta"><span>Requires: Admin + PD1 + PD2 + App Builder</span></div>
+        <span class="rm-cert-time">Architect credential</span>
+      </a>
+    </div>
+    <div class="rm-card arch highlight">
+      <div class="rm-track-dot" style="background:var(--arch)"></div>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-architect-certifications_0538886803.html">
+        <div class="rm-cert-icon">🏗️</div>
+        <div class="rm-cert-name">System Architect</div>
+        <div class="rm-cert-meta"><span>Requires: 4 Domain Architect certs above</span></div>
+        <span class="rm-cert-time">Architect credential</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="rm-arrow">↓</div>
+
+  <!-- ===== LEVEL 7: CTA ===== -->
+  <div class="rm-cta-box">
+    <div class="rm-cta-icon">🏆</div>
+    <div class="rm-cta-text">
+      <h3>Certified Technical Architect (CTA)</h3>
+      <p>The highest Salesforce credential. Requires Application Architect + System Architect + board review. Held by fewer than 1% of Salesforce professionals worldwide.</p>
+      <a class="rm-cta-btn" href="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-technical.html">CTA Certification Guide →</a>
+    </div>
+  </div>
+
+  <!-- Timeline -->
+  <div class="rm-section-title">⏱ Typical Timeline by Goal</div>
+  <div class="rm-timeline-grid">
+    <div class="rm-tl-card">
+      <div class="rm-tl-months" style="color:var(--entry)">3–4</div>
+      <div class="rm-tl-label">months</div>
+      <div class="rm-tl-note">Associate + Admin</div>
+    </div>
+    <div class="rm-tl-card">
+      <div class="rm-tl-months" style="color:var(--admin)">6–9</div>
+      <div class="rm-tl-label">months</div>
+      <div class="rm-tl-note">Admin + 1 Specialist</div>
+    </div>
+    <div class="rm-tl-card">
+      <div class="rm-tl-months" style="color:var(--dev)">12–18</div>
+      <div class="rm-tl-label">months</div>
+      <div class="rm-tl-note">Admin + PD1 + PD2</div>
+    </div>
+    <div class="rm-tl-card">
+      <div class="rm-tl-months" style="color:var(--consult)">18–24</div>
+      <div class="rm-tl-label">months</div>
+      <div class="rm-tl-note">Full Consultant stack</div>
+    </div>
+    <div class="rm-tl-card">
+      <div class="rm-tl-months" style="color:var(--arch)">3–5</div>
+      <div class="rm-tl-label">years</div>
+      <div class="rm-tl-note">Application or System Architect</div>
+    </div>
+    <div class="rm-tl-card">
+      <div class="rm-tl-months" style="color:#7f1d1d">5–8</div>
+      <div class="rm-tl-label">years</div>
+      <div class="rm-tl-note">CTA (board review required)</div>
+    </div>
+  </div>
+
+  <!-- Footer nav -->
+  <div class="rm-footer">
+    <div class="rm-footer-links">
+      <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html">All Certification Guides</a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html">Administrator</a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer-i.html">Platform Developer I</a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-technical.html">CTA Guide</a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html">About</a>
+    </div>
+    <div class="rm-author">Written by KrishnaMohan • Updated Spring '26</div>
+  </div>
+
+</div>
+</body>
+</html>

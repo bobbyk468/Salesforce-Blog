@@ -1,0 +1,24 @@
+{
+  "kind": "blogger#blog",
+  "id": "2970751047681084253",
+  "status": "LIVE",
+  "name": "Salesforce Certifications Guides",
+  "description": "Complete Salesforce Certification Guide 2025: Administrator, Developer, Consultant, Architect, Designer &amp; Marketing certifications. Free exam guides, study tips, prerequisites &amp; career paths for all 87 Salesforce certifications including Platform Developer, Sales Cloud, Service Cloud, Experience Cloud, Revenue Cloud, Data Cloud &amp; more.",
+  "published": "2015-07-15T21:26:30+05:30",
+  "updated": "2026-03-15T10:28:32+05:30",
+  "url": "http://salesforcesamples.blogspot.com/",
+  "selfLink": "https://blogger.googleapis.com/v3/blogs/2970751047681084253",
+  "posts": {
+    "totalItems": 11,
+    "selfLink": "https://blogger.googleapis.com/v3/blogs/2970751047681084253/posts"
+  },
+  "pages": {
+    "totalItems": 111,
+    "selfLink": "https://blogger.googleapis.com/v3/blogs/2970751047681084253/pages"
+  },
+  "locale": {
+    "language": "en",
+    "country": "",
+    "variant": ""
+  }
+}

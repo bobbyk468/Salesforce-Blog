@@ -1,0 +1,300 @@
+<style>
+#sfcert-dir{font-family:'Segoe UI',Arial,sans-serif;max-width:760px;margin:0 auto 24px;padding:0 4px}
+#sfcert-dir .dir-hero{background:linear-gradient(135deg,#032d60 0%,#0070d2 100%);border-radius:10px;padding:22px 20px 18px;margin-bottom:16px;text-align:center}
+#sfcert-dir .dir-hero h2{color:#fff;font-size:1.35rem;font-weight:800;margin:0 0 6px}
+#sfcert-dir .dir-hero p{color:rgba(255,255,255,.82);font-size:.88rem;margin:0 0 14px}
+#sfcert-dir .dir-hero a.view-all{display:inline-block;background:#00a1e0;color:#fff;font-weight:700;font-size:.85rem;padding:8px 20px;border-radius:20px;text-decoration:none;transition:background .2s}
+#sfcert-dir .dir-hero a.view-all:hover{background:#fff;color:#032d60}
+#sfcert-dir .dir-search{display:flex;gap:8px;margin-top:12px;justify-content:center}
+#sfcert-dir #sfcert-search{flex:1;max-width:340px;padding:9px 16px;border-radius:20px;border:none;font-size:.9rem;outline:none;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+#sfcert-dir .tracks{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){#sfcert-dir .tracks{grid-template-columns:1fr}}
+#sfcert-dir .track-box{background:#fff;border-radius:8px;border:1px solid #dee2e6;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+#sfcert-dir .track-hd{padding:10px 14px;display:flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+#sfcert-dir .track-hd span.tlabel{font-size:.82rem;font-weight:700;flex:1}
+#sfcert-dir .track-hd .tcnt{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:10px}
+#sfcert-dir .track-hd .tarrow{font-size:.85rem;color:rgba(0,0,0,.35);transition:transform .2s}
+#sfcert-dir .track-hd.open .tarrow{transform:rotate(90deg)}
+#sfcert-dir .track-links{display:none;padding:6px 14px 12px}
+#sfcert-dir .track-links.open{display:block}
+#sfcert-dir .track-links a{display:block;padding:5px 0;font-size:.82rem;color:#0070d2;text-decoration:none;border-bottom:1px solid #f0f4f8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sfcert-dir .track-links a:last-child{border-bottom:none}
+#sfcert-dir .track-links a:hover{color:#032d60;padding-left:4px;transition:padding .15s}
+#sfcert-dir .track-links a.cert-hidden{display:none}
+#sfcert-dir .track-box.track-hidden{display:none}
+#sfcert-dir .dir-footer{text-align:center;margin-top:10px;font-size:.78rem;color:#888}
+#sfcert-dir .dir-footer a{color:#0070d2;font-weight:600;text-decoration:none}
+</style>
+
+<div id="sfcert-dir">
+  <div class="dir-hero">
+    <h2>🏆 87+ Salesforce Certifications – Complete Guide</h2>
+    <p>Find your certification path across Administrator, Developer, Architect, Consultant &amp; more tracks</p>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide.html" class="view-all">Browse All Certifications →</a>
+    <div class="dir-search">
+      <input id="sfcert-search" type="text" placeholder="🔍 Filter certifications…" autocomplete="off">
+    </div>
+  </div>
+
+  <div class="tracks" id="sfcert-tracks">
+
+    <!-- Associate -->
+    <div class="track-box" data-track="associate">
+      <div class="track-hd" style="background:rgba(16,185,129,.08);border-left:3px solid #10b981" onclick="sfToggle(this)">
+        <span style="font-size:1rem">🎯</span>
+        <span class="tlabel" style="color:#10b981">Associate &amp; Foundations</span>
+        <span class="tcnt" style="background:rgba(16,185,129,.12);color:#10b981">4</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-ai-associate-certification.html">🤖 AI Associate</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-foundations-certification.html">🏗️ Platform Foundations</a>
+        <a href="https://salesforcesamples.blogspot.com/p/marketing-cloud-engagement-foundations-certification.html">📧 Marketing Cloud Engagement Foundations</a>
+        <a href="https://salesforcesamples.blogspot.com/p/mulesoft-integration-foundations-certification.html">🔗 MuleSoft Integration Foundations</a>
+      </div>
+    </div>
+
+    <!-- Administrator -->
+    <div class="track-box" data-track="administrator">
+      <div class="track-hd" style="background:rgba(59,130,246,.08);border-left:3px solid #3b82f6" onclick="sfToggle(this)">
+        <span style="font-size:1rem">⚙️</span>
+        <span class="tlabel" style="color:#3b82f6">Administrator</span>
+        <span class="tcnt" style="background:rgba(59,130,246,.12);color:#3b82f6">8</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-administrator-certification.html">👨‍💼 Salesforce Administrator</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-advanced-administrator.html">🛠️ Advanced Administrator</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-app-builder.html">🔧 Platform App Builder</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-agentforce-specialist-exam.html">🤖 Agentforce Specialist</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-business-analyst-certification-exam-guide.html">📊 Business Analyst</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-cpq-specialist-certification-exam-guide.html">💰 CPQ Specialist</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud.html">📣 Marketing Cloud Administrator</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-slack-administrator-certification-exam-guide.html">💬 Slack Administrator</a>
+      </div>
+    </div>
+
+    <!-- Developer -->
+    <div class="track-box" data-track="developer">
+      <div class="track-hd" style="background:rgba(139,92,246,.08);border-left:3px solid #8b5cf6" onclick="sfToggle(this)">
+        <span style="font-size:1rem">💻</span>
+        <span class="tlabel" style="color:#8b5cf6">Developer</span>
+        <span class="tcnt" style="background:rgba(139,92,246,.12);color:#8b5cf6">12</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-developer-exam-guide-winter-26-syllabus-questions.html">⚡ Platform Developer I</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-developer-ii-pdii-exam-guide-winter-26-syllabus-questions.html">⚡⚡ Platform Developer II</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-javascript-developer-i-js.html">🟨 JavaScript Developer I</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2c-commerce-cloud-developer-exam-guide-ccd-101-winter-26-objectives-sample-questions.html">🛒 B2C Commerce Developer</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2b-commerce-developer-exam-guide-winter-26-architecture-apis-customization.html">🏢 B2B Commerce Developer</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-industries-cpq.html">📦 Industries CPQ Developer</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-engagement_97.html">📩 Marketing Cloud Developer</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-mulesoft-developer-exam-guide-winter-26-apis-dataweave-integrations.html">🔌 MuleSoft Developer I</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-mulesoft-developer-ii-exam-guide-mule-dev-301-winter-26-apis-security-devops-integrations.html">🔌🔌 MuleSoft Developer II</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-mulesoft-hyperautomation-developer-exam-guide-mule-dev-202-winter-26-rpa-composer-flow-orchestration.html">⚙️ MuleSoft Hyperautomation Developer</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-omnistudio-developer-exam-guide-plat-dev-210-winter-26-domains-practice-questions.html">🎭 OmniStudio Developer</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-slack-developer.html">🤝 Slack Developer</a>
+      </div>
+    </div>
+
+    <!-- Consultant -->
+    <div class="track-box" data-track="consultant">
+      <div class="track-hd" style="background:rgba(245,158,11,.08);border-left:3px solid #f59e0b" onclick="sfToggle(this)">
+        <span style="font-size:1rem">🤝</span>
+        <span class="tlabel" style="color:#f59e0b">Consultant</span>
+        <span class="tcnt" style="background:rgba(245,158,11,.12);color:#f59e0b">15</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-sales-cloud-consultant-certification-exam-guide.html">📈 Sales Cloud Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-service-cloud-consultant.html">🎧 Service Cloud Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-experience-cloud.html">🌐 Experience Cloud Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-data-cloud-consultant.html">☁️ Data Cloud Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-field-service-consultant.html">🔧 Field Service Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-account-engagement.html">📋 Account Engagement Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-crm-analytics-and-einstein-discovery-consultant.html">📊 CRM Analytics &amp; Einstein Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-education-cloud-consultant-exam.html">🎓 Education Cloud Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-engagement_22.html">📣 Marketing Cloud Engagement Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-nonprofit-cloud-consultant.html">💚 Nonprofit Cloud Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-nonprofit-success.html">🌱 Nonprofit Success Pack Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-omnistudio-consultant.html">🎭 OmniStudio Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-revenue-cloud-consultant.html">💳 Revenue Cloud Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-slack-consultant.html">💬 Slack Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-account.html">🎯 Account Engagement Consultant</a>
+      </div>
+    </div>
+
+    <!-- Marketer -->
+    <div class="track-box" data-track="marketer">
+      <div class="track-hd" style="background:rgba(236,72,153,.08);border-left:3px solid #ec4899" onclick="sfToggle(this)">
+        <span style="font-size:1rem">📣</span>
+        <span class="tlabel" style="color:#ec4899">Marketer</span>
+        <span class="tcnt" style="background:rgba(236,72,153,.12);color:#ec4899">9</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-email-specialist-exam-guide-winter-26-syllabus-practice-questions.html">📧 Marketing Cloud Email Specialist</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud.html">⚙️ Marketing Cloud Admin</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-marketing-cloud-engagement-consultant.html">🤝 Marketing Cloud Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-developer.html">💻 Marketing Cloud Developer</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-account-engagement-specialist-exam-guide-winter-26-syllabus-practice-questions.html">🎯 Account Engagement Specialist</a>
+        <a href="https://salesforcesamples.blogspot.com/p/marketing-cloud-intelligence-accredited.html">📊 Marketing Cloud Intelligence AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/marketing-cloud-personalization-accredited-professional-exam-guide-winter-26-real-time-web-journey-personalization.html">🎨 Marketing Cloud Personalization AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/marketing-cloud-advanced-cross-channel.html">🔗 MC Advanced Cross-Channel AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-account.html">📋 Account Engagement Consultant</a>
+      </div>
+    </div>
+
+    <!-- Architect -->
+    <div class="track-box" data-track="architect">
+      <div class="track-hd" style="background:rgba(239,68,68,.08);border-left:3px solid #ef4444" onclick="sfToggle(this)">
+        <span style="font-size:1rem">🏛️</span>
+        <span class="tlabel" style="color:#ef4444">Architect</span>
+        <span class="tcnt" style="background:rgba(239,68,68,.12);color:#ef4444">10</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-integration-architect-exam-guide-apis-events-integration-patterns.html">🔗 Integration Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-identity-access-management-architect-exam-guide-sso-oauth-security.html">🔐 Identity &amp; Access Management Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-sharing-visibility-architect-exam-guide-security-model-data-access.html">👁️ Sharing &amp; Visibility Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-platform-data.html">🗄️ Platform Data Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-development-lifecycle.html">🚀 Dev Lifecycle &amp; Deployment Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-heroku-architect-exam-guide.html">☁️ Heroku Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2c-solution-architect-exam-guide-multi-cloud-b2c-experiences.html">🛒 B2C Solution Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2b-solution-architect-exam-guide-multi-cloud-b2b-architectures.html">🏢 B2B Solution Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2c-commerce-architect-exam-guide-sfcc-architecture-multi-site-design.html">🏗️ B2C Commerce Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-cta-certification-path-how-to-become-a-salesforce-technical-architect.html">🏆 Salesforce Technical Architect (CTA)</a>
+      </div>
+    </div>
+
+    <!-- AI & Agentforce -->
+    <div class="track-box" data-track="ai">
+      <div class="track-hd" style="background:rgba(14,165,233,.08);border-left:3px solid #0ea5e9" onclick="sfToggle(this)">
+        <span style="font-size:1rem">🤖</span>
+        <span class="tlabel" style="color:#0ea5e9">AI &amp; Agentforce</span>
+        <span class="tcnt" style="background:rgba(14,165,233,.12);color:#0ea5e9">2</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-agentforce-specialist-exam.html">🤖 Agentforce Specialist</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-ai-associate-certification.html">🧠 AI Associate</a>
+      </div>
+    </div>
+
+    <!-- Designer -->
+    <div class="track-box" data-track="designer">
+      <div class="track-hd" style="background:rgba(99,102,241,.08);border-left:3px solid #6366f1" onclick="sfToggle(this)">
+        <span style="font-size:1rem">🎨</span>
+        <span class="tlabel" style="color:#6366f1">Designer</span>
+        <span class="tcnt" style="background:rgba(99,102,241,.12);color:#6366f1">2</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-ux-designer-exam-guide-winter-26-objectives-ux-methods-practice-questions.html">🖌️ UX Designer</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-strategy-designer.html">🗺️ Platform Strategy Designer</a>
+      </div>
+    </div>
+
+    <!-- Tableau -->
+    <div class="track-box" data-track="tableau">
+      <div class="track-hd" style="background:rgba(15,76,129,.08);border-left:3px solid #0f4c81" onclick="sfToggle(this)">
+        <span style="font-size:1rem">📊</span>
+        <span class="tlabel" style="color:#0f4c81">Tableau</span>
+        <span class="tcnt" style="background:rgba(15,76,129,.12);color:#0f4c81">5</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links">
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-crm-analytics-and-einstein-discovery-consultant.html">📊 CRM Analytics &amp; Einstein Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/tableau-data-analyst.html">🔍 Tableau Data Analyst</a>
+        <a href="https://salesforcesamples.blogspot.com/p/tableau-consultant.html">🤝 Tableau Consultant</a>
+        <a href="https://salesforcesamples.blogspot.com/p/tableau-architect.html">🏛️ Tableau Architect</a>
+        <a href="https://salesforcesamples.blogspot.com/p/tableau-server-administrator.html">⚙️ Tableau Server Administrator</a>
+      </div>
+    </div>
+
+    <!-- Accredited Professional -->
+    <div class="track-box" data-track="accredited" style="grid-column:1/-1">
+      <div class="track-hd" style="background:rgba(217,119,6,.08);border-left:3px solid #d97706" onclick="sfToggle(this)">
+        <span style="font-size:1rem">⭐</span>
+        <span class="tlabel" style="color:#d97706">Accredited Professional (Industry Clouds)</span>
+        <span class="tcnt" style="background:rgba(217,119,6,.12);color:#d97706">20</span>
+        <span class="tarrow">›</span>
+      </div>
+      <div class="track-links" style="display:grid;grid-template-columns:1fr 1fr;gap:0 24px">
+        <a href="https://salesforcesamples.blogspot.com/p/advanced-field-service-accredited.html">🔧 Advanced Field Service AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/b2b-commerce-for-administrators.html">🏢 B2B Commerce Admin AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/b2b-commerce-for-developers-accredited-professional-exam-guide-winter-26.html">💻 B2B Commerce Developer AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-communications-cloud-accredited-professional-exam-guide-winter-26-domains-sample-questions.html">📡 Communications Cloud AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-consumer-goods-cloud-accredited-professional-exam-guide-winter-26-domains-sample-questions.html">🛍️ Consumer Goods Cloud AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-consumer-goods-cloud-trade-promotion-management-ap-winter-26-domains-sample-questions.html">📊 Consumer Goods TPM AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-contact-center-accredited.html">📞 Contact Center AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/cpq-and-billing-consultant-accredited-professional-exam-guide-winter-26-domains-sample-questions.html">💰 CPQ and Billing Consultant AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/energy-and-utilities-cloud-accredited.html">⚡ Energy &amp; Utilities Cloud AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/financial-services-cloud-accredited.html">🏦 Financial Services Cloud AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-health-cloud-accredited.html">🏥 Health Cloud AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-heroku-developer-accredited-professional-exam-guide-winter-26-domains-sample-questions.html">☁️ Heroku Developer AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-loyalty-management.html">🎖️ Loyalty Management AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/salesforce-manufacturing-cloud-accredited-professional-exam-guide-winter-26-domains-sample-questions.html">🏭 Manufacturing Cloud AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/media-cloud-accredited-professional-exam-guide-winter-26-ad-sales-rights-campaign-management.html">📺 Media Cloud AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/net-zero-cloud-accredited-professional-exam-guide-winter-26-emissions-data-reporting.html">🌱 Net Zero Cloud AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/order-management-administrator.html">📦 Order Management Admin AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/order-management-developer-accredited.html">⚙️ Order Management Developer AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/process-automation-accredited.html">🔄 Process Automation AP</a>
+        <a href="https://salesforcesamples.blogspot.com/p/public-sector-solutions-accredited-professional-exam-guide-winter-26-licensing-cases-digital-services.html">🏛️ Public Sector Solutions AP</a>
+      </div>
+    </div>
+
+  </div><!-- end .tracks -->
+
+  <div class="dir-footer">
+    87+ certifications · Winter '26 updated ·
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide.html">View complete certification directory →</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  // Only show widget on the homepage
+  var path=window.location.pathname;
+  var isHome=(path==='/'||path===''||path==='/index.html');
+  if(!isHome){
+    var el=document.getElementById('sfcert-dir');
+    if(el)el.style.display='none';
+    return;
+  }
+  // Mark body so CSS hides the post feed on homepage
+  document.body.classList.add('sf-homepage');
+
+  function sfToggle(hd){
+    var box=hd.parentElement;
+    var links=box.querySelector('.track-links');
+    var open=links.classList.toggle('open');
+    hd.classList.toggle('open',open);
+  }
+  window.sfToggle=sfToggle;
+
+  var inp=document.getElementById('sfcert-search');
+  if(!inp)return;
+  inp.addEventListener('input',function(){
+    var q=this.value.toLowerCase().trim();
+    var boxes=document.querySelectorAll('#sfcert-tracks .track-box');
+    boxes.forEach(function(box){
+      var links=box.querySelectorAll('.track-links a');
+      var vis=0;
+      links.forEach(function(a){
+        var match=!q||a.textContent.toLowerCase().includes(q);
+        a.classList.toggle('cert-hidden',!match);
+        if(match)vis++;
+      });
+      box.classList.toggle('track-hidden',q&&vis===0);
+      if(q&&vis>0){
+        box.querySelector('.track-links').classList.add('open');
+        box.querySelector('.track-hd').classList.add('open');
+      }else if(!q){
+        // keep original open/closed state – do nothing
+      }
+    });
+  });
+})();
+</script>

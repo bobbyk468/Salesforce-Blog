@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pass the Account Engagement Consultant exam with our complete guide covering lead management, email automation, analytics, and Salesforce integration strategies.">
+  <meta name="keywords" content="Account Engagement Consultant, Pardot certification, Marketing Cloud exam, lead scoring, Salesforce integration, email automation, marketing automation certification">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">>
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-account.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salesforce Marketing Cloud Account Engagement Consultant Exam Guide – Winter '26">
+  <meta property="og:description" content="Master Account Engagement Consultant certification with domains, practice questions, and expert study tips.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-account.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png">
+    <meta property="article:published_time" content="2025-11-22T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-03-09T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">>
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salesforce Marketing Cloud Account Engagement Consultant Exam Guide – Winter '26">
+  <meta name="twitter:description" content="Master Account Engagement Consultant certification with domains, practice questions, and expert study tips.">
+  <title>Salesforce Marketing Cloud Account Engagement Consultant Exam Guide 2025: Practice Questions & Tips</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Salesforce Marketing Cloud Account Engagement Consultant Exam Guide – Winter '26","description":"Pass the Account Engagement Consultant exam with our complete guide covering lead management, email automation, analytics, and Salesforce integration strategies.","datePublished":"2025-11-22","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/p/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-engagement_22.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need <a href="https://salesforcesamples.blogspot.com/p/salesforce-administrator-certification.html">Salesforce Administrator</a> certification before taking this exam?","acceptedAnswer":{"@type":"Answer","text":"Yes, Salesforce Certified Administrator is a mandatory prerequisite. This exam assumes foundational CRM knowledge and administrative proficiency that the Admin certification validates. Plan to complete the Administrator exam first if you haven't already."}},{"@type":"Question","name":"How much hands-on Account Engagement experience is recommended?","acceptedAnswer":{"@type":"Answer","text":"Salesforce recommends at least six months of practical Pardot/Account Engagement experience, though many successful candidates have 9-12 months of implementation and configuration work. Direct experience configuring scoring, automation, and campaigns significantly strengthens exam readiness."}},{"@type":"Question","name":"What is the difference between Scoring and Grading in Account Engagement?","acceptedAnswer":{"@type":"Answer","text":"Scoring measures behavioral engagement (opens, clicks, form submissions) and represents implicit buying signals, while Grading evaluates profile attributes (company size, industry, location) reflecting explicit fit. Using both together creates a comprehensive lead quality model that sales teams can trust."}},{"@type":"Question","name":"How should I prepare for scenario-based questions on the exam?","acceptedAnswer":{"@type":"Answer","text":"Study real-world implementation challenges: How would you handle multi-business unit setups? What automation would you build for a complex nurture program? Practice explaining your configuration rationale and the business outcomes your solutions achieve. Review Trailhead modules focusing on use-case scenarios rather than just feature definitions."}},{"@type":"Question","name":"What resources are available to support my exam preparation?","acceptedAnswer":{"@type":"Answer","text":"Salesforce provides the official Trailhead learning path for this certification, practice exams, and detailed study guides. Additionally, hands-on sandbox practice, community forums, and official study guides help reinforce exam topics. Allocate study time proportional to each domain's percentage: 25% to Lead Management and Email/Engagement each."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Certified Marketing Cloud Account Engagement Consultant","item":"https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-engagement_22.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the Salesforce Marketing Cloud Account Engagement Consultant Exam",
+  "description": "Step-by-step guide to preparing for and passing the Salesforce Marketing Cloud Account Engagement Consultant Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Salesforce Marketing Cloud Account Engagement Consultant Exam Guide Certification Exam Guide","description":"Complete Salesforce Marketing Cloud Account Engagement Consultant Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Winter '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/p/salesforce-marketing-cloud-engagement_22.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"104","bestRating":"5","worstRating":"1"}}
+</script>
+</head>
+<body style="margin:0 auto !important;max-width:100% !important;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1e293b;line-height:1.6;">
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#FEF3C7;color:#D97706;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Certified Marketing Cloud Account Engagement Consultant</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Winter '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: November 22, 2025</span>
+    <span>🔄 Updated: March 2026</span>
+    <span>⏱ 11 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★☆</span>
+    <span style="font-weight:700;color:#1e293b;">4.3/5</span>
+    <span style="color:#64748b;">(104 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐ Moderate</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~60% pass rate</span>
+</div>
+<h1 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Certified Marketing Cloud Account Engagement Consultant Certification Exam Guide</h1>
+
+<!-- Quick Nav -->
+<div class="cert-nav" style="background:linear-gradient(135deg,#D97706 0%,#F59E0B 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="Salesforce Marketing Cloud Account Engagement Consultant Exam Guide certification guide banner">
+  <img src="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png" alt="Salesforce Marketing Cloud Account Engagement Consultant Exam Guide — Winter '26 Salesforce certification exam guide with study tips, domain breakdowns and practice questions" loading="lazy" width="1200" height="200" style="width:100%;height:200px;object-fit:cover;mix-blend-mode:overlay;opacity:0.25;">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Salesforce Marketing Cloud Account Engagement Consultant Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Winter '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Winter '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 12 min read</span>
+    <span>📊 2380 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Winter '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-marketing-cloud-account-engagement-consultant-exam-guide-winter-26-syllabus-practice-questions.html" rel="noopener" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-marketing-cloud-account-engagement-consultant-exam-guide-winter-26-syllabus-practice-questions.html&text=Salesforce%20Marketing%20Cloud%20Account%20Engagement%20Consultant%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-marketing-cloud-account-engagement-consultant-exam-guide-winter-26-syllabus-practice-questions.html&title=Salesforce%20Marketing%20Cloud%20Account%20Engagement%20Consultant%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Certified Marketing Cloud Account Engagement Consultant Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Certified Marketing Cloud Account Engagement Consultant Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Winter &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#D97706 0%,#F59E0B 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Winter '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> March 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Winter '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">The Salesforce Marketing Cloud Account Engagement Consultant certification validates your expertise in configuring and optimizing lead management, automation, and engagement strategies within the Account Engagement platform. This credential is designed for marketing professionals and Salesforce consultants who have hands-on experience with Pardot and seek to demonstrate advanced proficiency in campaign orchestration and analytics. Candidates should possess Salesforce Administrator certification and practical Account Engagement experience before attempting this exam.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Winter '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#D97706;font-size:0.97rem;">🤖 Advanced AI-Driven Lead Scoring</h3>
+        <p style="margin:0;font-size:0.88rem;">Winter '26 introduces predictive lead scoring capabilities that leverage machine learning to automatically identify high-value prospects.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">🛡️ Enhanced Security Controls</h3>
+        <p style="margin:0;font-size:0.88rem;">New data governance and compliance features strengthen prospect data protection within connected Salesforce environments.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">✨ Expanded Integration Capabilities</h3>
+        <p style="margin:0;font-size:0.88rem;">Improved connectors and API enhancements enable seamless bidirectional data flow between Account Engagement and Salesforce.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Certified Marketing Cloud Account Engagement Consultant</td></tr>
+        <tr><td>Level</td><td>Consultant</td></tr>
+        <tr><td>Prerequisites</td><td>Salesforce Certified Administrator; Account Engagement (Pardot) hands-on experience recommended</td></tr>
+        <tr><td>Number of Questions</td><td>60 multiple-choice</td></tr>
+        <tr><td>Duration</td><td>105 minutes</td></tr>
+        <tr><td>Passing Score</td><td>68%</td></tr>
+        <tr><td>Exam Fee</td><td>$200 USD</td></tr>
+        <tr><td>Retake Fee</td><td>$100 USD</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at a testing center</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#FFFBEB;padding:18px 20px;border-radius:10px;border-left:4px solid #F59E0B;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#D97706;font-size:0.97rem;font-weight:700;">1. Account Engagement Setup</h3>
+        <span style="color:#D97706;font-weight:800;font-size:1rem;">20%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:20%;background:#F59E0B;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain covers foundational configuration of the Account Engagement platform, including business unit architecture, user permissions, connector setup, and integration prerequisites with Salesforce. You'll need to understand how to structure your account for multi-tenant deployments and establish the technical backbone connecting Pardot to your CRM.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Enhanced setup wizards simplify connector configuration and multi-business unit administration.</p>
+    </div>
+    <div style="background:#FFFBEB;padding:18px 20px;border-radius:10px;border-left:4px solid #F59E0B;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#D97706;font-size:0.97rem;font-weight:700;">2. Lead Management</h3>
+        <span style="color:#D97706;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#F59E0B;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Lead Management represents a critical quarter of your exam focus, testing your ability to design scoring models, grading systems, and prospect qualification strategies. This domain emphasizes combining behavioral tracking with profile attributes to create actionable lead scores that drive sales team productivity.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Predictive lead scoring now available alongside traditional explicit/implicit scoring models.</p>
+    </div>
+    <div style="background:#FFFBEB;padding:18px 20px;border-radius:10px;border-left:4px solid #F59E0B;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#D97706;font-size:0.97rem;font-weight:700;">3. Email and Engagement</h3>
+        <span style="color:#D97706;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#F59E0B;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Email and engagement tactics constitute 25% of the exam, requiring mastery of automation workflows, drip campaigns, progressive profiling, and multi-touch nurture programs. You'll demonstrate knowledge of email deliverability, personalization tokens, dynamic content, and engagement scoring mechanics.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> New email performance analytics dashboard provides deeper insights into recipient engagement patterns.</p>
+    </div>
+    <div style="background:#FFFBEB;padding:18px 20px;border-radius:10px;border-left:4px solid #F59E0B;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#D97706;font-size:0.97rem;font-weight:700;">4. Analytics and ROI</h3>
+        <span style="color:#D97706;font-weight:800;font-size:1rem;">15%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:15%;background:#F59E0B;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain evaluates your ability to measure campaign performance, attribute revenue to marketing efforts, and demonstrate marketing impact on sales pipelines. You'll need to understand conversion funnels, ROI calculation, and engagement metrics that connect Pardot activities to Salesforce outcomes.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Advanced attribution modeling now supports multi-touch and first/last-click scenarios.</p>
+    </div>
+    <div style="background:#FFFBEB;padding:18px 20px;border-radius:10px;border-left:4px solid #F59E0B;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#D97706;font-size:0.97rem;font-weight:700;">5. Integration with Salesforce</h3>
+        <span style="color:#D97706;font-weight:800;font-size:1rem;">15%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:15%;background:#F59E0B;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Integration knowledge addresses how Account Engagement connects with Salesforce, including lead-to-contact sync rules, campaign synchronization, and data mapping strategies. This domain ensures you can configure connectors, manage field mappings, and maintain data consistency across both platforms.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Bidirectional Connected Campaigns sync enhances Salesforce-Pardot reporting alignment.</p>
+    </div>
+
+    <!-- Practice Questions -->
+    <h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">An organization needs to evaluate leads based on both their interaction history with marketing content and their company characteristics to determine sales readiness. What should the consultant implement?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Configure Automation Rules to handle all lead assessment requirements</li>
+<li class="q-opt" data-idx="1">B. Use only Grading rules to evaluate company profile attributes and firmographic data</li>
+<li class="q-opt" data-idx="2">C. Establish Scoring rules to monitor engagement activities while implementing Grading rules for organizational fit criteria</li>
+<li class="q-opt" data-idx="3">D. Deploy Scoring rules as the sole mechanism for lead quality determination</li>
+</ul>
+<div class="q-answer" data-correct="2" style="display:none">
+<p class="q-exp">Using both Scoring and Grading rules together provides a complete lead evaluation system. Scoring rules track explicit engagement behaviors such as form submissions and content downloads, while Grading rules assess demographic and organizational factors like revenue, employee count, and industry vertical. This dual approach enables sales teams to prioritize leads based on both demonstrated interest and company fit, leading to more effective lead-to-opportunity conversion.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">Your company implements a bi-directional data sync between Pardot and Salesforce. When a prospect record is created in Pardot, the system needs to intelligently determine whether to create a corresponding Lead or Contact record. What is the recommended approach?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Create all new prospect records as Leads and manually convert them to Contacts quarterly</li>
+<li class="q-opt" data-idx="1">B. Establish configuration rules within the connector that evaluate conditions to automatically route prospects to the appropriate object type</li>
+<li class="q-opt" data-idx="2">C. Require administrators to use a custom API call each time a prospect record must be synchronized</li>
+<li class="q-opt" data-idx="3">D. Default all prospect synchronizations to the Contacts object and use workflow rules to identify exceptions</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">The Salesforce connector includes configuration capabilities that enable administrators to define matching rules and business logic to automatically determine the target object (Lead or Contact) for each prospect. This approach leverages conditional routing based on criteria such as existing record matches, organizational hierarchy, or custom field values, eliminating manual intervention and ensuring consistent synchronization behavior.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">A mid-market technology company has just acquired three smaller firms and needs to integrate their independent sales and marketing operations into a single Salesforce instance. Each acquired company maintains its own prospect list and requires separate engagement strategies. What is the recommended Account Engagement configuration?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Create individual Account Engagement instances for each company to maintain complete data isolation</li>
+<li class="q-opt" data-idx="1">B. Implement separate Business Units for each acquired company with independent prospect databases and customized engagement rules</li>
+<li class="q-opt" data-idx="2">C. Consolidate all prospects into a single Business Unit and apply prospect tags to differentiate by company</li>
+<li class="q-opt" data-idx="3">D. Use the Campaign object as the primary organizational structure to segment prospects by acquisition company</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Multiple Business Units within a single Account Engagement instance provide the optimal solution for managing distinct organizational entities. Each Business Unit maintains its own isolated prospect database, custom user permissions, engagement rules, and branding while enabling consolidated reporting and administrative control from the parent Salesforce organization. This approach avoids the complexity and cost of managing separate instances while preventing data cross-contamination between organizational units.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">An Account Engagement administrator needs to optimize form completion rates by displaying different field sets based on visitor history. Previously captured prospect information should be excluded from the form, while new data points should always appear. Which approach best addresses these requirements?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Create conditional visibility rules using custom JavaScript to hide fields dynamically</li>
+<li class="q-opt" data-idx="1">B. Implement progressive profiling to automatically adjust visible fields based on existing prospect records</li>
+<li class="q-opt" data-idx="2">C. Build separate form versions and use landing page logic to route prospects to the appropriate form</li>
+<li class="q-opt" data-idx="3">D. Set all fields as optional and use form dependencies to control required field presentation</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Progressive profiling is the native Account Engagement feature designed to selectively display form fields based on what has already been captured about a prospect. This approach automatically identifies previously known data and removes those fields from display while ensuring new information is always requested, optimizing the user experience and improving form submission rates without requiring manual form creation or custom code.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">A regional sales director needs to analyze how marketing campaigns influence pipeline progression in both Pardot and Salesforce. The organization requires real-time visibility into campaign performance across both platforms. What is the recommended approach using connected campaigns?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Configure connected campaigns to sync Salesforce campaign data only to Pardot on a weekly schedule</li>
+<li class="q-opt" data-idx="1">B. Establish bidirectional synchronization through connected campaigns to maintain consistent campaign data between Pardot and Salesforce in real time</li>
+<li class="q-opt" data-idx="2">C. Utilize connected campaigns as a read-only reporting layer for historical campaign analysis without syncing live data</li>
+<li class="q-opt" data-idx="3">D. Set up connected campaigns to capture Pardot prospect activities while keeping Salesforce campaigns independent</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Connected campaigns facilitate real-time, bidirectional synchronization between Pardot and Salesforce campaign records. This two-way sync ensures that campaign data, member information, and engagement metrics remain consistent across both platforms simultaneously, enabling sales leadership to view the complete customer engagement journey and accurately attribute revenue to marketing efforts without data delays or discrepancies.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#D97706;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener" style="color:#D97706;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#D97706;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Winter '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/marketingcloudaccountengagementconsultant" target="_blank" rel="noopener noreferrer" style="color:#D97706;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#D97706;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener" style="color:#D97706;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#FFFBEB;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Lead Management and Email/Engagement together comprise 50% of your exam—prioritize deep understanding of lead scoring models, grading criteria, automation workflows, and multi-step nurture sequences.</li>
+        <li>Master Account Engagement setup and the Salesforce connector configuration, as these foundational topics (20%) appear throughout scenario-based questions and real-world implementations.</li>
+        <li>Study analytics metrics thoroughly: conversion funnels, engagement attribution, ROI calculations, and how to connect Pardot activities to Salesforce pipeline and revenue outcomes.</li>
+        <li>Prepare for implementation-focused scenarios asking &quot;How would you configure X?&quot;—expect questions requiring you to recommend specific feature combinations and architectural approaches.</li>
+        <li>Gain hands-on experience by building a test Account Engagement account where you configure lead scoring rules, automation workflows, at least one email campaign, and establish Salesforce connector settings aligned with the exam domains.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#D97706,#F59E0B);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Do I need Salesforce Administrator certification before taking this exam?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes, Salesforce Certified Administrator is a mandatory prerequisite. This exam assumes foundational CRM knowledge and administrative proficiency that the Admin certification validates. Plan to complete the Administrator exam first if you haven't already.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#D97706,#F59E0B);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How much hands-on Account Engagement experience is recommended?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Salesforce recommends at least six months of practical Pardot/Account Engagement experience, though many successful candidates have 9-12 months of implementation and configuration work. Direct experience configuring scoring, automation, and campaigns significantly strengthens exam readiness.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#D97706,#F59E0B);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What is the difference between Scoring and Grading in Account Engagement?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Scoring measures behavioral engagement (opens, clicks, form submissions) and represents implicit buying signals, while Grading evaluates profile attributes (company size, industry, location) reflecting explicit fit. Using both together creates a comprehensive lead quality model that sales teams can trust.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#D97706,#F59E0B);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How should I prepare for scenario-based questions on the exam?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Study real-world implementation challenges: How would you handle multi-business unit setups? What automation would you build for a complex nurture program? Practice explaining your configuration rationale and the business outcomes your solutions achieve. Review Trailhead modules focusing on use-case scenarios rather than just feature definitions.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#D97706,#F59E0B);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What resources are available to support my exam preparation?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Salesforce provides the official Trailhead learning path for this certification, practice exams, and detailed study guides. Additionally, hands-on sandbox practice, community forums, and official study guides help reinforce exam topics. Allocate study time proportional to each domain's percentage: 25% to Lead Management and Email/Engagement each.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#D97706,#F59E0B);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="background:#fff;color:#D97706;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#D97706,#F59E0B);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 multiple-choice</strong></div>
+        <div>⏱️ <strong>105 minutes</strong></div>
+        <div>✅ <strong>68% to pass</strong></div>
+        <div>💰 <strong>$200 USD</strong></div>
+        <div>🎯 <strong>Salesforce Certified Administrator; Account Engagement (Pardot) hands-on experience recommended</strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#D97706;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#92400E;">
+        <span>→ Salesforce Certified Marketing Cloud Consultant</span>
+        <span>→ Salesforce Certified <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-app-builder-exam.html">Platform App Builder</a></span>
+        <span>→ Salesforce Certified Administrator</span>
+      </div>
+    </div>
+  
+  <!-- More in track sidebar -->
+  <div id="more-in-track-sidebar" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin-top:16px;">
+    <div style="font-size:0.7rem;font-weight:700;color:#64748b;letter-spacing:0.6px;text-transform:uppercase;margin-bottom:10px;">🤝 More Consultant</div>
+    <a href="https://salesforcesamples.blogspot.com/p/advanced-field-service-accredited.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Advanced Field Service Accredited Professio…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Business Analyst Certification E…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/cpq-and-billing-consultant-accredited.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 CPQ and Billing Consultant Accredited Profe…</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 CPQ Specialist Certification Exam Guide</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Business Analyst Certification E…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-account-engagement.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Certified Account Engagement (Pa…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-business-analyst.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Certified Business Analyst Exam …</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-crm-analytics-and.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🤝 Salesforce Certified CRM Analytics and Eins…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;margin-top:10px;padding:7px 10px;border-radius:6px;background:#0891b2;color:#fff;text-decoration:none;font-size:0.77rem;font-weight:600;text-align:center;">All Certifications ›</a>
+  </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- ── Related Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Related certifications">
+  <div style="border-top:2px solid #0891b2;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">
+      🤝 More Consultant Certifications
+    </h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Explore related Salesforce certifications in the Consultant track</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;">
+      
+      <a href="https://salesforcesamples.blogspot.com/p/advanced-field-service-accredited.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Advanced Field Service Accredited Professional Certi…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Business Analyst Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/cpq-and-billing-consultant-accredited.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">CPQ and Billing Consultant Accredited Professional C…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">CPQ Specialist Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Business Analyst Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-account-engagement.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#0891b2';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Certified Account Engagement (Pardot) Con…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#0891b2;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #0891b2;padding:8px 20px;border-radius:20px;" onmouseover="this.style.background='#0891b2';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#0891b2'">
+        ☁️ View All 87+ Salesforce Certifications ›
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="/p/about.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Winter &#39;26</p>
+  <p style="margin-top:4px"><a href="/p/salesforce-certifications-guide.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="/p/about.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #0891b2; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #0891b2; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    Sales Cloud exams are scenario-heavy. You'll see questions like 'A company has complex deal structures with multiple stakeholders...' Don't memorize facts; instead, understand the trade-offs. Why use account hierarchy vs. sharing rules? Why forecast categories over custom fields? That thinking matters.
+  </p>
+</div>
+</body>
+</html>

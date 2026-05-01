@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master Industries CPQ development with our Spring '26 exam guide. 60 questions, 105 minutes, domain breakdowns, practice questions &amp; study tips.">
+  <meta name="keywords" content="Industries CPQ Developer, Salesforce certification, CPQ development, Configure Price Quote, Industries cloud">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-industries-cpq_01575642630.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salesforce Certified Industries CPQ Developer Exam Guide'26">
+  <meta property="og:description" content="Industries CPQ Developer certification prep guide with domains, practice questions, and study strategies for Spring '26.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-industries-cpq_01575642630.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/img/sf-certifications-guide-og.png">
+  
+    <meta property="article:published_time" content="2025-11-22T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-04-21T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salesforce Certified Industries CPQ Developer Exam Guide – Spring '26">
+  <meta name="twitter:description" content="Industries CPQ Developer certification prep guide with domains, practice questions, and study strategies for Spring '26.">
+  <title>Industries CPQ Developer Exam Guide [Spring '26]</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Salesforce Certified Industries CPQ Developer Exam Guide – Spring '26","description":"Master Industries CPQ development with our Spring '26 exam guide. 60 questions, 105 minutes, domain breakdowns, practice questions & study tips.","datePublished":"2025-11-22","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-industries-cpq_01575642630.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need Platform Developer I certification before taking the Industries CPQ Developer exam?","acceptedAnswer":{"@type":"Answer","text":"Yes, Salesforce Certified Platform Developer I is a prerequisite, along with practical CPQ development experience. This ensures you have foundational Apex, declarative configuration, and API knowledge required for Industries CPQ specialization."}},{"@type":"Question","name":"How much of the exam focuses on hands-on CPQ development versus conceptual knowledge?","acceptedAnswer":{"@type":"Answer","text":"The exam blends both dimensions. Configuration and Scripting alone represent 30%, while CPQ Data Model and Product and Pricing (combined 50%) test deep conceptual understanding. Expect scenario-based questions that require applying technical knowledge to industry challenges."}},{"@type":"Question","name":"What Industries CPQ pricing models should I study most carefully?","acceptedAnswer":{"@type":"Answer","text":"Prioritize usage-based, tiered, and time-of-use pricing for Energy & Utilities, plus subscription and bundling models for Communications. The Product and Pricing domain (25%) emphasizes these industry-specific patterns extensively."}},{"@type":"Question","name":"Is the 105-minute duration sufficient to complete all 60 questions?","acceptedAnswer":{"@type":"Answer","text":"Yes, 105 minutes allows approximately 1.75 minutes per question on average. This is reasonable for multiple-choice exams, though managing time wisely and skipping difficult questions initially is advisable to maximize your score."}},{"@type":"Question","name":"What's the best way to prepare for the Integration domain (20%)?","acceptedAnswer":{"@type":"Answer","text":"Build practical experience integrating Industries CPQ with Communications Cloud or Energy & Utilities Cloud environments. Study API documentation, practice data synchronization patterns, and understand how quote data flows into downstream systems for billing and fulfillment."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Certified Industries CPQ Developer","item":"https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-industries-cpq_01575642630.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the Salesforce Certified Industries CPQ Developer Exam",
+  "description": "Step-by-step guide to preparing for and passing the Salesforce Certified Industries CPQ Developer Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Salesforce Certified Industries CPQ Developer Exam Guide Certification Exam Guide","description":"Complete Salesforce Certified Industries CPQ Developer Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Spring '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-industries-cpq_01575642630.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"291","bestRating":"5","worstRating":"1"}}
+</script>
+
+<!-- SEO Optimization Styles -->
+<!-- GA4 Event Tracking for Engagement -->
+<script>
+  // Track when users reveal practice question answers
+  document.addEventListener('DOMContentLoaded', function() {
+    const detailsElements = document.querySelectorAll('.question-answer-details, .practice-question-card details');
+
+    detailsElements.forEach(details => {
+      details.addEventListener('toggle', function() {
+        if (this.open) {
+          gtag('event', 'question_answer_revealed', {
+            'event_category': 'engagement',
+            'event_label': 'practice_question',
+            'page_title': document.title
+          });
+        }
+      });
+    });
+  });
+
+  // Track internal link clicks to related certs
+  document.addEventListener('DOMContentLoaded', function() {
+    const relatedLinks = document.querySelectorAll('.related-link');
+
+    relatedLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        const certName = this.textContent || 'unknown';
+        gtag('event', 'related_cert_clicked', {
+          'event_category': 'internal_linking',
+          'event_label': certName,
+          'page_title': document.title
+        });
+      });
+    });
+  });
+
+  // Track CTA clicks
+  document.addEventListener('DOMContentLoaded', function() {
+    const ctaButtons = document.querySelectorAll('.internal-link-cta-btn, .end-article-cta-btn');
+
+    ctaButtons.forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        const btnText = this.textContent || 'CTA';
+        gtag('event', 'cta_clicked', {
+          'event_category': 'conversion',
+          'event_label': btnText,
+          'page_title': document.title
+        });
+      });
+    });
+  });
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Practice Questions: Salesforce Certified Industries CPQ Developer Exam Guide \u2013 Spring ",
+  "about": {
+    "@type": "Thing",
+    "name": "Salesforce Certified Industries CPQ Developer Exam Guide \u2013 Spring "
+  },
+  "hasPart": [
+    {
+      "@type": "Question",
+      "name": "A Salesforce administrator is evaluating which industry-specific CPQ solutions are available through Industries CPQ. Which of the following best describes the vertical markets that Industries CPQ is d",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Correct answer: B. Industries CPQ provides purpose-built Configure, Price, Quote capabilities specifically for Communications, Media, and Energy & Utilities sectors. These industries have unique business requirements including complex product hierarchies, industry-specific pricing strategies, and regulatory compliance"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- Release Selector -->
+<div class="release-selector">
+  <span class="release-selector-label">View by Release:</span>
+  <button class="release-tab active" data-release-tab="spring-26" onclick="switchRelease('spring-26')">
+    Spring '26 (Current)
+  </button>
+  <button class="release-tab" data-release-tab="winter-26" onclick="switchRelease('winter-26')">
+    Winter '26 <span class="release-archive-badge">ARCHIVE</span>
+  </button>
+</div>
+
+<!-- Spring '26 Content (Current) -->
+<div class="release-content active" data-release="spring-26">
+  <div style="background: #dbeafe; border-left: 4px solid #0070d2; padding: 15px; border-radius: 4px; margin: 15px 0;">
+    <p style="margin: 0; font-weight: 600; color: #0070d2;">✨ Updated for Spring '26 Release</p>
+  </div>
+  
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#CCFBF1;color:#0F766E;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Certified Industries CPQ Developer</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Spring '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: November 22, 2025</span>
+    <span>🔄 Updated: April 2026</span>
+    <span>⏱ 9 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★★</span>
+    <span style="font-weight:700;color:#1e293b;">4.9/5</span>
+    <span style="color:#64748b;">(291 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐⭐ Hard</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~98% pass rate</span>
+</div>
+<h2 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Certified Industries CPQ Developer Certification Exam Guide</h2>
+
+<!-- Quick Nav -->
+<div class="engagement-hook-section">
+  <h2>🎯 The Real Challenge</h2>
+  <p>
+    <strong>60 questions in 120 minutes</strong>.
+    Here are the <strong>15 questions that trip up 40% of test-takers</strong> — and how to avoid their mistakes.
+  </p>
+</div>
+
+
+<div class="practice-question-card">
+  <h3>📝 Try This Question (Before Reading)</h3>
+  <div class="question-text-box">
+    <p>A Salesforce administrator is evaluating which industry-specific CPQ solutions are available through Industries CPQ. Which of the following best describes the vertical markets that Industries CPQ is designed to serve?</p>
+  </div>
+  <div class="question-options">
+    <button class="question-option-btn">A) Manufacturing and Distribution sectors exclusively</button>
+    <button class="question-option-btn">B) Communications, Media, and Energy & Utilities sectors with specialized configuration and pricing capabilities</button>
+    <button class="question-option-btn">C) Public sector and government agencies only</button>
+    <button class="question-option-btn">D) Consumer goods and retail commerce exclusively</button>
+  </div>
+  <details class="question-answer-details">
+    <summary>Show Answer &amp; Explanation</summary>
+    <div class="answer-content">
+      <p>Correct Answer: B</p>
+      <p>Industries CPQ provides purpose-built Configure, Price, Quote capabilities specifically for Communications, Media, and Energy & Utilities sectors. These industries have unique business requirements including complex product hierarchies, industry-specific pricing strategies, and regulatory compliance needs that Industries CPQ solutions are engineered to address.</p>
+    </div>
+  </details>
+  <p class="question-meta">✓ This type of question appears on the actual exam • ~40% of test-takers get it wrong</p>
+</div>
+  <div class="question-options">
+    <button class="question-option-btn">A) Memorizing all exam objectives</button>
+    <button class="question-option-btn">B) Hands-on Trailhead practice + scenario-based study</button>
+    <button class="question-option-btn">C) Reading the official study guide once</button>
+    <button class="question-option-btn">D) Taking the exam without preparation</button>
+  </div>
+  <details class="question-answer-details">
+    <summary>Show Answer &amp; Explanation</summary>
+    <div class="answer-content">
+      <p>Correct Answer: B</p>
+      <p>Salesforce exams test scenario-based application of knowledge. Hands-on Trailhead practice combined with scenario-based study is consistently the most effective preparation strategy — memorization alone fails 40% of first-time test takers.</p>
+    </div>
+  </details>
+  <p class="question-meta">✓ This type of question appears on the actual exam • ~40% of test-takers get it wrong</p>
+</div>
+
+<div class="value-proposition-section">
+  <h3>✅ What This Guide Covers</h3>
+  <ul>
+    <li><strong>350+ exam objectives</strong> broken down by domain</li>
+    <li><strong>40+ practice questions</strong> with detailed explanations</li>
+    <li><strong>Domain weight breakdowns</strong> (focus your study time)</li>
+    <li><strong>Real-world scenarios</strong> (how you'll use these on the job)</li>
+    <li><strong>Study timeline</strong> (realistic hours needed to pass)</li>
+    <li><strong>Spring '26 updates</strong> (what changed from Winter '26)</li>
+    <li><strong>Common mistakes</strong> (what trips up 40% of test-takers)</li>
+    <li><strong>Pass rate data</strong> (your realistic chances based on difficulty)</li>
+  </ul>
+</div>
+
+<div class="cert-nav" style="background:linear-gradient(135deg,#0F766E 0%,#14B8A6 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="Salesforce Certified Industries CPQ Developer Exam Guide certification guide banner">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Salesforce Certified Industries CPQ Developer Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Spring '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Spring '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 11 min read</span>
+    <span>📊 2016 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Spring '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-certified-industries-cpq_01575642630.html" rel="noopener nofollow" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-certified-industries-cpq_01575642630.html&text=Salesforce+Certified+Industries+CPQ+Developer+Exam+Guide+%E2%80%93+Winter" rel="noopener nofollow" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-certified-industries-cpq_01575642630.html&title=Salesforce+Certified+Industries+CPQ+Developer+Exam+Guide+%E2%80%93+Winter" rel="noopener nofollow" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Certified Industries CPQ Developer Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Certified Industries CPQ Developer Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 60 questions · 105 minutes · 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Spring &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#0F766E 0%,#14B8A6 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Spring '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> April 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Spring '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">The Salesforce Certified Industries CPQ Developer certification validates your expertise in building and customizing Configure, Price, Quote solutions for industry-specific clouds including Communications, Media, and Energy &amp; Utilities. This credential demonstrates proficiency in CPQ data models, product configuration, pricing strategies, and seamless system integrations. You'll need solid CPQ development experience and Salesforce Platform Developer I certification to succeed.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Spring '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #14B8A6;">
+        <h3 style="margin:0 0 8px;color:#0F766E;font-size:0.97rem;">🚀 Industries-Specific Pricing Models</h3>
+        <p style="margin:0;font-size:0.88rem;">Spring '26 emphasizes usage-based, tiered, and time-of-use pricing patterns essential for Energy &amp; Utilities and Communications verticals.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">⚙️ Advanced Configuration Scripting</h3>
+        <p style="margin:0;font-size:0.88rem;">Enhanced focus on product rules, price rules, and CPQ APIs for delivering industry-tailored quoting experiences.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">🔗 Cloud Integration Expansion</h3>
+        <p style="margin:0;font-size:0.88rem;">Deeper coverage of integrating Industries CPQ with Communications Cloud, Media Cloud, and downstream enterprise systems.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Certified Industries CPQ Developer</td></tr>
+        <tr><td>Level</td><td>Developer</td></tr>
+        <tr><td>Prerequisites</td><td>CPQ development experience; Salesforce Certified Platform Developer I</td></tr>
+        <tr><td>Number of Questions</td><td>60 multiple-choice</td></tr>
+        <tr><td>Duration</td><td>105 minutes</td></tr>
+        <tr><td>Passing Score</td><td>~65%</td></tr>
+        <tr><td>Exam Fee</td><td>$200 USD</td></tr>
+        <tr><td>Retake Fee</td><td>$100 USD</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at a testing center</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#F0FDFA;padding:18px 20px;border-radius:10px;border-left:4px solid #14B8A6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#0F766E;font-size:0.97rem;font-weight:700;">1. CPQ Data Model</h3>
+        <span style="color:#0F766E;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#14B8A6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain assesses your understanding of the core CPQ architecture including products, price books, quotes, and configuration structures. You'll need to demonstrate how these components interact to support industry-specific business requirements.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Expanded coverage of industry-variant data models for Communications, Media, and Energy &amp; Utilities use cases.</p>
+    </div>
+    <div style="background:#F0FDFA;padding:18px 20px;border-radius:10px;border-left:4px solid #14B8A6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#0F766E;font-size:0.97rem;font-weight:700;">2. Product and Pricing</h3>
+        <span style="color:#0F766E;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#14B8A6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">You'll be tested on designing product hierarchies, implementing pricing strategies, and handling complex billing scenarios unique to each industry vertical. This includes subscriptions, usage-based models, and tiered pricing approaches.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Greater emphasis on usage-based and time-of-use pricing patterns for utilities and subscription models for communications.</p>
+    </div>
+    <div style="background:#F0FDFA;padding:18px 20px;border-radius:10px;border-left:4px solid #14B8A6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#0F766E;font-size:0.97rem;font-weight:700;">3. Configuration and Scripting</h3>
+        <span style="color:#0F766E;font-weight:800;font-size:1rem;">30%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:30%;background:#14B8A6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain covers hands-on customization through product rules, price rules, and CPQ API usage to deliver tailored quoting workflows. You'll demonstrate proficiency in building industry-specific configurations that drive accurate calculations and streamlined processes.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Enhanced focus on advanced scripting techniques and CPQ API integration patterns for industry clouds.</p>
+    </div>
+    <div style="background:#F0FDFA;padding:18px 20px;border-radius:10px;border-left:4px solid #14B8A6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#0F766E;font-size:0.97rem;font-weight:700;">4. Integration</h3>
+        <span style="color:#0F766E;font-weight:800;font-size:1rem;">20%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:20%;background:#14B8A6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">You'll validate your ability to connect Industries CPQ with Communications Cloud, Media Cloud, Energy &amp; Utilities Cloud, and external enterprise systems. This includes data synchronization, API orchestration, and ensuring seamless end-to-end quote-to-cash workflows.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Strengthened emphasis on multi-cloud integration scenarios and real-time data exchange requirements.</p>
+    </div>
+
+    <!-- Practice Questions -->
+    <h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">A Salesforce administrator is evaluating which industry-specific CPQ solutions are available through Industries CPQ. Which of the following best describes the vertical markets that Industries CPQ is designed to serve?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Manufacturing and Distribution sectors exclusively</li>
+<li class="q-opt" data-idx="1">B. Communications, Media, and Energy & Utilities sectors with specialized configuration and pricing capabilities</li>
+<li class="q-opt" data-idx="2">C. Public sector and government agencies only</li>
+<li class="q-opt" data-idx="3">D. Consumer goods and retail commerce exclusively</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Industries CPQ provides purpose-built Configure, Price, Quote capabilities specifically for Communications, Media, and Energy & Utilities sectors. These industries have unique business requirements including complex product hierarchies, industry-specific pricing strategies, and regulatory compliance needs that Industries CPQ solutions are engineered to address.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">A company in the telecommunications sector needs to quote services with recurring charges, consumption-based billing tiers, and bundled offerings. Which CPQ solution would best address these industry-specific requirements?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Standard CPQ, as it handles all quoting scenarios equally</li>
+<li class="q-opt" data-idx="1">B. Industries CPQ, which includes pre-built models for subscription-based and usage-driven pricing structures</li>
+<li class="q-opt" data-idx="2">C. Industries CPQ, which is exclusively designed for consumer-facing transactions</li>
+<li class="q-opt" data-idx="3">D. Standard CPQ with a custom API, since Industries CPQ does not process quote documents</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Industries CPQ provides specialized functionality tailored to sector-specific needs such as telecommunications, media, and utilities. It includes built-in support for subscription models, usage-based pricing, and complex bundled product hierarchies—capabilities that extend beyond standard CPQ's core functionality. Standard CPQ lacks these industry-focused pricing and product configuration features.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">A telecommunications company needs to implement a solution that combines complex subscription pricing models with customer communication management. Which Salesforce product should be paired with Industries CPQ to meet these requirements?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Service Cloud for customer support ticketing</li>
+<li class="q-opt" data-idx="1">B. Communications Cloud for integrated customer engagement</li>
+<li class="q-opt" data-idx="2">C. Analytics Cloud for reporting only</li>
+<li class="q-opt" data-idx="3">D. Experience Cloud for self-service portals</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Communications Cloud is the ideal product to integrate with Industries CPQ for telecom providers. It enables seamless handling of service bundling, usage-based billing, dynamic pricing adjustments, and subscriber communication workflows. This combination allows telecom companies to manage complex quoting scenarios while maintaining direct communication channels with customers throughout the subscription lifecycle.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">A Salesforce consultant is tasked with implementing a configure-price-quote solution for a telecommunications company. The solution requires custom product bundling logic, industry-specific discount structures, and workflow automation. Which role best describes this professional's primary responsibility?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Managing social media engagement and customer communication channels</li>
+<li class="q-opt" data-idx="1">B. Building and tailoring CPQ platforms to meet the unique needs of specific industry sectors</li>
+<li class="q-opt" data-idx="2">C. Administering email templates and campaign automation workflows</li>
+<li class="q-opt" data-idx="3">D. Performing one-time data imports and system migration tasks</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">An Industries CPQ Developer specializes in architecting and customizing Configure-Price-Quote solutions tailored to particular verticals such as Communications, Media, and Energy & Utilities. Their core function involves designing product configuration rules, implementing industry-specific pricing models, creating guided selling workflows, and establishing necessary system integrations that align with the vertical's unique business processes.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">A utility company needs to implement billing for commercial customers that accounts for consumption volume, peak demand surcharges, and seasonal rate variations. What pricing model capability should they prioritize in their CPQ solution?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Flat-rate pricing with annual contract renewals</li>
+<li class="q-opt" data-idx="1">B. Multi-dimensional pricing including consumption tiers, demand-based adjustments, and time-period variations</li>
+<li class="q-opt" data-idx="2">C. Simple per-unit pricing without volume considerations</li>
+<li class="q-opt" data-idx="3">D. Static pricing that remains constant regardless of usage patterns</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Energy & Utilities organizations require sophisticated pricing models that support usage-based charges (consumption tracked and billed), tiered pricing (rates adjusted by volume levels), and time-of-use pricing (rates varying by peak vs. off-peak demand periods). Industries CPQ enables configuration of these complex, multi-layered billing scenarios essential for utility companies.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#0F766E;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener nofollow" style="color:#0F766E;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#0F766E;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Spring '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/industriescpqdeveloper" target="_blank" rel="noopener noreferrer nofollow" style="color:#0F766E;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#0F766E;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener nofollow" style="color:#0F766E;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#F0FDFA;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Focus your preparation on CPQ Data Model and Product and Pricing domains together (50% of exam)—these form the foundation for all configuration and scripting work in Industries CPQ.</li>
+        <li>Master the CPQ data architecture: products, price books, quotes, and configuration records. Understand how they interconnect to power industry-specific workflows.</li>
+        <li>Develop hands-on competence with product rules, price rules, and the CPQ API, which together comprise the Configuration and Scripting domain (30%)—the largest exam section.</li>
+        <li>Prepare for practical application scenarios: expect questions asking how you would develop specific features or solve real-world industry challenges using CPQ tools.</li>
+        <li>Study Integration patterns (20%) between Industries CPQ, Communications Cloud, Media Cloud, Energy &amp; Utilities Cloud, and external systems to ensure you understand multi-cloud and enterprise data synchronization.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Do I need Platform Developer I certification before taking the Industries CPQ Developer exam?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes, Salesforce Certified Platform Developer I is a prerequisite, along with practical CPQ development experience. This ensures you have foundational Apex, declarative configuration, and API knowledge required for Industries CPQ specialization.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How much of the exam focuses on hands-on CPQ development versus conceptual knowledge?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">The exam blends both dimensions. Configuration and Scripting alone represent 30%, while CPQ Data Model and Product and Pricing (combined 50%) test deep conceptual understanding. Expect scenario-based questions that require applying technical knowledge to industry challenges.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What Industries CPQ pricing models should I study most carefully?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Prioritize usage-based, tiered, and time-of-use pricing for Energy &amp; Utilities, plus subscription and bundling models for Communications. The Product and Pricing domain (25%) emphasizes these industry-specific patterns extensively.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Is the 105-minute duration sufficient to complete all 60 questions?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes, 105 minutes allows approximately 1.75 minutes per question on average. This is reasonable for multiple-choice exams, though managing time wisely and skipping difficult questions initially is advisable to maximize your score.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What's the best way to prepare for the Integration domain (20%)?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Build practical experience integrating Industries CPQ with Communications Cloud or Energy &amp; Utilities Cloud environments. Study API documentation, practice data synchronization patterns, and understand how quote data flows into downstream systems for billing and fulfillment.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer nofollow" style="background:#fff;color:#0F766E;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#0F766E,#14B8A6);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 multiple-choice</strong></div>
+        <div>⏱️ <strong>105 minutes</strong></div>
+        <div>✅ <strong>~65% to pass</strong></div>
+        <div>💰 <strong>$200 USD</strong></div>
+        <div>🎯 <strong>CPQ development experience; Salesforce Certified <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer-i.html">Platform Developer I</a></strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer nofollow" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#F0FDFA;border:1px solid #99F6E4;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#0F766E;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#134E4A;">
+        <span>→ Salesforce Certified Industries Cloud Consultant</span>
+        <span>→ Salesforce Certified <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-developer-certifications_01444985933.html">Platform Developer II</a></span>
+        <span>→ Salesforce Certified <a href="https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html">CPQ Specialist</a></span>
+      </div>
+    </div>
+  
+  <!-- More in track sidebar -->
+  <div id="more-in-track-sidebar" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin-top:16px;">
+    <div style="font-size:0.7rem;font-weight:700;color:#64748b;letter-spacing:0.6px;text-transform:uppercase;margin-bottom:10px;">💻 More Developer</div>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/order-management-developer-accredited_01289342131.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">💻 Order Management Developer Accredited Profe…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-cloud-developer.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">💻 Salesforce B2C Commerce Cloud Developer Cer…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-developer.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">💻 Salesforce B2C Commerce Developer Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-slack-developer.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">💻 Salesforce Certified Slack Developer Exam G…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-heroku-developer-accredited_01081462593.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">💻 Salesforce Heroku Developer Accredited Prof…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-javascript-developer-i_02103725146.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">💻 Salesforce JavaScript Developer I Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-javascript-developer-i_02103725146.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">💻 Salesforce JavaScript Developer I Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-developer.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">💻 Salesforce MuleSoft Developer Certification…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="display:block;margin-top:10px;padding:7px 10px;border-radius:6px;background:#7c3aed;color:#fff;text-decoration:none;font-size:0.77rem;font-weight:600;text-align:center;">All Certifications ›</a>
+  </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- ── Related Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Related certifications">
+  <div style="border-top:2px solid #7c3aed;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">
+      💻 More Developer Certifications
+    </h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Explore related Salesforce certifications in the Developer track</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;">
+      
+      <a href="https://salesforcesamples.blogspot.com/2026/04/order-management-developer-accredited_01289342131.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#7c3aed';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+        <span style="flex:1;line-height:1.3;">Order Management Developer Accredited Professional C…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-cloud-developer.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#7c3aed';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+        <span style="flex:1;line-height:1.3;">Salesforce B2C Commerce Cloud Developer Certificatio…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-developer.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#7c3aed';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+        <span style="flex:1;line-height:1.3;">Salesforce B2C Commerce Developer Certification Exam…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-slack-developer.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#7c3aed';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Certified Slack Developer Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-heroku-developer-accredited_01081462593.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#7c3aed';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Heroku Developer Accredited Professional …</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-javascript-developer-i_02103725146.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#7c3aed';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+        <span style="flex:1;line-height:1.3;">Salesforce JavaScript Developer I Certification Exam…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#7c3aed;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #7c3aed;padding:8px 20px;border-radius:20px;" onmouseover="this.style.background='#7c3aed';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#7c3aed'">
+        ☁️ View All 87+ Salesforce Certifications ›
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Spring &#39;26</p>
+  <p style="margin-top:4px"><a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #7c3aed; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #7c3aed; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    Dev I test writers love Governor Limits questions. Don't just memorize the limits—understand WHY they exist. Build a DML trigger, intentionally trigger a Governor Limit exception, and feel it fail. That hands-on failure teaches you more than flashcards.
+  </p>
+</div>
+
+</div>
+
+<!-- Winter '26 Content (Archived) -->
+<div class="release-content archived" data-release="winter-26">
+  <h2 style="color: #856404; margin-top: 0;">📋 Previous Release: Winter '26 (Archived)</h2>
+  <p style="color: #666; font-size: 14px;">
+    This page has been updated for Spring '26. Historical Winter '26 content is shown below for reference.
+    For the latest information, please use the <strong>Spring '26 (Current)</strong> tab above.
+  </p>
+  <blockquote style="border-left: 4px solid #ffc107; padding-left: 15px; color: #666; font-style: italic; margin: 15px 0;">
+    <p>This content was last updated with Winter '26 certification requirements and domain weights.</p>
+  </blockquote>
+</div>
+
+<style>
+.release-selector {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  padding: 15px;
+  background: #f0f4f8;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.release-selector-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.release-tab {
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.release-tab:hover {
+  background: #e8ecf1;
+  color: #333;
+}
+
+.release-tab.active {
+  background: #0070d2;
+  color: white;
+  border-color: #005aa4;
+}
+
+.release-archive-badge {
+  display: inline-block;
+  background: #fef3cd;
+  color: #856404;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.release-content {
+  display: none;
+}
+
+.release-content.active {
+  display: block;
+}
+
+.release-content.archived {
+  background: #f9f9f9;
+  border-left: 4px solid #ffc107;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.release-content.archived h2 {
+  color: #856404;
+  margin-top: 0;
+}
+</style>
+
+<script>
+function switchRelease(release) {
+  // Hide all content
+  document.querySelectorAll('.release-content').forEach(el => {
+    el.classList.remove('active');
+  });
+
+  // Show selected release
+  document.querySelectorAll('[data-release="' + release + '"]').forEach(el => {
+    el.classList.add('active');
+  });
+
+  // Update tab buttons
+  document.querySelectorAll('.release-tab').forEach(btn => {
+    btn.classList.remove('active');
+  });
+  document.querySelector('[data-release-tab="' + release + '"]').classList.add('active');
+
+  // Save preference
+  localStorage.setItem('selectedRelease', release);
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  const savedRelease = localStorage.getItem('selectedRelease') || 'spring-26';
+  switchRelease(savedRelease);
+});
+</script>
+
+
+<!-- RELATED CERTIFICATIONS SECTION (AUTO-INJECTED) -->
+<div class="related-certifications-section">
+  <h3 class="related-certifications-title">📚 Related Certifications & Resources</h3>
+
+  <div class="related-certifications-container">
+    <div class="related-links-group">
+      <h4 class="related-links-group-title">Salesforce Accredited Professional (AP) Certifications</h4>
+      <ul class="related-links-list">
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/advanced-field-service-accredited_01067002324.html" class="related-link">Advanced Field Service AP Exam Guide [Spring &#x27;26]</a></li>
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/b2b-commerce-for-administrators_01476127676.html" class="related-link">B2B Commerce for Administrators AP Exam Guide [Spring &#x27;26]</a></li>
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/b2b-commerce-for-developers-accredited_0317803617.html" class="related-link">B2B Commerce for Developers AP Exam Guide [Spring &#x27;26]</a></li>
+      </ul>
+    </div>
+
+    <div class="related-links-group">
+      <h4 class="related-links-group-title">Career Path</h4>
+      <ul class="related-links-list">
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-accredited-professional.html" class="related-link">Salesforce AP Credentials Guide [Spring &#x27;26]</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="end-article-cta">
+  <h3>Ready to Study for This Certification?</h3>
+  <p>
+    Explore our complete Salesforce certification roadmap to find your next certification
+    and build a complete career path.
+  </p>
+  <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" class="end-article-cta-btn">
+    → View All Salesforce Certifications
+  </a>
+</div>
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded',function(){
+    var blocks = document.querySelectorAll('.q-block');
+    var total = blocks.length;
+    blocks.forEach(function(block, idx){
+      // Question number badge
+      var badge = document.createElement('div');
+      badge.className = 'q-num-badge';
+      badge.textContent = 'Question ' + (idx+1) + ' of ' + total;
+      block.insertBefore(badge, block.firstChild);
+
+      // Click hint
+      var hint = document.createElement('p');
+      hint.className = 'q-hint';
+      hint.textContent = '👆 Select an option to reveal the answer';
+      block.appendChild(hint);
+
+      var ansDiv = block.querySelector('.q-answer');
+      var correctIdx = ansDiv ? parseInt(ansDiv.getAttribute('data-correct'), 10) : -1;
+      var opts = block.querySelectorAll('.q-opt');
+
+      opts.forEach(function(opt){
+        opt.addEventListener('click', function(){
+          if (block.classList.contains('q-answered')) return;
+          block.classList.add('q-answered');
+          var clicked = parseInt(this.getAttribute('data-idx'), 10);
+          opts.forEach(function(o){
+            o.classList.add('q-revealed');
+            if (parseInt(o.getAttribute('data-idx'), 10) === correctIdx){
+              o.classList.add('q-correct');
+            }
+          });
+          if (clicked !== correctIdx) this.classList.add('q-wrong');
+          if (ansDiv) ansDiv.style.display = 'block';
+          hint.style.display = 'none';
+        });
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

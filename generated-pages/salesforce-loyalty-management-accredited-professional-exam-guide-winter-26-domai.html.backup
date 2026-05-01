@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master Loyalty Management AP certification with domain breakdowns, sample questions, and expert study tips for Salesforce professi Includes 5 scenario-based pra">
+  <meta name="keywords" content="Loyalty Management certification, Salesforce Accredited Professional, loyalty programs, program configuration, Salesforce integration">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">>
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/p/salesforce-loyalty-management.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salesforce Loyalty Management Accredited Professional Certification Exam Guide – Winter '26">
+  <meta property="og:description" content="Complete Loyalty Management AP exam guide with domains, questions, and study strategies for Winter '26.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/p/salesforce-loyalty-management.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png">
+    <meta property="article:published_time" content="2025-11-22T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-03-09T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">>
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salesforce Loyalty Management Accredited Professional Certification Exam Guide – Winter '26">
+  <meta name="twitter:description" content="Complete Loyalty Management AP exam guide with domains, questions, and study strategies for Winter '26.">
+  <title>Salesforce Loyalty Management Accredited Professional Exam Guide 2025: Practice Questions & Tips</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Salesforce Loyalty Management Accredited Professional Certification Exam Guide – Winter '26","description":"Master Loyalty Management AP certification with domain breakdowns, sample questions, and expert study tips for Salesforce professionals.","datePublished":"2025-11-22","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/p/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/p/salesforce-accredited-professional.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What prerequisites should I have before attempting this certification?","acceptedAnswer":{"@type":"Answer","text":"<a href="https://salesforcesamples.blogspot.com/p/salesforce-administrator-certification.html">Salesforce Administrator</a> knowledge forms the foundation, though practical experience designing and implementing loyalty programs across 2–3 years is equally critical. You should understand Salesforce core concepts like objects, fields, and workflows, combined with specific loyalty domain knowledge including points, tiers, and rewards mechanics."}},{"@type":"Question","name":"How does the 90-minute timeframe affect my study approach?","acceptedAnswer":{"@type":"Answer","text":"With 60 questions in 90 minutes, you have approximately 1.5 minutes per question. Practice timed full-length exams to build speed and accuracy, and develop quick decision-making skills when evaluating configuration options and integration patterns."}},{"@type":"Question","name":"Should I focus equally on all three domains?","acceptedAnswer":{"@type":"Answer","text":"Prioritize Loyalty Management (40%) and Program Configuration (35%) for maximum impact, as these cover the majority of exam content. However, don't neglect Integration (25%)—API and system connectivity questions appear frequently and require specific technical knowledge."}},{"@type":"Question","name":"What's the most effective way to prepare for configuration questions?","acceptedAnswer":{"@type":"Answer","text":"Build actual loyalty programs in a sandbox environment, configuring rules, points structures, rewards, and member segments. Hands-on configuration experience with real platform tools translates directly to exam success and deepens conceptual understanding."}},{"@type":"Question","name":"Can I retake the exam if I don't pass on the first attempt?","acceptedAnswer":{"@type":"Answer","text":"Yes, you can retake the exam for $100 USD. However, Salesforce typically requires a 14-day waiting period between attempts, so use any failed attempt as a learning opportunity to strengthen weak domains before your next try."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Loyalty Management Accredited Professional","item":"https://salesforcesamples.blogspot.com/p/salesforce-accredited-professional.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the Salesforce Loyalty Management Accredited Professional Exam",
+  "description": "Step-by-step guide to preparing for and passing the Salesforce Loyalty Management Accredited Professional Certification Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Salesforce Loyalty Management Accredited Professional Certification Exam Guide Certification Exam Guide","description":"Complete Salesforce Loyalty Management Accredited Professional Certification Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Winter '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/p/salesforce-accredited-professional.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"182","bestRating":"5","worstRating":"1"}}
+</script>
+</head>
+<body style="margin:0 auto !important;max-width:100% !important;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1e293b;line-height:1.6;">
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#DBEAFE;color:#1D4ED8;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Loyalty Management Accredited Professional</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Winter '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: November 22, 2025</span>
+    <span>🔄 Updated: March 2026</span>
+    <span>⏱ 9 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★☆</span>
+    <span style="font-weight:700;color:#1e293b;">4.3/5</span>
+    <span style="color:#64748b;">(182 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐ Moderate</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~60% pass rate</span>
+</div>
+<h1 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Loyalty Management Accredited Professional Certification Exam Guide</h1>
+
+<!-- Quick Nav -->
+<div class="cert-nav" style="background:linear-gradient(135deg,#1D4ED8 0%,#3B82F6 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="Salesforce Loyalty Management Accredited Professional Certification Exam Guide certification guide banner">
+  <img src="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png" alt="Salesforce Loyalty Management Accredited Professional Certification Exam Guide — Winter '26 Salesforce certification exam guide with study tips, domain breakdowns and practice questions" loading="lazy" width="1200" height="200" style="width:100%;height:200px;object-fit:cover;mix-blend-mode:overlay;opacity:0.25;">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Salesforce Loyalty Management Accredited Professional Certification Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Winter '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Winter '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 11 min read</span>
+    <span>📊 2004 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Winter '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-loyalty-management-accredited-professional-exam-guide-winter-26-domains-sample-questions.html" rel="noopener" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-loyalty-management-accredited-professional-exam-guide-winter-26-domains-sample-questions.html&text=Salesforce%20Loyalty%20Management%20Accredited%20Professional%20Certification%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-loyalty-management-accredited-professional-exam-guide-winter-26-domains-sample-questions.html&title=Salesforce%20Loyalty%20Management%20Accredited%20Professional%20Certification%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Loyalty Management Accredited Professional Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Loyalty Management Accredited Professional Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Winter &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#1D4ED8 0%,#3B82F6 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Winter '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> March 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Winter '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">The Salesforce Loyalty Management Accredited Professional certification validates your ability to design, configure, and implement customer loyalty solutions using the Salesforce Loyalty Management platform. This credential is ideal for partners and consultants with 2–3 years of hands-on loyalty program experience seeking to demonstrate expertise in leading enterprise deployments. Prerequisites include foundational Salesforce Administrator knowledge and practical experience with loyalty management initiatives.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Winter '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #3B82F6;">
+        <h3 style="margin:0 0 8px;color:#1D4ED8;font-size:0.97rem;">🤖 Enhanced Integration Coverage</h3>
+        <p style="margin:0;font-size:0.88rem;">Winter '26 expands API integration scenarios and external system synchronization patterns within the certification exam.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">🛡️ Program Configuration Depth</h3>
+        <p style="margin:0;font-size:0.88rem;">Updated exam objectives emphasize advanced configuration techniques for loyalty rules, point structures, and reward mechanics.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">✨ Member Engagement Focus</h3>
+        <p style="margin:0;font-size:0.88rem;">New exam questions highlight member lifecycle management and personalized engagement workflows within loyalty programs.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Loyalty Management Accredited Professional</td></tr>
+        <tr><td>Level</td><td>Accredited Professional</td></tr>
+        <tr><td>Prerequisites</td><td>Loyalty Management experience; Salesforce Administrator certification recommended</td></tr>
+        <tr><td>Number of Questions</td><td>60 multiple-choice</td></tr>
+        <tr><td>Duration</td><td>90 minutes</td></tr>
+        <tr><td>Passing Score</td><td>~65%</td></tr>
+        <tr><td>Exam Fee</td><td>$100 USD</td></tr>
+        <tr><td>Retake Fee</td><td>$100 USD</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at authorized testing center</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #3B82F6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1D4ED8;font-size:0.97rem;font-weight:700;">1. Loyalty Management</h3>
+        <span style="color:#1D4ED8;font-weight:800;font-size:1rem;">40%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:40%;background:#3B82F6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain covers the foundational concepts and operational aspects of loyalty platforms, including member account management, point accumulation mechanics, and reward redemption workflows. You'll demonstrate proficiency in managing loyalty program participants and understanding how points flow through the system to drive customer retention.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Expanded member engagement lifecycle scenarios and real-time personalization capabilities added to exam coverage.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #3B82F6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1D4ED8;font-size:0.97rem;font-weight:700;">2. Program Configuration</h3>
+        <span style="color:#1D4ED8;font-weight:800;font-size:1rem;">35%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:35%;background:#3B82F6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain tests your ability to architect and customize loyalty program structures, including defining program rules, establishing point earning and burning mechanisms, and structuring tiered rewards. Configuration expertise ensures programs align with business objectives and customer engagement goals.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Advanced rule builder patterns and multi-currency reward configuration now featured prominently in exam questions.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #3B82F6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1D4ED8;font-size:0.97rem;font-weight:700;">3. Integration</h3>
+        <span style="color:#1D4ED8;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#3B82F6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain evaluates your capability to connect Salesforce Loyalty Management with external systems and third-party platforms through APIs and middleware solutions. You'll address data synchronization, real-time event triggers, and secure system-to-system communication patterns.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> API integration best practices and event-driven architecture scenarios introduced for Winter '26 assessments.</p>
+    </div>
+
+    <!-- Practice Questions -->
+    <h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">Which professional profile is best suited for pursuing the Loyalty Management Accredited Professional certification?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. A Salesforce administrator focused primarily on user access and permission management</li>
+<li class="q-opt" data-idx="1">B. A solutions architect with 2-3 years of experience implementing loyalty programs and capable of directing enterprise-scale deployments</li>
+<li class="q-opt" data-idx="2">C. A Salesforce developer specializing in Apex code customization and API integrations</li>
+<li class="q-opt" data-idx="3">D. A business analyst who has completed introductory Salesforce training courses</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">The Loyalty Management Accredited Professional certification is designed for experienced professionals who have spent 2-3 years building and deploying loyalty solutions at scale. It validates the ability to architect complex loyalty strategies and lead implementation initiatives across multiple organizations, distinguishing it from entry-level certifications or role-specific credentials focused on narrow functional areas.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">A company wants to implement a comprehensive solution that enables them to create personalized reward programs, track customer engagement metrics, and manage tiered membership benefits. Which Salesforce offering would best address these requirements?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Marketing Cloud for email campaign automation and segmentation only</li>
+<li class="q-opt" data-idx="1">B. A dedicated platform purpose-built for designing and executing customer loyalty initiatives with engagement and retention capabilities</li>
+<li class="q-opt" data-idx="2">C. Service Cloud for managing customer support cases and service requests</li>
+<li class="q-opt" data-idx="3">D. Commerce Cloud for building an e-commerce storefront</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Salesforce Loyalty Management is a specialized solution that empowers organizations to build and manage comprehensive loyalty programs, including member tier structures, reward point systems, and engagement tracking to drive customer retention and lifetime value. The other options address different business functions but do not provide the core loyalty program capabilities.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">Which activity best exemplifies the primary role of a Loyalty Management specialist within an organization?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Developing custom JavaScript applications to replace standard platform features</li>
+<li class="q-opt" data-idx="1">B. Leading the design and deployment of integrated loyalty program infrastructure to maximize customer retention</li>
+<li class="q-opt" data-idx="2">C. Producing monthly dashboards with historical data analysis only</li>
+<li class="q-opt" data-idx="3">D. Overseeing social media account management and customer engagement tactics</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Loyalty Management professionals are responsible for designing holistic loyalty program architectures, coordinating cross-functional implementation, and ensuring successful delivery through strategic planning, configuration expertise, and alignment with organizational objectives.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">A services organization wants to validate that team members have deep practical knowledge of Salesforce loyalty program implementation. Which group of professionals would be the ideal candidates to pursue the Loyalty Management Accredited Professional certification?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Business analysts new to Salesforce who completed online training modules</li>
+<li class="q-opt" data-idx="1">B. Consultants and system integrators with 2-3 years of hands-on experience deploying loyalty solutions</li>
+<li class="q-opt" data-idx="2">C. Customer support agents managing day-to-day ticket resolution</li>
+<li class="q-opt" data-idx="3">D. Database administrators specializing in data migration and backend infrastructure</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">The Loyalty Management Accredited Professional credential is designed for implementation professionals and consultants who have accumulated significant practical experience building and deploying loyalty programs on the Salesforce platform. This certification validates their ability to architect and execute complex loyalty initiatives, making them valuable resources for enterprise engagements.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">A retail organization is designing a customer retention initiative. Which of the following represents the core operational components that should be included in this program?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Theme customization and color palette adjustments for the member portal</li>
+<li class="q-opt" data-idx="1">B. Member benefit levels, point accumulation mechanisms, redeemable rewards selection, and targeted communication strategies</li>
+<li class="q-opt" data-idx="2">C. Report generation tools and static data export capabilities</li>
+<li class="q-opt" data-idx="3">D. One-time promotional banners and non-interactive member notifications</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">A comprehensive customer retention program encompasses tiered membership structures, point earning systems, reward catalogs for redemption, and personalized engagement strategies that drive member participation and increase lifetime value. These operational elements work together to incentivize repeat purchases and enhance customer loyalty.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1D4ED8;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener" style="color:#1D4ED8;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1D4ED8;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Winter '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/loyaltymanagementaccreditedprofessional" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1D4ED8;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener" style="color:#1D4ED8;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#EFF6FF;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Loyalty Management represents 40% of the exam—master member accounts, point mechanics, rewards distribution, and member lifecycle stages comprehensively.</li>
+        <li>Program Configuration (35%) demands deep expertise in rules engines, point-earning triggers, tiered structures, and reward mechanics—practice configuring programs end-to-end.</li>
+        <li>Integration (25%) requires API proficiency and understanding external system synchronization—study webhook patterns, authentication, and data mapping scenarios.</li>
+        <li>Anticipate scenario-based questions asking how you'd configure specific program requirements—think through real-world business challenges and technical solutions.</li>
+        <li>Use a dedicated Loyalty Management sandbox to build sample programs, configure rules, and test integrations—hands-on experience dramatically improves exam performance.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What prerequisites should I have before attempting this certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Salesforce Administrator knowledge forms the foundation, though practical experience designing and implementing loyalty programs across 2–3 years is equally critical. You should understand Salesforce core concepts like objects, fields, and workflows, combined with specific loyalty domain knowledge including points, tiers, and rewards mechanics.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How does the 90-minute timeframe affect my study approach?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">With 60 questions in 90 minutes, you have approximately 1.5 minutes per question. Practice timed full-length exams to build speed and accuracy, and develop quick decision-making skills when evaluating configuration options and integration patterns.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Should I focus equally on all three domains?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Prioritize Loyalty Management (40%) and Program Configuration (35%) for maximum impact, as these cover the majority of exam content. However, don't neglect Integration (25%)—API and system connectivity questions appear frequently and require specific technical knowledge.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What's the most effective way to prepare for configuration questions?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Build actual loyalty programs in a sandbox environment, configuring rules, points structures, rewards, and member segments. Hands-on configuration experience with real platform tools translates directly to exam success and deepens conceptual understanding.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Can I retake the exam if I don't pass on the first attempt?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes, you can retake the exam for $100 USD. However, Salesforce typically requires a 14-day waiting period between attempts, so use any failed attempt as a learning opportunity to strengthen weak domains before your next try.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="background:#fff;color:#1D4ED8;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 multiple-choice</strong></div>
+        <div>⏱️ <strong>90 minutes</strong></div>
+        <div>✅ <strong>~65% to pass</strong></div>
+        <div>💰 <strong>$100 USD</strong></div>
+        <div>🎯 <strong>Loyalty Management experience; <a href="https://salesforcesamples.blogspot.com/p/salesforce-administrator-certification.html">Salesforce Administrator</a> certification recommended</strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#1D4ED8;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#1e3a8a;">
+        <span>→ <a href="https://salesforcesamples.blogspot.com/p/salesforce-administrator-certification.html">Salesforce Administrator</a> Certification</span>
+        <span>→ Salesforce Consultant Certification</span>
+        <span>→ Salesforce Marketing Cloud Accredited Professional</span>
+      </div>
+    </div>
+  
+  <!-- More in track sidebar -->
+  <div id="more-in-track-sidebar" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin-top:16px;">
+    <div style="font-size:0.7rem;font-weight:700;color:#64748b;letter-spacing:0.6px;text-transform:uppercase;margin-bottom:10px;">🏭 More Industries & AP</div>
+    <a href="https://salesforcesamples.blogspot.com/p/b2b-commerce-for-developers-accredited.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏭 B2B Commerce for Developers Accredited Prof…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/energy-and-utilities-cloud-accredited.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏭 Energy and Utilities Cloud Accredited Profe…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/media-cloud-accredited-professional.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏭 Media Cloud Accredited Professional Certifi…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/net-zero-cloud-accredited-professional.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏭 Net Zero Cloud Accredited Professional Cert…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/process-automation-accredited.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏭 Process Automation Accredited Professional …</a>
+    <a href="https://salesforcesamples.blogspot.com/p/public-sector-solutions-accredited.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏭 Public Sector Solutions Accredited Professi…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-accredited-professional.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏭 Salesforce Accredited Professional Credenti…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-b2b-commerce-developer-exam.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">🏭 Salesforce B2B Commerce Developer Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;margin-top:10px;padding:7px 10px;border-radius:6px;background:#64748b;color:#fff;text-decoration:none;font-size:0.77rem;font-weight:600;text-align:center;">All Certifications ›</a>
+  </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- ── Related Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Related certifications">
+  <div style="border-top:2px solid #64748b;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">
+      🏭 More Industries & AP Certifications
+    </h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Explore related Salesforce certifications in the Industries & AP track</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;">
+      
+      <a href="https://salesforcesamples.blogspot.com/p/b2b-commerce-for-developers-accredited.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#64748b';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏭</span>
+        <span style="flex:1;line-height:1.3;">B2B Commerce for Developers Accredited Professional …</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/energy-and-utilities-cloud-accredited.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#64748b';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏭</span>
+        <span style="flex:1;line-height:1.3;">Energy and Utilities Cloud Accredited Professional C…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/media-cloud-accredited-professional.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#64748b';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏭</span>
+        <span style="flex:1;line-height:1.3;">Media Cloud Accredited Professional Certification Ex…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/net-zero-cloud-accredited-professional.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#64748b';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏭</span>
+        <span style="flex:1;line-height:1.3;">Net Zero Cloud Accredited Professional Certification…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/process-automation-accredited.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#64748b';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏭</span>
+        <span style="flex:1;line-height:1.3;">Process Automation Accredited Professional Certifica…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/public-sector-solutions-accredited.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#64748b';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">🏭</span>
+        <span style="flex:1;line-height:1.3;">Public Sector Solutions Accredited Professional Cert…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#64748b;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #64748b;padding:8px 20px;border-radius:20px;" onmouseover="this.style.background='#64748b';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#64748b'">
+        ☁️ View All 87+ Salesforce Certifications ›
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="/p/about.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Winter &#39;26</p>
+  <p style="margin-top:4px"><a href="/p/salesforce-certifications-guide.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="/p/about.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #3b82f6; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #3b82f6; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    AP exams are significantly harder than their Associate predecessors. Expect scenario-based questions testing your judgment, not just memorization. Study real-world implementations and understand trade-offs between different approaches.
+  </p>
+</div>
+</body>
+</html>

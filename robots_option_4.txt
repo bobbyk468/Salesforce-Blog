@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /
+Allow: /certifications/
+Allow: /pages/
+Allow: /index.html
+Allow: /sitemap.xml
+Crawl-delay: 1

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master the Platform Strategy Designer exam with domain breakdown, sample questions, and expert study tips for Winter '26. Includes 5 scenario-based practice que">
+  <meta name="keywords" content="Salesforce Platform Strategy Designer, strategy design certification, solution design exam, stakeholder management, Salesforce certification">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">>
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/p/salesforce-platform-strategy-designer.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salesforce Platform Strategy Designer Certification Exam Guide – Winter '26">
+  <meta property="og:description" content="Platform Strategy Designer Exam Guide – Pass with domain strategies and practice questions.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/p/salesforce-platform-strategy-designer.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png">
+    <meta property="article:published_time" content="2025-11-22T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-03-09T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">>
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salesforce Platform Strategy Designer Certification Exam Guide – Winter '26">
+  <meta name="twitter:description" content="Platform Strategy Designer Exam Guide – Pass with domain strategies and practice questions.">
+  <title>Salesforce Platform Strategy Designer Exam Guide 2025: Practice Questions & Tips</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Salesforce Platform Strategy Designer Certification Exam Guide – Winter '26","description":"Master the Platform Strategy Designer exam with domain breakdown, sample questions, and expert study tips for Winter '26.","datePublished":"2025-11-22","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/p/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/p/salesforce-platform-strategy-designer.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is coding knowledge required to pass the Platform Strategy Designer exam?","acceptedAnswer":{"@type":"Answer","text":"No. This certification focuses on strategy, design thinking, and experience planning rather than technical implementation. While foundational Salesforce platform knowledge is beneficial, the exam does not test programming skills or Apex development."}},{"@type":"Question","name":"What experience should I have before attempting this certification?","acceptedAnswer":{"@type":"Answer","text":"Salesforce recommends hands-on experience with strategy, design methodologies, and stakeholder engagement. You should be familiar with discovery practices, requirements gathering, and how business strategy translates into platform solutions. Direct Salesforce platform experience is valuable but not strictly mandatory."}},{"@type":"Question","name":"How much time should I allocate to exam preparation?","acceptedAnswer":{"@type":"Answer","text":"Most candidates benefit from 4-6 weeks of focused study, depending on their background in strategy and design. Allocate more time to domains weighted heavily (Solution Design and Stakeholder and Delivery each represent 35%) and ensure you understand discovery methodologies that anchor the Strategy and Discovery domain."}},{"@type":"Question","name":"Are there any official Salesforce resources for this certification?","acceptedAnswer":{"@type":"Answer","text":"Yes. Trailhead modules, official exam guides, and Salesforce documentation provide comprehensive coverage of strategy frameworks, design thinking principles, and platform capabilities. Combine these with practical design experience and scenario-based practice to build confidence."}},{"@type":"Question","name":"What is the passing score and how is it calculated?","acceptedAnswer":{"@type":"Answer","text":"The passing score is approximately 65%. Scores are calculated based on weighted scoring of exam questions; not all questions carry equal point value. Aim to demonstrate mastery across all three domains to ensure a comfortable pass margin."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Platform Strategy Designer","item":"https://salesforcesamples.blogspot.com/p/salesforce-platform-strategy-designer.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the Salesforce Platform Strategy Designer Exam",
+  "description": "Step-by-step guide to preparing for and passing the Salesforce Platform Strategy Designer Certification Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Salesforce Platform Strategy Designer Certification Exam Guide Certification Exam Guide","description":"Complete Salesforce Platform Strategy Designer Certification Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Winter '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/p/salesforce-platform-strategy-designer.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"186","bestRating":"5","worstRating":"1"}}
+</script>
+</head>
+<body style="margin:0 auto !important;max-width:100% !important;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1e293b;line-height:1.6;">
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#DBEAFE;color:#1D4ED8;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Platform Strategy Designer</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Winter '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: November 22, 2025</span>
+    <span>🔄 Updated: March 2026</span>
+    <span>⏱ 10 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★☆</span>
+    <span style="font-weight:700;color:#1e293b;">4.3/5</span>
+    <span style="color:#64748b;">(186 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐ Moderate</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~60% pass rate</span>
+</div>
+<h1 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Platform Strategy Designer Certification Exam Guide</h1>
+
+<!-- Quick Nav -->
+<div class="cert-nav" style="background:linear-gradient(135deg,#1D4ED8 0%,#3B82F6 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="Salesforce Platform Strategy Designer Certification Exam Guide certification guide banner">
+  <img src="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png" alt="Salesforce Platform Strategy Designer Certification Exam Guide — Winter '26 Salesforce certification exam guide with study tips, domain breakdowns and practice questions" loading="lazy" width="1200" height="200" style="width:100%;height:200px;object-fit:cover;mix-blend-mode:overlay;opacity:0.25;">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Salesforce Platform Strategy Designer Certification Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Winter '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Winter '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 11 min read</span>
+    <span>📊 2033 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Winter '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-platform-strategy-designer-exam-guide-winter-26-domains-sample-questions.html" rel="noopener" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-platform-strategy-designer-exam-guide-winter-26-domains-sample-questions.html&text=Salesforce%20Platform%20Strategy%20Designer%20Certification%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-platform-strategy-designer-exam-guide-winter-26-domains-sample-questions.html&title=Salesforce%20Platform%20Strategy%20Designer%20Certification%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Platform Strategy Designer Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Platform Strategy Designer Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Winter &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#1D4ED8 0%,#3B82F6 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Winter '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> March 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Winter '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">The Salesforce Platform Strategy Designer certification validates your ability to design compelling experience strategies that deliver measurable business outcomes on the Salesforce platform. This credential is ideal for professionals who combine design thinking, research, and strategic planning to shape user-centric solutions. You'll need hands-on experience with strategy, design methodologies, and Salesforce platform knowledge.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Winter '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #3B82F6;">
+        <h3 style="margin:0 0 8px;color:#1D4ED8;font-size:0.97rem;">🎯 Enhanced Strategy Focus</h3>
+        <p style="margin:0;font-size:0.88rem;">Winter '26 emphasizes human-centered design thinking and its direct impact on business outcomes.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">🔗 Expanded Ecosystem Integration</h3>
+        <p style="margin:0;font-size:0.88rem;">Greater coverage of how Experience Cloud, Sales Cloud, and Service Cloud integrate with strategic design frameworks.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">👥 Stakeholder-Centric Design</h3>
+        <p style="margin:0;font-size:0.88rem;">Increased weight on discovery methods and stakeholder engagement throughout the design lifecycle.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Platform Strategy Designer</td></tr>
+        <tr><td>Level</td><td>Strategy Designer</td></tr>
+        <tr><td>Prerequisites</td><td>Strategy and design experience; foundational Salesforce platform knowledge recommended</td></tr>
+        <tr><td>Number of Questions</td><td>60 multiple-choice questions</td></tr>
+        <tr><td>Duration</td><td>105 minutes</td></tr>
+        <tr><td>Passing Score</td><td>~65%</td></tr>
+        <tr><td>Exam Fee</td><td>$200 USD</td></tr>
+        <tr><td>Retake Fee</td><td>$100 USD</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at authorized testing centers</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #3B82F6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1D4ED8;font-size:0.97rem;font-weight:700;">1. Strategy and Discovery</h3>
+        <span style="color:#1D4ED8;font-weight:800;font-size:1rem;">30%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:30%;background:#3B82F6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain evaluates your ability to conduct thorough discovery and develop data-driven strategies that align with organizational goals. You'll demonstrate mastery of discovery methodologies, stakeholder engagement techniques, and requirements elicitation frameworks that form the foundation of effective platform strategies.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Winter '26 strengthens focus on stakeholder discovery and requirements validation techniques.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #3B82F6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1D4ED8;font-size:0.97rem;font-weight:700;">2. Solution Design</h3>
+        <span style="color:#1D4ED8;font-weight:800;font-size:1rem;">35%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:35%;background:#3B82F6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Solution Design assesses your capability to translate strategic insights into comprehensive, implementable platform solutions. This domain covers design approaches, experience mapping, and the alignment of Salesforce capabilities with user and business needs.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Expanded coverage of Experience Cloud, Sales Cloud, and Service Cloud design patterns.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #3B82F6;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1D4ED8;font-size:0.97rem;font-weight:700;">3. Stakeholder and Delivery</h3>
+        <span style="color:#1D4ED8;font-weight:800;font-size:1rem;">35%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:35%;background:#3B82F6;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain tests your proficiency in managing stakeholder expectations, communicating design decisions, and ensuring successful solution delivery. You'll address governance, change management, and the translation of strategy into actionable implementation roadmaps.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Increased emphasis on stakeholder communication and delivery accountability frameworks.</p>
+    </div>
+
+    <!-- Practice Questions -->
+    <h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">A consulting firm is hired to help a client optimize their Salesforce implementation. The consultant needs to identify the core focus area that will drive measurable ROI. Which approach best aligns with the Platform Strategy Designer role?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Configure custom objects and write Apex triggers to automate backend processes</li>
+<li class="q-opt" data-idx="1">B. Conduct user research and design an integrated experience strategy that demonstrates clear business outcomes across the Salesforce platform</li>
+<li class="q-opt" data-idx="2">C. Build a comprehensive email campaign management system using Marketing Cloud exclusively</li>
+<li class="q-opt" data-idx="3">D. Create custom mobile applications independent of the Salesforce ecosystem</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Platform Strategy Designers use design thinking and research-based methodologies to develop comprehensive experience strategies that align with business objectives and deliver measurable value. This approach emphasizes strategic planning and user-centered design across the entire Salesforce ecosystem, rather than isolated technical implementations or single-channel solutions.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">A Strategy Designer is tasked with developing the experience roadmap for a new Salesforce implementation. What combination of competencies should they leverage to ensure the strategy is comprehensive?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Prototyping tools and animation software development</li>
+<li class="q-opt" data-idx="1">B. User research methodologies, design thinking frameworks, and business strategy alignment to define the experience vision</li>
+<li class="q-opt" data-idx="2">C. Database architecture and system administration exclusively</li>
+<li class="q-opt" data-idx="3">D. Automated testing protocols and performance optimization only</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Strategy Designers must integrate user research methodologies, design thinking frameworks, and business strategy alignment to create a cohesive experience vision. This interdisciplinary approach ensures the strategy is grounded in user needs, guided by structured design principles, and aligned with organizational objectives.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">A Salesforce implementation team is planning a customer portal redesign. What should be the primary focus when developing the portal's experience strategy?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Creating detailed database schemas and field configurations for optimal performance</li>
+<li class="q-opt" data-idx="1">B. Designing a comprehensive approach to how customers will navigate, interact, and achieve their goals throughout their portal journey</li>
+<li class="q-opt" data-idx="2">C. Building an exhaustive collection of UI prototypes and clickable mockups before any development work</li>
+<li class="q-opt" data-idx="3">D. Documenting all technical API endpoints and system integration specifications</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Experience strategy in Salesforce requires defining how users will successfully engage with and derive value from the solution. While technical documentation and UI designs are components of implementation, the strategy itself must center on orchestrating the entire user journey and defining pathways to intended outcomes, not just the technical or visual artifacts.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">A Strategy Designer is tasked with developing an enterprise solution that addresses customer engagement, sales operations, and customer support simultaneously. Which set of Salesforce components should form the foundation of this multi-faceted approach?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Custom Apex code and Lightning components exclusively</li>
+<li class="q-opt" data-idx="1">B. Experience Cloud for customer portals, Sales Cloud for revenue operations, Service Cloud for support operations, and platform infrastructure</li>
+<li class="q-opt" data-idx="2">C. Marketing Cloud automation tools and email campaigns</li>
+<li class="q-opt" data-idx="3">D. Heroku dynos and custom middleware integrations only</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Strategy Designers must leverage the full Salesforce platform ecosystem to create comprehensive solutions. This includes Experience Cloud for customer-facing experiences, Sales Cloud for sales productivity, Service Cloud for support operations, and core platform capabilities to deliver an integrated strategy that addresses multiple business functions across the organization.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">When evaluating the success of a Strategy Designer's work on a digital transformation initiative, which metric should be prioritized?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. The number of wireframes and documentation deliverables created during the project</li>
+<li class="q-opt" data-idx="1">B. The degree to which user-centric design strategies drive measurable improvements in business performance and customer adoption</li>
+<li class="q-opt" data-idx="2">C. The quantity of custom Apex classes and Lightning components implemented by the development team</li>
+<li class="q-opt" data-idx="3">D. The frequency and detail of status reports generated for stakeholder communication</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">A Strategy Designer's effectiveness is ultimately determined by whether their human-centered experience strategies result in tangible business outcomes and increased user adoption. While documentation and reports are necessary project artifacts, and code is a technical implementation detail, the true measure of success is the real-world impact on business metrics and user engagement.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1D4ED8;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener" style="color:#1D4ED8;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1D4ED8;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Winter '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1D4ED8;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener" style="color:#1D4ED8;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#EFF6FF;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Master Strategy and Discovery (30%) and Solution Design (35%)—these domains represent 65% of the exam and form the strategic foundation. Dedicate focused study time to discovery methodologies, requirements gathering, and solution design frameworks.</li>
+        <li>Deep dive into discovery techniques including stakeholder interviews, user research, competitive analysis, and requirements validation. These competencies are critical for the Strategy and Discovery domain.</li>
+        <li>Study how to translate strategy into actionable solution designs. Know frameworks for mapping user needs to Salesforce capabilities across Experience Cloud, Sales Cloud, and Service Cloud.</li>
+        <li>Prepare for scenario-based questions that ask &quot;how would you design or approach...&quot; Build your ability to think through complex challenges using design thinking and human-centered methodology.</li>
+        <li>Review Stakeholder and Delivery domain concepts including communication strategies, change management, governance models, and delivery accountability. This domain carries equal weight (35%) and often integrates with strategic decisions.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Is coding knowledge required to pass the Platform Strategy Designer exam?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">No. This certification focuses on strategy, design thinking, and experience planning rather than technical implementation. While foundational Salesforce platform knowledge is beneficial, the exam does not test programming skills or Apex development.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What experience should I have before attempting this certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Salesforce recommends hands-on experience with strategy, design methodologies, and stakeholder engagement. You should be familiar with discovery practices, requirements gathering, and how business strategy translates into platform solutions. Direct Salesforce platform experience is valuable but not strictly mandatory.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How much time should I allocate to exam preparation?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Most candidates benefit from 4-6 weeks of focused study, depending on their background in strategy and design. Allocate more time to domains weighted heavily (Solution Design and Stakeholder and Delivery each represent 35%) and ensure you understand discovery methodologies that anchor the Strategy and Discovery domain.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Are there any official Salesforce resources for this certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes. Trailhead modules, official exam guides, and Salesforce documentation provide comprehensive coverage of strategy frameworks, design thinking principles, and platform capabilities. Combine these with practical design experience and scenario-based practice to build confidence.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What is the passing score and how is it calculated?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">The passing score is approximately 65%. Scores are calculated based on weighted scoring of exam questions; not all questions carry equal point value. Aim to demonstrate mastery across all three domains to ensure a comfortable pass margin.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="background:#fff;color:#1D4ED8;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#1D4ED8,#3B82F6);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 multiple-choice questions</strong></div>
+        <div>⏱️ <strong>105 minutes</strong></div>
+        <div>✅ <strong>~65% to pass</strong></div>
+        <div>💰 <strong>$200 USD</strong></div>
+        <div>🎯 <strong>Strategy and design experience; foundational Salesforce platform knowledge recommended</strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#1D4ED8;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#1e3a8a;">
+        <span>→ Salesforce Certified Associate Exam</span>
+        <span>→ Salesforce Solution Architect Certification</span>
+        <span>→ Salesforce <a href="https://salesforcesamples.blogspot.com/p/salesforce-certified-experience-cloud.html">Experience Cloud Consultant</a> Exam</span>
+      </div>
+    </div>
+  
+  <!-- More in track sidebar -->
+  <div id="more-in-track-sidebar" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin-top:16px;">
+    <div style="font-size:0.7rem;font-weight:700;color:#64748b;letter-spacing:0.6px;text-transform:uppercase;margin-bottom:10px;">⚙️ More Administrator</div>
+    <a href="https://salesforcesamples.blogspot.com/p/b2b-commerce-for-administrators.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ B2B Commerce for Administrators Accredited …</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/complete-salesforce-administrator.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Salesforce Administrator Certification Exam…</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/marketing-cloud-administrator.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Marketing Cloud Administrator Certification…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/order-management-administrator.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Order Management Administrator Accredited P…</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/platform-app-builder-certification-2025.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Platform App Builder Certification Exam Guide</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/complete-salesforce-administrator.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Salesforce Administrator Certification Exam…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-administrator-certification.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Salesforce Administrator Certifications Exa…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-advanced-administrator.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Salesforce Advanced Administrator Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:block;margin-top:10px;padding:7px 10px;border-radius:6px;background:#1e4db7;color:#fff;text-decoration:none;font-size:0.77rem;font-weight:600;text-align:center;">All Certifications ›</a>
+  </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- ── Related Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Related certifications">
+  <div style="border-top:2px solid #1e4db7;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">
+      ⚙️ More Administrator Certifications
+    </h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Explore related Salesforce certifications in the Administrator track</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;">
+      
+      <a href="https://salesforcesamples.blogspot.com/p/b2b-commerce-for-administrators.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">B2B Commerce for Administrators Accredited Professio…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/complete-salesforce-administrator.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Administrator Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/marketing-cloud-administrator.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Marketing Cloud Administrator Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/p/order-management-administrator.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Order Management Administrator Accredited Profession…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/platform-app-builder-certification-2025.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Platform App Builder Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/complete-salesforce-administrator.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Administrator Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#1e4db7;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #1e4db7;padding:8px 20px;border-radius:20px;" onmouseover="this.style.background='#1e4db7';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#1e4db7'">
+        ☁️ View All 87+ Salesforce Certifications ›
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="/p/about.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Winter &#39;26</p>
+  <p style="margin-top:4px"><a href="/p/salesforce-certifications-guide.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="/p/about.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #3b82f6; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #3b82f6; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    AP exams are significantly harder than their Associate predecessors. Expect scenario-based questions testing your judgment, not just memorization. Study real-world implementations and understand trade-offs between different approaches.
+  </p>
+</div>
+</body>
+</html>

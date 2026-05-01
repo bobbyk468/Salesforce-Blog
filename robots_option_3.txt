@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /2024/
+Disallow: /2025/
+Disallow: /202
+Disallow: /*/
+Disallow: /feeds/
+Disallow: /feed.xml
+Disallow: /search/
+Disallow: /admin/
+Disallow: /blogger-admin/
+Crawl-delay: 1

@@ -1,0 +1,10 @@
+{
+  "method": "robots.txt (automated)",
+  "start_date": "2026-04-20T12:58:48.982079",
+  "expected_completion": "Apr 30 - May 5, 2026 (1-2 weeks)",
+  "initial_indexed": 156,
+  "target_indexed": 126,
+  "target_excluded": 30,
+  "pages_to_block": 55,
+  "monitoring_log": []
+}

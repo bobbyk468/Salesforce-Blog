@@ -1,0 +1,13 @@
+{
+  "deployment_date": "2026-04-20T12:07:37.623101",
+  "backup_location": "/Users/brahmajikatragadda/Downloads/Salesforce Blog/generated-pages.backup-20260420-120737",
+  "restructured_location": "/Users/brahmajikatragadda/Downloads/Salesforce Blog/generated-pages-restructured",
+  "deployed_location": "/Users/brahmajikatragadda/Downloads/Salesforce Blog/generated-pages",
+  "changes": {
+    "release_selector_added": "Release tabs (Spring '26 | Winter '26)",
+    "link_structure": "All internal links updated to stable URLs",
+    "url_format": "Changed from /p/ or /{year}/{month}/ to /certifications/ or /pages/",
+    "metadata": "Release info preserved in page content"
+  },
+  "rollback_instruction": "Restore from: /Users/brahmajikatragadda/Downloads/Salesforce Blog/generated-pages.backup-20260420-120737"
+}

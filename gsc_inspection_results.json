@@ -1,0 +1,994 @@
+{
+  "inspected_at": "2026-04-23T10:12:51.224137",
+  "total": 123,
+  "summary": {
+    "NEUTRAL": 108,
+    "PASS": 15
+  },
+  "results": [
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/media-cloud-accredited-professional.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-sales-professional.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-education-nonprofit-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-architect.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-intelligence-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/energy-and-utilities-cloud-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-developer-ii.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/slack-administrator-certification-exam.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2025/11/salesforce-architect-certifications.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-nonprofit-success.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-slack-consultant.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-hyperautomation.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-contact-center-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-developer.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-20T10:28:34Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-developer.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-experience-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-advanced-administrator.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-industries-cpq.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-architect-certification.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-advanced-cross-channel.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certification-prerequisites.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-service-cloud-consultant.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/b2b-commerce-for-administrators.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-health-cloud-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-account.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-20T08:31:58Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-account.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-omnistudio.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-19T02:07:50Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-omnistudio.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-javascript-developer-i.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-engagement.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2025/11/marketing-cloud-administrator.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/platform-app-builder-certification-exam.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-technical.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-20T08:26:54Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-technical.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/cpq-specialist-certification-exam-guide.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-19T06:32:19Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/cpq-specialist-certification-exam-guide.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-consumer-goods-cloud-trade.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certifications.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-email-specialist.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-20T10:27:52Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-email-specialist.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certification-guide-2025.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-designer-certifications-exam.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketer-certifications-exam.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-business-analyst.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-20T03:49:46Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-business-analyst.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2b-commerce-developer.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-field-service.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-heroku-developer-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-sales-certifications-2025.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-certifications.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/cpq-and-billing-consultant-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/sales-professional-certification-exam.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-personalization.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/process-automation-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2025/11/salesforce-industry-data-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-developer.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-omnistudio-developer.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-exam-retake-policy-fail.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-loyalty-management.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/order-management-administrator.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-heroku-architect.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/public-sector-solutions-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-engagement.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-engagement-consultant.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-consumer-goods-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/complete-salesforce-certification.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-sales-cloud-consultant.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-manufacturing-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-developer.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/net-zero-cloud-accredited-professional.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-identity-access-management.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/ai-specialist-certification-exam-guide.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-platform-data.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-administrator.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-21T00:25:58Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-administrator.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/sales-cloud-vs-service-cloud-consultant.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-associate-foundations.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-sharing-visibility-architect.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/b2b-commerce-for-developers-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/advanced-field-service-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-development-lifecycle.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/financial-services-cloud-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/advanced-salesforce-certifications.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-data-cloud.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-19T14:52:25Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-data-cloud.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-developer.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-20T10:28:34Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-developer.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-19T04:14:49Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/free-salesforce-certifications-2025-no.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-accredited-professional.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-architect-certifications.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-foundations.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-email.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-nonprofit-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-developer-certifications.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-solution-architect.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-slack-developer.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/mulesoft-integration-foundations.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2025/11/salesforce-ai-data-analytics.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-cloud-developer.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-19T19:01:41Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-cloud-developer.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-account-engagement.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-account.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-20T08:31:58Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-account.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-strategy-designer.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-revenue-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-integration-architect.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-engagement-foundations.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/order-management-developer-accredited.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-consultant-certifications.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-javascript-specialized.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer-i.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer-ii.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-ai-associate-certification.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-education-cloud.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-04-19T18:52:25Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-education-cloud.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2b-solution-architect.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-crm-analytics-and.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-strategy-business-analyst.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-specialized-cloud.html",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/p/salesforce-ai-associate-certification.html",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "last_crawled": "2026-03-16T09:40:45Z",
+      "canonical_page": "https://salesforcesamples.blogspot.com/p/salesforce-ai-associate-certification.html",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/p/salesforce-certification-failed-retake_0289124627.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/p/how-long-does-it-take-to-get-salesforce_0919322912.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/p/about-krishnamohan-salesforce_01882250926.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/p/which-salesforce-certification-should-i_0219350101.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/p/salesforce-certification-glossary-2025_01284511918.html",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawled": "",
+      "canonical_page": "",
+      "error": null
+    }
+  ]
+}

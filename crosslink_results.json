@@ -1,0 +1,178 @@
+{
+  "updated": [
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer-i.html",
+      "changes": [
+        "fixed 12 dirty internal links",
+        "added TB CTA (pd1-study-guide)"
+      ]
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer-ii.html",
+      "changes": [
+        "fixed 12 dirty internal links",
+        "added TB CTA (pd1-study-guide)"
+      ]
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html",
+      "changes": [
+        "fixed 2 dirty internal links",
+        "added TB CTA (cpq-administrator-study-guide)"
+      ]
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-ai-associate-certification.html",
+      "changes": [
+        "fixed 5 dirty internal links",
+        "added TB CTA (ai-associate-study-guide)"
+      ]
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-education-cloud.html",
+      "changes": [
+        "fixed 13 dirty internal links",
+        "added TB CTA (education-cloud-consultant-study-guide)"
+      ]
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2b-solution-architect.html",
+      "changes": [
+        "fixed 6 dirty internal links",
+        "added TB CTA (b2b-solution-architect-study-guide)"
+      ]
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-crm-analytics-and.html",
+      "changes": [
+        "fixed 12 dirty internal links",
+        "added TB CTA (crm-analytics-study-guide)"
+      ]
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-strategy-business-analyst.html",
+      "changes": [
+        "fixed 14 dirty internal links",
+        "added TB CTA (business-analyst-study-guide)"
+      ]
+    },
+    {
+      "url": "https://salesforcesamples.blogspot.com/2026/04/salesforce-specialized-cloud.html",
+      "changes": [
+        "fixed 12 dirty internal links",
+        "added TB CTA (health-cloud-ap-exam-tips)"
+      ]
+    }
+  ],
+  "skipped": [
+    "https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html",
+    "https://salesforcesamples.blogspot.com/2026/04/media-cloud-accredited-professional.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-sales-professional.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-education-nonprofit-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-architect.html",
+    "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-intelligence-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/energy-and-utilities-cloud-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-developer-ii.html",
+    "https://salesforcesamples.blogspot.com/2026/04/slack-administrator-certification-exam.html",
+    "https://salesforcesamples.blogspot.com/2025/11/salesforce-architect-certifications.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-nonprofit-success.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-slack-consultant.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-hyperautomation.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-contact-center-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-experience-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-advanced-administrator.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-industries-cpq.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-architect-certification.html",
+    "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-advanced-cross-channel.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certification-prerequisites.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-service-cloud-consultant.html",
+    "https://salesforcesamples.blogspot.com/2026/04/b2b-commerce-for-administrators.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-health-cloud-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-account.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-omnistudio.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-javascript-developer-i.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-engagement.html",
+    "https://salesforcesamples.blogspot.com/2025/11/marketing-cloud-administrator.html",
+    "https://salesforcesamples.blogspot.com/2026/04/platform-app-builder-certification-exam.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-technical.html",
+    "https://salesforcesamples.blogspot.com/2026/04/cpq-specialist-certification-exam-guide.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-consumer-goods-cloud-trade.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certifications.html",
+    "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-email-specialist.html",
+    "https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certification-guide-2025.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-designer-certifications-exam.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketer-certifications-exam.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-business-analyst.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2b-commerce-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-field-service.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-heroku-developer-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-sales-certifications-2025.html",
+    "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-certifications.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/cpq-and-billing-consultant-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification.html",
+    "https://salesforcesamples.blogspot.com/2026/04/sales-professional-certification-exam.html",
+    "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-personalization.html",
+    "https://salesforcesamples.blogspot.com/2026/04/process-automation-accredited.html",
+    "https://salesforcesamples.blogspot.com/2025/11/salesforce-industry-data-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-mulesoft-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-omnistudio-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-exam-retake-policy-fail.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-loyalty-management.html",
+    "https://salesforcesamples.blogspot.com/2026/04/order-management-administrator.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-heroku-architect.html",
+    "https://salesforcesamples.blogspot.com/2026/04/public-sector-solutions-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-engagement.html",
+    "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-engagement-consultant.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-consumer-goods-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/complete-salesforce-certification.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-sales-cloud-consultant.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-manufacturing-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/net-zero-cloud-accredited-professional.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-identity-access-management.html",
+    "https://salesforcesamples.blogspot.com/2026/04/ai-specialist-certification-exam-guide.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-platform-data.html",
+    "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-administrator.html",
+    "https://salesforcesamples.blogspot.com/2026/04/sales-cloud-vs-service-cloud-consultant.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-associate-foundations.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-sharing-visibility-architect.html",
+    "https://salesforcesamples.blogspot.com/2026/04/b2b-commerce-for-developers-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/advanced-field-service-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-development-lifecycle.html",
+    "https://salesforcesamples.blogspot.com/2026/04/financial-services-cloud-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/advanced-salesforce-certifications.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-data-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-agentforce-specialist.html",
+    "https://salesforcesamples.blogspot.com/2026/04/free-salesforce-certifications-2025-no.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-accredited-professional.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-architect-certifications.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-foundations.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-email.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-nonprofit-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-developer-certifications.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-solution-architect.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-slack-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html",
+    "https://salesforcesamples.blogspot.com/2026/04/mulesoft-integration-foundations.html",
+    "https://salesforcesamples.blogspot.com/2025/11/salesforce-ai-data-analytics.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-b2c-commerce-cloud-developer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-account-engagement.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-marketing-cloud-account.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-strategy-designer.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-certified-revenue-cloud.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-integration-architect.html",
+    "https://salesforcesamples.blogspot.com/2026/04/marketing-cloud-engagement-foundations.html",
+    "https://salesforcesamples.blogspot.com/2026/04/order-management-developer-accredited.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-consultant-certifications.html",
+    "https://salesforcesamples.blogspot.com/2026/04/salesforce-javascript-specialized.html"
+  ],
+  "errors": []
+}

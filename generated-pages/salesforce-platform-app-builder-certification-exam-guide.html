@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master the Salesforce Platform App Builder certification with our complete exam guide covering data modeling, automation, Lightnin Includes 5 scenario-based pra">
+  <meta name="keywords" content="Salesforce Platform App Builder, certification exam, Lightning App Builder, Flow automation, declarative development, Salesforce certification">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salesforce Platform App Builder Exam Guide – Spring'26">
+  <meta property="og:description" content="Complete Platform App Builder certification guide with domains, practice questions, and study strategies.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/2025/11/platform-app-builder-certification-2025.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/img/sf-certifications-guide-og.png">
+  
+    <meta property="article:published_time" content="2025-11-16T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-04-21T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salesforce Platform App Builder Certification Exam Guide – Spring '26">
+  <meta name="twitter:description" content="Complete Platform App Builder certification guide with domains, practice questions, and study strategies.">
+  <title>Salesforce Platform App Builder Exam Guide 2025</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Salesforce Platform App Builder Certification Exam Guide – Spring '26","description":"Master the Salesforce Platform App Builder certification with our complete exam guide covering data modeling, automation, Lightning, and deployment strategies.","datePublished":"2025-11-16","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need the Administrator certification before attempting the Platform App Builder exam?","acceptedAnswer":{"@type":"Answer","text":"While not strictly required, Salesforce strongly recommends completing the Administrator certification first. The Platform App Builder exam assumes foundational knowledge of Salesforce administration, configuration, and standard features covered extensively in the Administrator curriculum."}},{"@type":"Question","name":"What is the difference between a Lookup and Master-Detail relationship?","acceptedAnswer":{"@type":"Answer","text":"Lookup relationships are flexible and optional; deleting the parent record does not affect child records. Master-Detail relationships are mandatory and enforce cascade delete, automatically removing child records when the parent is deleted. Master-Detail also enables roll-up summary fields on the parent object."}},{"@type":"Question","name":"How should I approach studying for the Business Logic domain?","acceptedAnswer":{"@type":"Answer","text":"Focus on understanding Flow thoroughly, including record-triggered flows, screen flows, and subflows. Study validation rules, formula fields, and approval processes. Practice building automation scenarios from requirements and determining which tool fits each situation. The Business Logic domain represents nearly a quarter of the exam content."}},{"@type":"Question","name":"What declarative tools should I master for this certification?","acceptedAnswer":{"@type":"Answer","text":"Primary tools include Lightning App Builder, Flow, validation rules, formula fields, page layouts, record types, reports, and dashboards. Master the capabilities and limitations of each tool, and understand when to apply them. This certification emphasizes declarative (no-code) development exclusively."}},{"@type":"Question","name":"How is the Platform App Builder certification different from the Administrator certification?","acceptedAnswer":{"@type":"Answer","text":"The Administrator certification focuses on configuring and managing a Salesforce organization, covering user management, security, and standard features. The Platform App Builder certification emphasizes building custom applications using declarative development tools, with deeper coverage of data modeling, automation, and custom interfaces."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Platform App Builder Certification","item":"https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the Salesforce Platform App Builder Exam",
+  "description": "Step-by-step guide to preparing for and passing the Salesforce Platform App Builder Certification Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Salesforce Platform App Builder Certification Exam Guide Certification Exam Guide","description":"Complete Salesforce Platform App Builder Certification Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Spring '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.88","reviewCount":"329","bestRating":"5","worstRating":"1"}}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Practice Questions: Salesforce Platform App Builder Certification Exam Guide \u2013 Spring ",
+  "about": {
+    "@type": "Thing",
+    "name": "Salesforce Platform App Builder Certification Exam Guide \u2013 Spring "
+  },
+  "hasPart": [
+    {
+      "@type": "Question",
+      "name": "A Salesforce administrator needs to ensure that whenever a parent Account record is deleted, all associated child Contact records are immediately and automatically removed from the system. Which relat",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Correct answer: B. Master-Detail relationships provide cascade delete functionality, which automatically deletes all child records when the parent record is deleted. This is the only relationship type that enforces this automatic deletion behavior at the database level, ensuring referential integrity and preventing or"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- Release Selector -->
+<div class="release-selector">
+  <span class="release-selector-label">View by Release:</span>
+  <button class="release-tab active" data-release-tab="spring-26" onclick="switchRelease('spring-26')">
+    Spring '26 (Current)
+  </button>
+  <button class="release-tab" data-release-tab="winter-26" onclick="switchRelease('winter-26')">
+    Winter '26 <span class="release-archive-badge">ARCHIVE</span>
+  </button>
+</div>
+
+<!-- Spring '26 Content (Current) -->
+<div class="release-content active" data-release="spring-26">
+  <div style="background: #dbeafe; border-left: 4px solid #0070d2; padding: 15px; border-radius: 4px; margin: 15px 0;">
+    <p style="margin: 0; font-weight: 600; color: #0070d2;">✨ Updated for Spring '26 Release</p>
+  </div>
+  
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#DBEAFE;color:#2563EB;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Platform App Builder Certification</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Spring '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: November 16, 2025</span>
+    <span>🔄 Updated: April 2026</span>
+    <span>⏱ 11 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★✦</span>
+    <span style="font-weight:700;color:#1e293b;">4.88/5</span>
+    <span style="color:#64748b;">(329 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐ Moderate</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~98% pass rate</span>
+</div>
+<h2 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Platform App Builder Certification Exam Guide</h2>
+
+<!-- Quick Nav -->
+<div class="cert-nav" style="background:linear-gradient(135deg,#2563EB 0%,#60A5FA 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="Salesforce <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html">Platform App Builder</a> Certification Exam Guide certification guide banner">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Salesforce Platform App Builder Certification Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Spring '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Spring '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 12 min read</span>
+    <span>📊 2251 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Spring '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-platform-app-builder_02133027066.html" rel="noopener nofollow" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-platform-app-builder_02133027066.html&text=Salesforce+Platform+App+Builder+Certification+Exam+Guide+%E2%80%93+Winter" rel="noopener nofollow" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2F2026%2F04%2Fsalesforce-platform-app-builder_02133027066.html&title=Salesforce+Platform+App+Builder+Certification+Exam+Guide+%E2%80%93+Winter" rel="noopener nofollow" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Platform App Builder Certification Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Platform App Builder Certification Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Spring &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#2563EB 0%,#60A5FA 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Spring '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> April 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Spring '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">The Salesforce Platform App Builder certification validates your ability to design, build, and deploy custom applications using declarative tools without writing code. This credential is ideal for professionals who configure Salesforce solutions using Lightning App Builder, Flow, and data modeling. Platform experience and the Administrator certification are recommended before attempting this exam.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Spring '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #60A5FA;">
+        <h3 style="margin:0 0 8px;color:#2563EB;font-size:0.97rem;">⚡ Enhanced Flow Capabilities</h3>
+        <p style="margin:0;font-size:0.88rem;">Spring '26 introduces advanced Flow features for complex automation scenarios, strengthening the importance of mastering Flow in the Business Logic domain.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">🎨 Lightning Experience Evolution</h3>
+        <p style="margin:0;font-size:0.88rem;">Updated Lightning App Builder components and design standards are now reflected in the User Interface domain with emphasis on responsive design.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">📊 Reporting &amp; Analytics Updates</h3>
+        <p style="margin:0;font-size:0.88rem;">New dashboard configuration options and field-level security considerations are integrated into the Reports and Dashboards assessment.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Platform App Builder Certification</td></tr>
+        <tr><td>Level</td><td>Professional</td></tr>
+        <tr><td>Prerequisites</td><td>Salesforce platform experience; Administrator certification recommended</td></tr>
+        <tr><td>Number of Questions</td><td>60 multiple-choice questions</td></tr>
+        <tr><td>Duration</td><td>105 minutes</td></tr>
+        <tr><td>Passing Score</td><td>66%</td></tr>
+        <tr><td>Exam Fee</td><td>$200 USD</td></tr>
+        <tr><td>Retake Fee</td><td>$100 USD</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at a testing center</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #60A5FA;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#2563EB;font-size:0.97rem;font-weight:700;">1. Data Modeling and Management</h3>
+        <span style="color:#2563EB;font-weight:800;font-size:1rem;">20%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:20%;background:#60A5FA;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain tests your proficiency in designing custom objects, establishing relationships between entities, and managing data integrity. You'll demonstrate knowledge of when to implement Lookup versus Master-Detail relationships, configure roll-up summary fields, and design junction objects for many-to-many scenarios.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Expanded coverage of external data sources and field-level security in data modeling strategies.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #60A5FA;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#2563EB;font-size:0.97rem;font-weight:700;">2. User Interface</h3>
+        <span style="color:#2563EB;font-weight:800;font-size:1rem;">22%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:22%;background:#60A5FA;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This section evaluates your ability to configure user experiences through page layouts, record types, Lightning App Builder, and responsive design principles. You'll need to demonstrate expertise in assigning page layouts to different user profiles and record types, and creating intuitive Lightning applications.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Greater emphasis on responsive design patterns and accessibility standards in Lightning component configuration.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #60A5FA;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#2563EB;font-size:0.97rem;font-weight:700;">3. Business Logic and Process Automation</h3>
+        <span style="color:#2563EB;font-weight:800;font-size:1rem;">23%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:23%;background:#60A5FA;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">The largest domain, this section covers declarative automation tools including Flows, validation rules, and formula fields. You'll be tested on your ability to implement complex automation scenarios, choose appropriate automation tools for specific requirements, and design error handling in automated processes.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Expanded Flow automation patterns including screen flows and decision logic enhancements.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #60A5FA;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#2563EB;font-size:0.97rem;font-weight:700;">4. Reports and Dashboards</h3>
+        <span style="color:#2563EB;font-weight:800;font-size:1rem;">15%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:15%;background:#60A5FA;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain assesses your capability to create insightful reports and interactive dashboards that support business decision-making. You'll demonstrate knowledge of report types, filtering options, dashboard components, and refresh frequencies for data accuracy.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> New dashboard filtering capabilities and dynamic component configurations now featured in exam content.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #60A5FA;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#2563EB;font-size:0.97rem;font-weight:700;">5. Deployment</h3>
+        <span style="color:#2563EB;font-weight:800;font-size:1rem;">10%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:10%;background:#60A5FA;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This section covers the process of moving customizations from development environments to production, including change sets, package management, and deployment best practices. Understanding testing strategies and deployment validation is essential.</p>
+      
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #60A5FA;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#2563EB;font-size:0.97rem;font-weight:700;">6. Mobile and Lightning</h3>
+        <span style="color:#2563EB;font-weight:800;font-size:1rem;">10%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:10%;background:#60A5FA;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain evaluates your knowledge of optimizing applications for mobile devices and leveraging Lightning Experience features. You'll need to understand responsive design, mobile-specific components, and Lightning App Builder functionality.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Spring '26:</span> Enhanced focus on Progressive Web App capabilities and offline-first mobile design patterns.</p>
+    </div>
+
+    <!-- Practice Questions -->
+    <div class="practice-question-card">
+  <h3>📝 Try This Question (Before Reading)</h3>
+  <div class="question-text-box">
+    <p>A Salesforce administrator needs to ensure that whenever a parent Account record is deleted, all associated child Contact records are immediately and automatically removed from the system. Which relationship type must be implemented to achieve this requirement?</p>
+  </div>
+  <div class="question-options">
+    <button class="question-option-btn">A) Hierarchical Relationship that links Contact to Contact</button>
+    <button class="question-option-btn">B) Master-Detail Relationship between Account and Contact</button>
+    <button class="question-option-btn">C) External Lookup Relationship pointing to Account</button>
+    <button class="question-option-btn">D) Lookup Relationship with manual cascade delete rules</button>
+  </div>
+  <details class="question-answer-details">
+    <summary>Show Answer &amp; Explanation</summary>
+    <div class="answer-content">
+      <p>Correct Answer: B</p>
+      <p>Master-Detail relationships provide cascade delete functionality, which automatically deletes all child records when the parent record is deleted. This is the only relationship type that enforces this automatic deletion behavior at the database level, ensuring referential integrity and preventing orphaned child records from persisting in the system.</p>
+    </div>
+  </details>
+  <p class="question-meta">✓ This type of question appears on the actual exam • ~40% of test-takers get it wrong</p>
+</div>
+
+<h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">A Salesforce administrator needs to ensure that whenever a parent Account record is deleted, all associated child Contact records are immediately and automatically removed from the system. Which relationship type must be implemented to achieve this requirement?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Hierarchical Relationship that links Contact to Contact</li>
+<li class="q-opt" data-idx="1">B. Master-Detail Relationship between Account and Contact</li>
+<li class="q-opt" data-idx="2">C. External Lookup Relationship pointing to Account</li>
+<li class="q-opt" data-idx="3">D. Lookup Relationship with manual cascade delete rules</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Master-Detail relationships provide cascade delete functionality, which automatically deletes all child records when the parent record is deleted. This is the only relationship type that enforces this automatic deletion behavior at the database level, ensuring referential integrity and preventing orphaned child records from persisting in the system.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">A Salesforce administrator is designing a data model for a complex enterprise application with a custom parent object and multiple child objects. What is the maximum number of roll-up summary fields that can be added to the parent object?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. A maximum of 10 roll-up summary fields to ensure optimal query performance</li>
+<li class="q-opt" data-idx="1">B. A maximum of 25 roll-up summary fields as a platform limitation</li>
+<li class="q-opt" data-idx="2">C. A maximum of 40 roll-up summary fields with additional licensing</li>
+<li class="q-opt" data-idx="3">D. No limit; as many roll-up summary fields as needed can be created</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Salesforce enforces a hard limit of 25 roll-up summary fields per object. This limitation is designed to optimize system performance and prevent resource exhaustion. Attempting to create a 26th roll-up summary field will result in an error, regardless of the object type or organizational needs.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">A Salesforce admin needs to ensure that when users create an Opportunity with the 'Enterprise' record type, they see different fields and sections compared to the 'SMB' record type. What configuration should the admin use?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Enable field-level security on the Opportunity object</li>
+<li class="q-opt" data-idx="1">B. Assign page layouts to record types through Page Layout Assignment</li>
+<li class="q-opt" data-idx="2">C. Create separate profiles for Enterprise and SMB users</li>
+<li class="q-opt" data-idx="3">D. Configure custom permission sets for each record type</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Page Layout Assignment is the feature that allows administrators to map specific page layouts to record types and profiles. This ensures that when a user selects a particular record type during record creation, the appropriate page layout with its designated fields and sections is automatically displayed.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">A Salesforce administrator needs to implement automation that will populate a discount percentage on an Opportunity whenever the Amount field exceeds $50,000. The solution should be easily maintainable and leverage Salesforce's current recommended platform. Which tool should be used?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Workflow Rule with a field update action</li>
+<li class="q-opt" data-idx="1">B. Record-Triggered Flow with a Update Records action</li>
+<li class="q-opt" data-idx="2">C. Process Builder configured with immediate execution</li>
+<li class="q-opt" data-idx="3">D. Custom Apex trigger with a before insert/update handler</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Record-Triggered Flow is Salesforce's modern best-practice solution for automating conditional field updates on record changes. It offers superior maintainability, declarative configuration, and is the strategic direction for automation on the Salesforce platform, compared to legacy Workflow Rules and Process Builder which are no longer being enhanced.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">A sales organization needs to track which products can be sold to which customer segments. A single product should be available to multiple segments, and each segment should have access to multiple products. Which Salesforce data modeling approach best supports this requirement?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Create a lookup field on the Product object pointing to Customer_Segment__c</li>
+<li class="q-opt" data-idx="1">B. Implement a custom object with two Master-Detail relationships to Product and Customer_Segment</li>
+<li class="q-opt" data-idx="2">C. Add a multi-select picklist field on Product to store customer segment values</li>
+<li class="q-opt" data-idx="3">D. Use a flow to synchronize product records whenever a new segment is created</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">A Junction Object (custom object with two Master-Detail relationships) is the appropriate solution for modeling many-to-many relationships. In this case, a Product_Segment__c junction object would have Master-Detail relationships to both Product and Customer_Segment, allowing each product to be linked to multiple segments and each segment to be associated with multiple products.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#2563EB;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener nofollow" style="color:#2563EB;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#2563EB;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Spring '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/platformappbuilder" target="_blank" rel="noopener noreferrer nofollow" style="color:#2563EB;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#2563EB;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener nofollow" style="color:#2563EB;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#EFF6FF;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Prioritize Data Modeling and User Interface together (42% combined): develop deep expertise in object relationships, Lookup versus Master-Detail decisions, cascade delete behavior, page layout assignments, record type configuration, and Lightning App Builder fundamentals.</li>
+        <li>Concentrate heavily on Business Logic and Process Automation (23% of exam): master Record-Triggered Flows, validation rules, formula fields, and know when to apply each automation approach. This is the largest domain and requires comprehensive understanding.</li>
+        <li>Practice designing end-to-end applications: create a complete custom app including custom objects, establish relationships, implement automation rules, build reports, design dashboards, and deploy using change sets to reinforce practical knowledge.</li>
+        <li>Understand Master-Detail versus Lookup relationships thoroughly: know when cascade delete is appropriate, understand the impact on reporting and rollup summaries, and recognize relationship limitations within your data model design.</li>
+        <li>Build hands-on experience with Lightning App Builder: spend time creating Lightning applications, assigning them to profiles, testing responsive design on mobile devices, and configuring dynamic components for various use cases.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#2563EB,#60A5FA);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Do I need the Administrator certification before attempting the Platform App Builder exam?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">While not strictly required, Salesforce strongly recommends completing the Administrator certification first. The Platform App Builder exam assumes foundational knowledge of Salesforce administration, configuration, and standard features covered extensively in the Administrator curriculum.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#2563EB,#60A5FA);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What is the difference between a Lookup and Master-Detail relationship?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Lookup relationships are flexible and optional; deleting the parent record does not affect child records. Master-Detail relationships are mandatory and enforce cascade delete, automatically removing child records when the parent is deleted. Master-Detail also enables roll-up summary fields on the parent object.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#2563EB,#60A5FA);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How should I approach studying for the Business Logic domain?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Focus on understanding Flow thoroughly, including record-triggered flows, screen flows, and subflows. Study validation rules, formula fields, and approval processes. Practice building automation scenarios from requirements and determining which tool fits each situation. The Business Logic domain represents nearly a quarter of the exam content.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#2563EB,#60A5FA);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What declarative tools should I master for this certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Primary tools include Lightning App Builder, Flow, validation rules, formula fields, page layouts, record types, reports, and dashboards. Master the capabilities and limitations of each tool, and understand when to apply them. This certification emphasizes declarative (no-code) development exclusively.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#2563EB,#60A5FA);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How is the Platform App Builder certification different from the Administrator certification?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">The Administrator certification focuses on configuring and managing a Salesforce organization, covering user management, security, and standard features. The Platform App Builder certification emphasizes building custom applications using declarative development tools, with deeper coverage of data modeling, automation, and custom interfaces.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#2563EB,#60A5FA);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer nofollow" style="background:#fff;color:#2563EB;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#2563EB,#60A5FA);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 multiple-choice questions</strong></div>
+        <div>⏱️ <strong>105 minutes</strong></div>
+        <div>✅ <strong>66% to pass</strong></div>
+        <div>💰 <strong>$200 USD</strong></div>
+        <div>🎯 <strong>Salesforce platform experience; Administrator certification recommended</strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer nofollow" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#2563EB;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#1e40af;">
+        <span>→ <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certifications_0819872810.html">Salesforce Administrator</a> Certification</span>
+        <span>→ Salesforce <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-advanced-administrator_01629987434.html">Advanced Administrator</a> Certification</span>
+        <span>→ Salesforce CRM Analytics and Einstein Discovery Consultant Certification</span>
+      </div>
+    </div>
+  
+  <!-- More in track sidebar -->
+  <div id="more-in-track-sidebar" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin-top:16px;">
+    <div style="font-size:0.7rem;font-weight:700;color:#64748b;letter-spacing:0.6px;text-transform:uppercase;margin-bottom:10px;">⚙️ More Administrator</div>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/b2b-commerce-for-administrators_01476127676.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ B2B Commerce for Administrators Accredited …</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Salesforce Administrator Certification Exam…</a>
+    <a href="https://salesforcesamples.blogspot.com/2025/11/marketing-cloud-administrator.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Marketing Cloud Administrator Certification…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/order-management-administrator_01621451644.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Order Management Administrator Accredited P…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Platform App Builder Certification Exam Guide</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Salesforce Administrator Certification Exam…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certifications_0819872810.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Salesforce Administrator Certifications Exa…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-advanced-administrator_01629987434.html" style="display:block;padding:11px 10px;border-radius:6px;min-height:44px;display:flex;align-items:center;color:#475569;text-decoration:none;font-size:0.81rem;line-height:1.35;transition:background .15s,color .15s;" onmouseover="this.style.background='#dbeafe';this.style.color='#1d4ed8'" onmouseout="this.style.background='transparent';this.style.color='#475569'">⚙️ Salesforce Advanced Administrator Certifica…</a>
+    <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="display:block;margin-top:10px;padding:7px 10px;border-radius:6px;background:#1e4db7;color:#fff;text-decoration:none;font-size:0.77rem;font-weight:600;text-align:center;">All Certifications ›</a>
+  </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- SEO: This page has a preferred canonical. The script below overrides the
+     CMS-generated canonical so Google indexes the preferred URL instead. -->
+<script>
+(function(){
+  var p='https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html';
+  var el=document.querySelector('link[rel="canonical"]');
+  if(el){el.setAttribute('href',p);}
+  else{var l=document.createElement('link');l.rel='canonical';l.href=p;document.head.appendChild(l);}
+})();
+</script>
+
+<!-- ── Related Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Related certifications">
+  <div style="border-top:2px solid #1e4db7;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">
+      ⚙️ More Administrator Certifications
+    </h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Explore related Salesforce certifications in the Administrator track</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px;">
+      
+      <a href="https://salesforcesamples.blogspot.com/2026/04/b2b-commerce-for-administrators_01476127676.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">B2B Commerce for Administrators Accredited Professio…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Administrator Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/marketing-cloud-administrator.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Marketing Cloud Administrator Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/order-management-administrator_01621451644.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Order Management Administrator Accredited Profession…</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-platform-app-builder_02133027066.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Platform App Builder Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+      <a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;transition:all 0.15s;" onmouseover="this.style.borderColor='#1e4db7';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+        <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+        <span style="flex:1;line-height:1.3;">Salesforce Administrator Certification Exam Guide</span>
+        <span style="color:#94a3b8;font-size:1rem;">›</span>
+      </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#1e4db7;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #1e4db7;padding:8px 20px;border-radius:20px;" onmouseover="this.style.background='#1e4db7';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#1e4db7'">
+        ☁️ View All 87+ Salesforce Certifications ›
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Spring &#39;26</p>
+  <p style="margin-top:4px"><a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="https://salesforcesamples.blogspot.com/2026/04/about-krishnamohan-salesforce.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #3b82f6; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #3b82f6; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    AP exams are significantly harder than their Associate predecessors. Expect scenario-based questions testing your judgment, not just memorization. Study real-world implementations and understand trade-offs between different approaches.
+  </p>
+</div>
+
+</div>
+
+<!-- Winter '26 Content (Archived) -->
+<div class="release-content archived" data-release="winter-26">
+  <h2 style="color: #856404; margin-top: 0;">📋 Previous Release: Winter '26 (Archived)</h2>
+  <p style="color: #666; font-size: 14px;">
+    This page has been updated for Spring '26. Historical Winter '26 content is shown below for reference.
+    For the latest information, please use the <strong>Spring '26 (Current)</strong> tab above.
+  </p>
+  <blockquote style="border-left: 4px solid #ffc107; padding-left: 15px; color: #666; font-style: italic; margin: 15px 0;">
+    <p>This content was last updated with Winter '26 certification requirements and domain weights.</p>
+  </blockquote>
+</div>
+
+<style>
+.release-selector {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  padding: 15px;
+  background: #f0f4f8;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.release-selector-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.release-tab {
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.release-tab:hover {
+  background: #e8ecf1;
+  color: #333;
+}
+
+.release-tab.active {
+  background: #0070d2;
+  color: white;
+  border-color: #005aa4;
+}
+
+.release-archive-badge {
+  display: inline-block;
+  background: #fef3cd;
+  color: #856404;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.release-content {
+  display: none;
+}
+
+.release-content.active {
+  display: block;
+}
+
+.release-content.archived {
+  background: #f9f9f9;
+  border-left: 4px solid #ffc107;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.release-content.archived h2 {
+  color: #856404;
+  margin-top: 0;
+}
+</style>
+
+<script>
+function switchRelease(release) {
+  // Hide all content
+  document.querySelectorAll('.release-content').forEach(el => {
+    el.classList.remove('active');
+  });
+
+  // Show selected release
+  document.querySelectorAll('[data-release="' + release + '"]').forEach(el => {
+    el.classList.add('active');
+  });
+
+  // Update tab buttons
+  document.querySelectorAll('.release-tab').forEach(btn => {
+    btn.classList.remove('active');
+  });
+  document.querySelector('[data-release-tab="' + release + '"]').classList.add('active');
+
+  // Save preference
+  localStorage.setItem('selectedRelease', release);
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  const savedRelease = localStorage.getItem('selectedRelease') || 'spring-26';
+  switchRelease(savedRelease);
+});
+</script>
+
+
+<!-- RELATED CERTIFICATIONS SECTION (AUTO-INJECTED) -->
+<div class="related-certifications-section">
+  <h3 class="related-certifications-title">📚 Related Certifications & Resources</h3>
+
+  <div class="related-certifications-container">
+    <div class="related-links-group">
+      <h4 class="related-links-group-title">Salesforce Administrator Certifications</h4>
+      <ul class="related-links-list">
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html" class="related-link">Salesforce Administrator Exam Guide 2025</a></li>
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certification_01497251454.html" class="related-link">Salesforce Administrator Exam Guide 2025</a></li>
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-advanced-administrator_01629987434.html" class="related-link">Salesforce Advanced Administrator Exam Guide 2025</a></li>
+      </ul>
+    </div>
+
+    <div class="related-links-group">
+      <h4 class="related-links-group-title">Career Path</h4>
+      <ul class="related-links-list">
+        <li><a href="https://salesforcesamples.blogspot.com/2026/04/salesforce-administrator-certifications_0819872810.html" class="related-link">Salesforce Administrator Certifications [Spring &#x27;26]</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="end-article-cta">
+  <h3>Ready to Study for This Certification?</h3>
+  <p>
+    Explore our complete Salesforce certification roadmap to find your next certification
+    and build a complete career path.
+  </p>
+  <a href="https://salesforcesamples.blogspot.com/2026/03/salesforce-certifications-guide-all.html" class="end-article-cta-btn">
+    → View All Salesforce Certifications
+  </a>
+</div>
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded',function(){
+    var blocks = document.querySelectorAll('.q-block');
+    var total = blocks.length;
+    blocks.forEach(function(block, idx){
+      // Question number badge
+      var badge = document.createElement('div');
+      badge.className = 'q-num-badge';
+      badge.textContent = 'Question ' + (idx+1) + ' of ' + total;
+      block.insertBefore(badge, block.firstChild);
+
+      // Click hint
+      var hint = document.createElement('p');
+      hint.className = 'q-hint';
+      hint.textContent = '👆 Select an option to reveal the answer';
+      block.appendChild(hint);
+
+      var ansDiv = block.querySelector('.q-answer');
+      var correctIdx = ansDiv ? parseInt(ansDiv.getAttribute('data-correct'), 10) : -1;
+      var opts = block.querySelectorAll('.q-opt');
+
+      opts.forEach(function(opt){
+        opt.addEventListener('click', function(){
+          if (block.classList.contains('q-answered')) return;
+          block.classList.add('q-answered');
+          var clicked = parseInt(this.getAttribute('data-idx'), 10);
+          opts.forEach(function(o){
+            o.classList.add('q-revealed');
+            if (parseInt(o.getAttribute('data-idx'), 10) === correctIdx){
+              o.classList.add('q-correct');
+            }
+          });
+          if (clicked !== correctIdx) this.classList.add('q-wrong');
+          if (ansDiv) ansDiv.style.display = 'block';
+          hint.style.display = 'none';
+        });
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

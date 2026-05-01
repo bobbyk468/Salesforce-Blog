@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master Salesforce developer credentials: <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-developer-i.html">Platform Developer I</a> &amp; II, Apex, Lightning, MuleSoft, JavaScript. Complete Winter '26 exam guides, practice questions &amp; career paths.">
+  <meta name="keywords" content="Salesforce developer certification, Platform Developer I, <a href="https://salesforcesamples.blogspot.com/p/salesforce-developer-certifications.html">Platform Developer II</a>, Apex certification, Lightning Web Components, MuleSoft integration, Salesforce exam guide">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="KrishnaMohan">>
+  <link rel="canonical" href="https://salesforcesamples.blogspot.com/p/salesforce-developer-certifications.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Salesforce Developer Certifications Exam Guide – Winter '26">
+  <meta property="og:description" content="Complete Salesforce Developer certification roadmap with exam guides, practice questions &amp; career advancement paths.">
+  <meta property="og:site_name" content="Salesforce Certifications Guides">
+  <meta property="og:url" content="https://salesforcesamples.blogspot.com/p/salesforce-developer-certifications.html">
+  <meta property="og:image" content="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png">
+    <meta property="article:published_time" content="2024-10-23T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-03-09T00:00:00+00:00">
+  <meta property="article:author" content="KrishnaMohan">>
+  <meta property="article:section" content="Salesforce Certifications">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Salesforce Developer Certifications Exam Guide – Winter '26">
+  <meta name="twitter:description" content="Complete Salesforce Developer certification roadmap with exam guides, practice questions &amp; career advancement paths.">
+  <title>Salesforce Developer Certifications – 2025 Complete Guide</title>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Salesforce Developer Certifications Exam Guide – Winter '26","description":"Master Salesforce developer credentials: Platform Developer I & II, Apex, Lightning, MuleSoft, JavaScript. Complete Winter '26 exam guides, practice questions & career paths.","datePublished":"2024-10-23","dateModified":"2026-03-09","author":{"@type":"Person","name":"KrishnaMohan","url":"https://salesforcesamples.blogspot.com/p/about-krishnamohan-salesforce.html"},"publisher":{"@type":"Organization","name":"Salesforce Certifications Guides","url":"https://salesforcesamples.blogspot.com"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://salesforcesamples.blogspot.com/p/salesforce-developer-certifications.html"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need the Platform Developer I certification before attempting Platform Developer II?","acceptedAnswer":{"@type":"Answer","text":"Yes, Platform Developer I is a formal prerequisite for Platform Developer II. This ensures foundational knowledge before tackling advanced topics like asynchronous processing, complex design patterns, and enterprise-scale integration architecture."}},{"@type":"Question","name":"How often does Salesforce update the developer certification exam content?","acceptedAnswer":{"@type":"Answer","text":"Salesforce typically refreshes exam content with each major release cycle (roughly every 6 months). Winter '26 updates emphasize secure coding practices, modern framework patterns, and real-world automation scenarios comparing declarative versus programmatic approaches."}},{"@type":"Question","name":"Are there recommended prerequisites before starting Platform Developer I?","acceptedAnswer":{"@type":"Answer","text":"While not formally required, completing the Administrator certification and gaining practical experience with Apex development through hands-on projects significantly improves exam readiness. Trailhead modules covering Apex fundamentals provide excellent foundational preparation."}},{"@type":"Question","name":"What's the difference between the exam fee and retake fee?","acceptedAnswer":{"@type":"Answer","text":"The initial exam attempt costs $200 USD. If you don't pass, retake fees are $100 USD per additional attempt. This pricing structure is consistent across most Salesforce developer certifications to encourage thorough preparation before your first attempt."}},{"@type":"Question","name":"How are developer specializations like MuleSoft and B2C different from Platform Developer certifications?","acceptedAnswer":{"@type":"Answer","text":"Platform Developer credentials validate core Salesforce development skills across Apex, Lightning, and integrations. Specialization certifications focus on specific technologies or business domains, allowing developers to deepen expertise in particular areas after establishing foundational platform knowledge."}}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://salesforcesamples.blogspot.com"},{"@type":"ListItem","position":2,"name":"All Certifications","item":"https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html"},{"@type":"ListItem","position":3,"name":"Salesforce Certified Platform Developer","item":"https://salesforcesamples.blogspot.com/p/salesforce-developer-certifications.html"}]}]</script>
+  <link rel="preconnect" href="https://trailhead.salesforce.com">
+  <link rel="dns-prefetch" href="https://webassessor.com">
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Pass the Salesforce Developer Certifications Exam",
+  "description": "Step-by-step guide to preparing for and passing the Salesforce Developer Certifications Exam Guide Salesforce certification exam.",
+  "totalTime": "PT90D",
+  "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": "200"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Review Exam Objectives",
+      "text": "Download the official exam guide from Salesforce and study each domain and its percentage weight."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Complete Trailhead Modules",
+      "text": "Finish all recommended Trailhead trails and projects for the certification. Aim for hands-on practice in a Developer Edition org."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Take Practice Exams",
+      "text": "Complete at least 3 full-length timed practice exams. Review every wrong answer to understand the underlying concept."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Focus on Weak Domains",
+      "text": "After practice exams, identify your lowest-scoring domains and dedicate extra study time to those specific areas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Schedule and Pass",
+      "text": "Book your exam through Webassessor when consistently scoring 75%+ on practice exams. Read questions carefully and trust your preparation."
+    }
+  ]
+}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Salesforce Developer Certifications Exam Guide Certification Exam Guide","description":"Complete Salesforce Developer Certifications Exam Guide exam preparation guide with practice questions, domain breakdowns and study strategies for Winter '26.","provider":{"@type":"Organization","name":"Salesforce Certifications Guides","sameAs":"https://salesforcesamples.blogspot.com/p/salesforce-developer-certifications.html"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"136","bestRating":"5","worstRating":"1"}}
+</script>
+</head>
+<body style="margin:0 auto !important;max-width:100% !important;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1e293b;line-height:1.6;">
+
+<style>
+.cert-wrap{display:grid;grid-template-columns:1fr 272px;gap:28px;align-items:start;max-width:1140px;padding:0 24px 48px;}
+.cert-sidebar{position:sticky;top:72px;}
+.cert-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:28px;border-radius:8px;}
+.cert-tbl{width:100%;border-collapse:collapse;min-width:380px;}
+.cert-tbl td{padding:12px 16px;border:1px solid #D1D5DB;}
+.cert-tbl tr:nth-child(odd){background:#F3F4F6;}
+.cert-tbl td:first-child{font-weight:700;width:42%;}
+.cert-ans{display:flex;flex-direction:column;gap:6px;margin:10px 0 0;}
+.cert-ans-item{padding:9px 14px;border-radius:6px;background:#F1F5F9;font-size:0.9rem;line-height:1.4;}
+.cert-ans-correct{background:#D1FAE5 !important;font-weight:700;color:#065F46;}
+.cert-res-card{transition:box-shadow .2s,transform .2s;}
+.cert-res-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.12) !important;transform:translateY(-2px);}
+.cert-bar{background:#E5E7EB;border-radius:4px;height:7px;margin:8px 0 4px;overflow:hidden;}
+.cert-fill{height:7px;border-radius:4px;}
+.cert-slink{display:block;padding:8px 12px;border-radius:6px;color:#475569;text-decoration:none;font-size:0.88rem;transition:background .15s,color .15s;}
+.cert-slink:hover{background:#DBEAFE;color:#1E40AF;}
+@media(max-width:960px){
+  .cert-wrap{display:block !important;padding:0 16px 36px;}
+  .cert-sidebar{display:none !important;}
+}
+@media(max-width:600px){
+  .cert-h1{font-size:1.45rem !important;padding:16px 16px 0 !important;}
+  .cert-nav{padding:18px 14px !important;margin:14px !important;}
+  .cert-hero{padding:22px 18px !important;}
+  .cert-tbl td{padding:8px 10px !important;font-size:0.82rem !important;}
+  .cert-wrap{padding:0 12px 28px !important;}
+}
+</style>
+
+<nav class="breadcrumb-nav" aria-label="Breadcrumb" style="max-width:1140px;margin:0 auto;padding:10px 24px;font-size:0.8rem;">
+  <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px;"><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com" style="color:#2563eb;text-decoration:none;font-weight:500;">Home</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;"><a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="color:#2563eb;text-decoration:none;font-weight:500;">All Certifications</a><span aria-hidden="true" style="margin:0 6px;color:#94a3b8;">›</span></li><li style="display:inline;" aria-current="page"><span style="color:#475569;font-weight:600;">Salesforce Certified Platform Developer</span></li></ol>
+</nav>
+<div class="author-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+  <div style="display:flex;align-items:center;gap:8px;">
+    <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#1e4db7,#0891b2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:0.9rem;flex-shrink:0;">SF</div>
+    <div>
+      <div style="font-size:0.78rem;font-weight:700;color:#1e293b;">Salesforce Certifications Guides</div>
+      <div style="font-size:0.72rem;color:#64748b;">Certified experts • Winter '26 updated</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:12px;margin-left:auto;font-size:0.72rem;color:#64748b;flex-wrap:wrap;align-items:center;">
+    <span>📅 Published: October 23, 2024</span>
+    <span>🔄 Updated: March 2026</span>
+    <span>⏱ 11 min read</span>
+  </div>
+</div>
+
+<div class="aggregate-rating-bar" style="max-width:1140px;margin:0 auto;padding:6px 24px 12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:0.78rem;">
+  <div style="display:flex;align-items:center;gap:6px;">
+    <span style="color:#f59e0b;font-size:1rem;">★★★★☆</span>
+    <span style="font-weight:700;color:#1e293b;">4.3/5</span>
+    <span style="color:#64748b;">(136 reviews)</span>
+  </div>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#475569;">⭐⭐⭐ Moderate</span>
+  <span style="color:#94a3b8;">|</span>
+  <span style="color:#16a34a;font-weight:600;">~60% pass rate</span>
+</div>
+<h1 class="cert-h1" style="font-size:2rem;font-weight:800;padding:24px 24px 0;margin:0;">Salesforce Certified Platform Developer Certification Exam Guide</h1>
+
+<!-- Quick Nav -->
+<div class="cert-nav" style="background:linear-gradient(135deg,#1E40AF 0%,#2563EB 100%);padding:26px 24px;margin:24px;border-radius:12px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.25);">
+  <h2 style="color:#fff;margin:0 0 16px;font-size:1.2rem;text-align:center;font-weight:700;">📋 Quick Navigation</h2>
+  <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+    <a href="#exam-overview" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📊 Exam Overview</a>
+    <a href="#exam-objectives" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🎯 Domains</a>
+    <a href="#practice-questions" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">❓ Practice Qs</a>
+    <a href="#study-resources" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">📚 Resources</a>
+    <a href="#exam-tips" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">💡 Tips</a>
+    <a href="#faq" style="background:rgba(255,255,255,0.2);color:#fff;padding:8px 15px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;border:1.5px solid rgba(255,255,255,0.55);">🙋 FAQs</a>
+  </div>
+</div>
+
+<figure style="margin:8px 24px 0;max-width:1140px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f2544 0%,#1e4db7 55%,#0891b2 100%);position:relative;" aria-label="Salesforce Developer Certifications Exam Guide certification guide banner">
+  <img src="https://salesforcesamples.blogspot.com/images/sf-certifications-og.png" alt="Salesforce Developer Certifications Exam Guide — Winter '26 Salesforce certification exam guide with study tips, domain breakdowns and practice questions" loading="lazy" width="1200" height="200" style="width:100%;height:200px;object-fit:cover;mix-blend-mode:overlay;opacity:0.25;">
+  <div style="position:absolute;inset:0;display:flex;align-items:center;padding:0 28px;gap:18px;">
+    <div style="background:rgba(255,255,255,0.15);border-radius:50%;width:54px;height:54px;min-width:54px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🏆</div>
+    <div style="flex:1;min-width:0;">
+      <div style="color:rgba(255,255,255,0.72);font-size:0.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px;">Salesforce Certification Exam Guide</div>
+      <div style="color:#fff;font-size:1.15rem;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Salesforce Developer Certifications Exam Guide</div>
+      <div style="color:rgba(255,255,255,0.68);font-size:0.78rem;margin-top:5px;">✓ Domain weights &nbsp;·&nbsp; ✓ Practice questions &nbsp;·&nbsp; ✓ Study resources &nbsp;·&nbsp; ✓ Winter '26 updated</div>
+    </div>
+    <div style="flex-shrink:0;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:8px;padding:8px 14px;text-align:center;">
+      <div style="color:rgba(255,255,255,0.75);font-size:0.65rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;">Updated</div>
+      <div style="color:#fff;font-size:1.05rem;font-weight:800;">Winter '26</div>
+    </div>
+  </div>
+</figure>
+<div class="share-bar" style="max-width:1140px;margin:0 auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:0.78rem;color:#64748b;border-bottom:1px solid #f1f5f9;">
+  <div style="display:flex;gap:16px;align-items:center;">
+    <span>⏱ 12 min read</span>
+    <span>📊 2331 words</span>
+    <span style="color:#16a34a;font-weight:600;">✓ Winter '26 verified</span>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;">
+    <span style="font-weight:600;color:#475569;">Share:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-developer-certifications.html" rel="noopener" target="_blank" style="color:#0077b5;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #0077b5;border-radius:4px;font-size:0.72rem;">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-developer-certifications.html&text=Salesforce%20Developer%20Certifications%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#1da1f2;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #1da1f2;border-radius:4px;font-size:0.72rem;">Twitter</a>
+    <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fsalesforcesamples.blogspot.com%2Fp%2Fsalesforce-developer-certifications.html&title=Salesforce%20Developer%20Certifications%20Exam%20Guide%20%E2%80%93%20Winter" rel="noopener" target="_blank" style="color:#ff4500;text-decoration:none;font-weight:600;padding:4px 10px;border:1px solid #ff4500;border-radius:4px;font-size:0.72rem;">Reddit</a>
+  </div>
+</div>
+<div class="cert-wrap">
+<div class="quick-answer-box" style="background:#fff;border:2px solid #0070d2;border-radius:8px;padding:16px 18px;margin-bottom:20px" itemscope itemtype="https://schema.org/Question">
+  <p style="font-size:.8rem;font-weight:700;color:#0070d2;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">⚡ Quick Answer</p>
+  <p style="font-weight:600;color:#032d60;margin-bottom:4px" itemprop="name">What is the Salesforce Certified Platform Developer Certification Exam Guide?</p>
+  <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+    <p style="color:#333;font-size:.95rem;margin:0" itemprop="text">The Salesforce Certified Platform Developer Certification Exam Guide validates expertise in the relevant Salesforce domain. Exam format: 65% passing score. Offered by Salesforce, registered through Webassessor/Kryterion. Updated for Winter &#39;26.</p>
+  </div>
+</div>
+
+
+  <div><!-- main -->
+
+    <!-- Hero -->
+    <div class="cert-hero" style="background:linear-gradient(135deg,#1E40AF 0%,#2563EB 100%);padding:36px;border-radius:12px;margin-bottom:28px;color:#fff;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+        <span style="background:#FF4500;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:11px;letter-spacing:0.05em;">UPDATED</span>
+        <h2 style="margin:0;font-size:1.5rem;color:#fff;font-weight:700;">Winter '26 Edition</h2>
+      </div>
+      <p style="margin:8px 0 0;font-size:0.9rem;opacity:0.85;"><strong style="opacity:1;">Last Updated:</strong> March 2026 &nbsp;|&nbsp; <strong style="opacity:1;">Exam Version:</strong> Winter '26</p>
+      <p style="margin:14px 0 0;font-size:0.97rem;">Salesforce Developer certifications validate your ability to build, extend, and integrate enterprise solutions using Apex, Lightning Web Components, JavaScript, MuleSoft, and emerging AI technologies. Whether you're starting with Platform Developer I or specializing in integration architecture, this guide covers all developer credentials and exam requirements. No formal prerequisites required, though hands-on development experience is strongly recommended.</p>
+    </div>
+
+    <!-- What's New -->
+    <h2 style="margin:0 0 14px;display:flex;align-items:center;gap:8px;font-size:1.25rem;">⚡ What's New in Winter '26</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      
+      <div style="background:#EDE9FE;padding:18px;border-radius:10px;border-left:4px solid #2563EB;">
+        <h3 style="margin:0 0 8px;color:#1E40AF;font-size:0.97rem;">🤖 Scenario-Based Automation Questions</h3>
+        <p style="margin:0;font-size:0.88rem;">Winter '26 emphasizes real-world comparisons between Flows and Apex implementation approaches.</p>
+      </div>
+      <div style="background:#F0FDE4;padding:18px;border-radius:10px;border-left:4px solid #22C55E;">
+        <h3 style="margin:0 0 8px;color:#15803D;font-size:0.97rem;">🛡️ Secure Coding Standards</h3>
+        <p style="margin:0;font-size:0.88rem;">Enhanced focus on governor limits, security best practices, and optimization techniques across all developer exams.</p>
+      </div>
+      <div style="background:#FEF3C7;padding:18px;border-radius:10px;border-left:4px solid #F59E0B;">
+        <h3 style="margin:0 0 8px;color:#B45309;font-size:0.97rem;">✨ Modern Framework Updates</h3>
+        <p style="margin:0;font-size:0.88rem;">Exam content reflects current Lightning Web Components patterns and contemporary development methodologies.</p>
+      </div>
+    </div>
+
+    <!-- Exam At a Glance -->
+    <h2 id="exam-overview" style="margin:0 0 14px;font-size:1.25rem;">📊 Exam At a Glance</h2>
+    <div class="cert-tbl-wrap">
+      <table class="cert-tbl">
+        <tr><td>Certification Name</td><td>Salesforce Certified Platform Developer</td></tr>
+        <tr><td>Level</td><td>Developer</td></tr>
+        <tr><td>Prerequisites</td><td>None; Platform Developer I required for Platform Developer II</td></tr>
+        <tr><td>Number of Questions</td><td>60 scored multiple-choice and multiple-select questions plus up to 5 unscored items</td></tr>
+        <tr><td>Duration</td><td>105 minutes (Platform Developer I); 120 minutes (Platform Developer II)</td></tr>
+        <tr><td>Passing Score</td><td>68% (Platform Developer I); 70% (Platform Developer II)</td></tr>
+        <tr><td>Exam Fee</td><td>$200 USD</td></tr>
+        <tr><td>Retake Fee</td><td>$100 USD</td></tr>
+        <tr><td>Delivery</td><td>Proctored online or at a testing center</td></tr>
+      </table>
+    </div>
+
+    <!-- Domains -->
+    <h2 id="exam-objectives" style="margin:0 0 16px;font-size:1.25rem;">🎯 Exam Domains &amp; Weightings</h2>
+    
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #2563EB;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1E40AF;font-size:0.97rem;font-weight:700;">1. Developer Fundamentals</h3>
+        <span style="color:#1E40AF;font-weight:800;font-size:1rem;">27%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:27%;background:#2563EB;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">This domain covers foundational concepts for Salesforce platform development, including execution context, data model relationships, and development environment setup. Candidates must understand how the Salesforce metadata-driven architecture supports declarative and programmatic solutions.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Enhanced coverage of modern development practices and contemporary toolchain approaches.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #2563EB;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1E40AF;font-size:0.97rem;font-weight:700;">2. Process Automation &amp; Logic</h3>
+        <span style="color:#1E40AF;font-weight:800;font-size:1rem;">28%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:28%;background:#2563EB;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Master declarative automation flows alongside programmatic logic using Apex. This domain emphasizes decision-making between different automation approaches and implementing complex business processes efficiently. Understanding asynchronous processing and batch operations is critical.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Added scenario questions contrasting Flow-based versus Apex-based automation solutions.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #2563EB;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1E40AF;font-size:0.97rem;font-weight:700;">3. User Interface</h3>
+        <span style="color:#1E40AF;font-weight:800;font-size:1rem;">25%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:25%;background:#2563EB;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Build responsive user experiences using Lightning Web Components and Aura framework. This section tests your ability to create interactive interfaces, manage component lifecycle, and implement effective data binding patterns. Modern UI design principles are increasingly emphasized.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Updated examples showcase contemporary Lightning Web Components patterns and best practices.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #2563EB;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1E40AF;font-size:0.97rem;font-weight:700;">4. Testing, Debugging &amp; Deployment</h3>
+        <span style="color:#1E40AF;font-weight:800;font-size:1rem;">20%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:20%;background:#2563EB;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Ensure code quality through comprehensive unit testing, effective debugging strategies, and reliable deployment methodologies. Candidates must demonstrate proficiency with Apex testing frameworks, log analysis, and change management processes. Governor limit optimization techniques are integral.</p>
+      <p style="margin:8px 0 0;font-size:0.88rem;"><span style="background:#DBEAFE;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">🆕 Winter '26:</span> Expanded focus on secure coding practices and performance optimization within governor limit constraints.</p>
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #2563EB;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1E40AF;font-size:0.97rem;font-weight:700;">5. Advanced Object-Oriented Concepts &amp; Patterns</h3>
+        <span style="color:#1E40AF;font-weight:800;font-size:1rem;">20%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:20%;background:#2563EB;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Platform Developer II candidates must master sophisticated design patterns including inheritance, interfaces, and abstraction layers. This domain covers enterprise-grade architecture decisions and scalable solution design for complex organizational requirements.</p>
+      
+    </div>
+    <div style="background:#EFF6FF;padding:18px 20px;border-radius:10px;border-left:4px solid #2563EB;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;">
+        <h3 style="margin:0;color:#1E40AF;font-size:0.97rem;font-weight:700;">6. Integration &amp; Asynchronous Processing</h3>
+        <span style="color:#1E40AF;font-weight:800;font-size:1rem;">23%</span>
+      </div>
+      <div class="cert-bar"><div class="cert-fill" style="width:23%;background:#2563EB;"></div></div>
+      <p style="margin:8px 0 0;font-size:0.9rem;">Design and implement robust integration solutions using APIs, batch processing, and asynchronous execution models. This domain emphasizes reliable data synchronization, error handling, and performance optimization for large-scale system interactions.</p>
+      
+    </div>
+
+    <!-- Practice Questions -->
+    <h2 id="practice-questions" style="margin:0 0 16px;font-size:1.25rem;">❓ Sample Exam Questions</h2>
+    
+    <div class="q-block" data-q="0">
+<p class="q-text">A company needs to recalculate commission amounts for 8,000 opportunity records every quarter. The process involves complex business logic and must handle potential failures gracefully. What is the most appropriate solution?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Create a trigger on the Opportunity object that executes the calculation logic whenever records are updated</li>
+<li class="q-opt" data-idx="1">B. Develop a Batch Apex job that processes opportunities in iterative chunks and use Database.executeBatch() for execution</li>
+<li class="q-opt" data-idx="2">C. Build a Process Builder workflow to loop through all opportunities and update commission fields in one continuous operation</li>
+<li class="q-opt" data-idx="3">D. Write an Apex class with a for loop that updates all records using DML statements directly in an @future method</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Batch Apex is designed specifically for processing large volumes of records while respecting Salesforce governor limits by breaking work into smaller batches. It provides built-in error handling, state management between batches, and prevents hitting DML statement limits. Triggers are inappropriate for bulk operations, Process Builder cannot efficiently loop through thousands of records in a single transaction, and @future methods with direct DML loops will fail when governor limits are exceeded.</p>
+</div>
+</div>
+    <div class="q-block" data-q="1">
+<p class="q-text">Your Lightning Web Component displays a list of product categories that are rarely modified. However, you've noticed the component makes a fresh server call every time it loads, impacting performance. You're considering adding caching to your Apex controller method. Which statement correctly describes when you should implement caching in this scenario?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Caching should never be used with Apex methods since it always returns outdated information to users</li>
+<li class="q-opt" data-idx="1">B. Implement cacheable=true because the product categories change infrequently, allowing the framework to serve cached results and reduce server load, while reserving cacheable=false for volatile data requiring current values</li>
+<li class="q-opt" data-idx="2">C. Use cacheable=false exclusively for all Apex methods to maintain database consistency across all Lightning Web Components</li>
+<li class="q-opt" data-idx="3">D. The cacheable parameter only affects Apex class compilation and has no relationship to data retrieval performance</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Cacheable=true is ideal for reference data or slowly-changing information like product categories, as it reduces server calls and improves load times by reusing cached responses. Conversely, cacheable=false must be used when immediate data accuracy is critical, such as with frequently-updated inventory counts or transaction records. This distinction between performance optimization and data timeliness is fundamental to designing responsive Lightning Web Components.</p>
+</div>
+</div>
+    <div class="q-block" data-q="2">
+<p class="q-text">Your organization needs to implement complex business logic for a custom object that involves multiple validation checks, calculations, and record updates. The solution must be easy to test and maintain as requirements evolve. Which approach best supports these goals?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Write all business logic directly in trigger blocks with inline conditional statements and DML operations</li>
+<li class="q-opt" data-idx="1">B. Create a dedicated service class that handles the business logic and call it from a lightweight trigger, keeping the trigger focused on event handling only</li>
+<li class="q-opt" data-idx="2">C. Build a custom metadata type configuration system that dynamically interprets business rules stored as records during trigger execution</li>
+<li class="q-opt" data-idx="3">D. Develop a REST API endpoint that processes the validation and business logic when called manually by administrators</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">Using a service/handler class pattern separates concerns by keeping triggers thin and delegating business logic to reusable, testable classes. This improves code maintainability, enables easier unit testing, and prevents code duplication. Embedding all logic in triggers creates tight coupling and makes testing difficult, custom metadata adds unnecessary complexity, and manual API invocation circumvents automated processes and doesn't scale well.</p>
+</div>
+</div>
+    <div class="q-block" data-q="3">
+<p class="q-text">A Salesforce administrator needs to implement an automation solution. The requirement involves updating related records, sending emails based on conditions, and calling an external REST API to validate data. Which approach should be prioritized?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Implement everything using Flows since it's the most modern declarative tool available</li>
+<li class="q-opt" data-idx="1">B. Build a Flow for the record updates and email notifications, then use Apex to handle the external API callout and complex validation logic</li>
+<li class="q-opt" data-idx="2">C. Code the entire solution in Apex since it provides superior capabilities compared to Flows</li>
+<li class="q-opt" data-idx="3">D. Use only Flows because Apex is now considered a legacy technology in Salesforce</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">The optimal solution leverages both technologies strategically. Flows are ideal for declarative, straightforward automation like field updates and conditional email actions, which improves maintainability and reduces development time. However, external API integrations and complex validation scenarios exceed Flow capabilities and require Apex callouts and advanced logic. This hybrid approach maximizes efficiency by using each tool where it's strongest rather than forcing all logic into a single technology.</p>
+</div>
+</div>
+    <div class="q-block" data-q="4">
+<p class="q-text">A developer is creating an Apex service class that integrates with an external REST API. During testing, they want to avoid making actual API callouts and instead verify that the service correctly handles different API responses. Which approach best solves this requirement?</p>
+<ul class="q-opts">
+<li class="q-opt" data-idx="0">A. Disable the API endpoint in the Salesforce org configuration to prevent callouts during testing</li>
+<li class="q-opt" data-idx="1">B. Design the service class to accept an interface parameter that allows test methods to pass in mock API response handlers</li>
+<li class="q-opt" data-idx="2">C. Increase the governor limits in the test class using System.runAs() to accommodate actual API calls</li>
+<li class="q-opt" data-idx="3">D. Remove all external integrations from the service class and implement them in a separate utility class</li>
+</ul>
+<div class="q-answer" data-correct="1" style="display:none">
+<p class="q-exp">By designing the service class to accept an interface as a dependency parameter, developers can implement mock versions of that interface in test classes. This allows tests to provide predetermined API responses without making actual callouts, enabling isolated unit testing and faster test execution. This dependency injection pattern eliminates reliance on external systems during testing while maintaining code quality and test reliability.</p>
+</div>
+</div>
+
+    <!-- Study Resources -->
+    <h2 id="study-resources" style="margin:0 0 16px;font-size:1.25rem;">📚 Study Resources</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:32px;">
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1E40AF;font-size:0.97rem;">🏃 Trailhead</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Complete the official Certification Prep trail — free, covers all exam domains, and is updated each release.</p>
+        <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener" style="color:#1E40AF;font-weight:600;font-size:0.88rem;">Go to Trailhead →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1E40AF;font-size:0.97rem;">📄 Official Exam Guide</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Download the official exam guide from Trailhead for the exact domain weightings and topic list for Winter '26.</p>
+        <a href="https://trailhead.salesforce.com/credentials/developer" target="_blank" rel="noopener noreferrer" style="color:#1E40AF;font-weight:600;font-size:0.88rem;">Official Guide →</a>
+      </div>
+      <div class="cert-res-card" style="background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,0.06);">
+        <h3 style="margin:0 0 8px;color:#1E40AF;font-size:0.97rem;">💬 Trailblazer Community</h3>
+        <p style="margin:0 0 12px;font-size:0.88rem;">Join the study group on the Trailblazer Community to share tips, ask questions, and connect with other candidates.</p>
+        <a href="https://trailhead.salesforce.com/trailblazer-community" target="_blank" rel="noopener" style="color:#1E40AF;font-weight:600;font-size:0.88rem;">Join Community →</a>
+      </div>
+    </div>
+
+    <!-- Exam Tips -->
+    <h2 id="exam-tips" style="margin:0 0 16px;font-size:1.25rem;">💡 Top Exam Tips</h2>
+    <div style="background:#EFF6FF;border-radius:12px;padding:24px;margin-bottom:28px;">
+      <ol style="margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;">
+        <li>Study official Salesforce documentation alongside practice exams to understand the 'why' behind correct answers, not just memorize solutions.</li>
+        <li>Gain hands-on experience building Apex classes, Lightning Web Components, and integration patterns in a developer org before attempting the certification exam.</li>
+        <li>Practice writing unit tests covering positive, negative, and edge cases to master testing concepts thoroughly.</li>
+        <li>Review governor limits and optimization techniques frequently, as performance considerations appear throughout all developer-level exams.</li>
+        <li>Join Salesforce developer communities and study groups to discuss real-world scenarios and learn from peers' experiences.</li>
+      </ol>
+    </div>
+
+    <!-- FAQ -->
+    <h2 id="faq" style="margin:0 0 16px;font-size:1.25rem;">🙋 Frequently Asked Questions</h2>
+    <div>
+      
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1E40AF,#2563EB);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Do I need the Platform Developer I certification before attempting Platform Developer II?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Yes, Platform Developer I is a formal prerequisite for Platform Developer II. This ensures foundational knowledge before tackling advanced topics like asynchronous processing, complex design patterns, and enterprise-scale integration architecture.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1E40AF,#2563EB);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How often does Salesforce update the developer certification exam content?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Salesforce typically refreshes exam content with each major release cycle (roughly every 6 months). Winter '26 updates emphasize secure coding practices, modern framework patterns, and real-world automation scenarios comparing declarative versus programmatic approaches.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1E40AF,#2563EB);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          Are there recommended prerequisites before starting Platform Developer I?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">While not formally required, completing the Administrator certification and gaining practical experience with Apex development through hands-on projects significantly improves exam readiness. Trailhead modules covering Apex fundamentals provide excellent foundational preparation.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1E40AF,#2563EB);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          What's the difference between the exam fee and retake fee?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">The initial exam attempt costs $200 USD. If you don't pass, retake fees are $100 USD per additional attempt. This pricing structure is consistent across most Salesforce developer certifications to encourage thorough preparation before your first attempt.</div>
+      </div>
+      <div style="background:#fff;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.07);overflow:hidden;">
+        <div onclick="var a=this.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';this.querySelector('.fi').textContent=a.style.display==='block'?'−':'+';" style="background:linear-gradient(135deg,#1E40AF,#2563EB);color:#fff;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:0.93rem;">
+          How are developer specializations like MuleSoft and B2C different from Platform Developer certifications?
+          <span class="fi" style="font-size:1.2rem;font-weight:700;flex-shrink:0;margin-left:14px;">+</span>
+        </div>
+        <div style="display:none;padding:16px 20px;color:#475569;line-height:1.75;font-size:0.92rem;">Platform Developer credentials validate core Salesforce development skills across Apex, Lightning, and integrations. Specialization certifications focus on specific technologies or business domains, allowing developers to deepen expertise in particular areas after establishing foundational platform knowledge.</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:linear-gradient(135deg,#1E40AF,#2563EB);color:#fff;padding:32px;border-radius:12px;text-align:center;margin-top:32px;">
+      <h2 style="margin:0 0 10px;color:#fff;font-size:1.45rem;">Ready to Get Certified?</h2>
+      <p style="margin:0 0 22px;opacity:0.9;font-size:0.95rem;">Start with Trailhead and book your exam when you're consistently scoring 80%+ on practice questions.</p>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="background:#fff;color:#1E40AF;padding:13px 30px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-block;font-size:0.97rem;">Book the Exam →</a>
+    </div>
+
+  </div><!-- end main -->
+
+  <!-- Sidebar -->
+  <aside class="cert-sidebar">
+    <div style="background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,0.07);margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;color:#64748B;font-weight:700;">📋 In This Guide</h3>
+      <nav style="display:flex;flex-direction:column;gap:2px;">
+        <a class="cert-slink" href="#exam-overview">📊 Exam Overview</a>
+        <a class="cert-slink" href="#exam-objectives">🎯 Exam Domains</a>
+        <a class="cert-slink" href="#practice-questions">❓ Practice Questions</a>
+        <a class="cert-slink" href="#study-resources">📚 Study Resources</a>
+        <a class="cert-slink" href="#exam-tips">💡 Exam Tips</a>
+        <a class="cert-slink" href="#faq">🙋 FAQs</a>
+      </nav>
+    </div>
+    <div style="background:linear-gradient(135deg,#1E40AF,#2563EB);color:#fff;border-radius:12px;padding:20px;margin-bottom:16px;">
+      <h3 style="margin:0 0 14px;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.09em;opacity:0.8;font-weight:700;">⚡ Quick Stats</h3>
+      <div style="display:flex;flex-direction:column;gap:9px;font-size:0.9rem;">
+        <div>📝 <strong>60 scored multiple-choice and multiple-select questions plus up to 5 unscored items</strong></div>
+        <div>⏱️ <strong>105 minutes (<a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-developer-i.html">Platform Developer I</a>); 120 minutes (<a href="https://salesforcesamples.blogspot.com/p/salesforce-developer-certifications.html">Platform Developer II</a>)</strong></div>
+        <div>✅ <strong>68% (Platform Developer I); 70% (Platform Developer II) to pass</strong></div>
+        <div>💰 <strong>$200 USD</strong></div>
+        <div>🎯 <strong>None; Platform Developer I required for Platform Developer II</strong></div>
+      </div>
+      <a href="https://www.webassessor.com/salesforce" target="_blank" rel="noopener noreferrer" style="display:block;background:rgba(255,255,255,0.2);color:#fff;text-align:center;padding:10px;border-radius:7px;text-decoration:none;font-weight:700;margin-top:16px;border:2px solid rgba(255,255,255,0.45);font-size:0.88rem;">Book Exam →</a>
+    </div>
+    <div style="background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;">
+      <h3 style="margin:0 0 10px;font-size:0.82rem;color:#1E40AF;font-weight:700;">🏆 What's Next?</h3>
+      <div style="display:flex;flex-direction:column;gap:7px;font-size:0.87rem;color:#1e3a8a;">
+        <span>→ Salesforce Certified Application Architect</span>
+        <span>→ Salesforce Certified MuleSoft Integration Architect</span>
+        <span>→ Salesforce Certified B2C Commerce Developer</span>
+      </div>
+    </div>
+  </aside>
+
+</div><!-- end cert-wrap -->
+
+<!-- ── Explore More Certifications (Internal Linking) ── -->
+<section style="max-width:1140px;margin:40px auto 0;padding:0 24px 56px;" aria-label="Explore certifications">
+  <div style="border-top:2px solid #1e4db7;padding-top:28px;">
+    <h2 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:0 0 6px;">☁️ Explore All Salesforce Certifications</h2>
+    <p style="font-size:0.82rem;color:#64748b;margin:0 0 18px;">Jump directly to any certification exam guide — all updated for Winter '26</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;">
+      <a href="https://salesforcesamples.blogspot.com/2025/11/complete-salesforce-administrator.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+    <span style="flex:1;line-height:1.3;">Salesforce Administrator</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-advanced-administrator.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+    <span style="flex:1;line-height:1.3;">Advanced Administrator</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-app-builder-exam.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">⚙️</span>
+    <span style="flex:1;line-height:1.3;">Platform App Builder</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-developer-exam.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+    <span style="flex:1;line-height:1.3;">Platform Developer I</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-platform-developer-ii-pdii.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+    <span style="flex:1;line-height:1.3;">Platform Developer II</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-javascript-developer-i-js.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">💻</span>
+    <span style="flex:1;line-height:1.3;">JavaScript Developer I</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-consultant-certifications.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+    <span style="flex:1;line-height:1.3;">Sales Cloud Consultant</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-service-cloud-consultant.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+    <span style="flex:1;line-height:1.3;">Service Cloud Consultant</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">🤝</span>
+    <span style="flex:1;line-height:1.3;">Business Analyst</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-ai-specialist-certification.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">📧</span>
+    <span style="flex:1;line-height:1.3;">Marketing Cloud Email Specialist</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/marketing-cloud-administrator.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">📧</span>
+    <span style="flex:1;line-height:1.3;">Marketing Cloud Administrator</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/ai-specialist-certification-2025.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">📊</span>
+    <span style="flex:1;line-height:1.3;">AI Specialist</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-agentforce-specialist-exam.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">📊</span>
+    <span style="flex:1;line-height:1.3;">Agentforce Specialist</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-architect-certifications.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">🏛️</span>
+    <span style="flex:1;line-height:1.3;">Application Architect</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-cta-certification-path-how.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">🏛️</span>
+    <span style="flex:1;line-height:1.3;">Technical Architect (CTA)</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/2025/11/cpq-specialist-certification-2025.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">🏭</span>
+    <span style="flex:1;line-height:1.3;">CPQ Specialist</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-mulesoft-developer-exam.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">🔗</span>
+    <span style="flex:1;line-height:1.3;">MuleSoft Developer I</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-ai-specialist-certification.html" style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:8px;border:1.5px solid #e2e8f0;text-decoration:none;color:#1e293b;background:#fff;font-size:0.85rem;font-weight:500;min-height:44px;transition:all 0.15s;" onmouseover="this.style.borderColor='#2563eb';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.boxShadow='none'">
+    <span style="font-size:1.1rem;flex-shrink:0;">📊</span>
+    <span style="flex:1;line-height:1.3;">Tableau Desktop Specialist</span>
+    <span style="color:#94a3b8;">›</span>
+  </a>
+    </div>
+    <div style="margin-top:20px;text-align:center;">
+      <a href="https://salesforcesamples.blogspot.com/p/salesforce-certifications-guide-all.html" style="display:inline-flex;align-items:center;gap:6px;color:#1e4db7;font-size:0.85rem;font-weight:600;text-decoration:none;border:1.5px solid #1e4db7;padding:10px 24px;border-radius:20px;" onmouseover="this.style.background='#1e4db7';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#1e4db7'">
+        View All 87+ Salesforce Certifications →
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer-sig" style="background:#032d60;color:rgba(255,255,255,.7);text-align:center;padding:16px;font-size:.82rem;margin-top:32px">
+  <p>Written by <a href="/p/about.html" style="color:#7fc6e8;font-weight:600">KrishnaMohan</a> &bull; Salesforce Certifications Guide &bull; Established 2015 &bull; Updated Winter &#39;26</p>
+  <p style="margin-top:4px"><a href="/p/salesforce-certifications-guide.html" style="color:#7fc6e8">All Certification Guides</a> &bull; <a href="/p/salesforce-certification-salary-guide.html" style="color:#7fc6e8">Salary Guide</a> &bull; <a href="/p/about.html" style="color:#7fc6e8">About</a></p>
+</footer>
+
+<div style="background: #F9FAFB; border-left: 4px solid #7c3aed; padding: 20px; margin: 30px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; color: #7c3aed; font-size: 18px;">💡 KrishnaMohan's Expert Take</h3>
+  <p style="margin: 10px 0 0 0; color: #374151; font-size: 15px; line-height: 1.6;">
+    Dev I test writers love Governor Limits questions. Don't just memorize the limits—understand WHY they exist. Build a DML trigger, intentionally trigger a Governor Limit exception, and feel it fail. That hands-on failure teaches you more than flashcards.
+  </p>
+</div>
+</body>
+</html>

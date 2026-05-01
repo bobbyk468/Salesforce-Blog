@@ -1,0 +1,36 @@
+# Credentials and auth tokens — NEVER commit these
+credentials.json
+token.json
+blogger_token.json
+gsc_token.json
+indexing_token.json
+tbp_token_p6.json
+tbp_token_p7.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+
+# Backup directories (large, redundant)
+generated-pages.backup-*/
+generated-pages-restructured/
+generated-pages.backup-20260420-120737/
+generated-pages.backup-before-*/
+
+# Large archive files
+*.zip
+Takeout/
+
+# Logs
+*.log
+retry_session.log
+retry_session_2.log
+upload_session.log
+blogger_upload.log
+
+# OS files
+.DS_Store

@@ -1,0 +1,581 @@
+{
+  "pages": [
+    {
+      "id": "6801182016861269117",
+      "title": "llms.txt \u2014 Salesforce Certifications Guide | AI Resource Index",
+      "url": "https://salesforcesamples.blogspot.com/p/llmstxt-salesforce-certifications-guide.html"
+    }
+  ],
+  "posts": [
+    {
+      "id": "6613572262654180213",
+      "title": "Salesforce OmniStudio Developer Exam Guide 2026 (Plat-Dev-210) | Domains & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-omnistudio-developer-exam.html"
+    },
+    {
+      "id": "8607733902322242990",
+      "title": "Salesforce Sales Cloud Consultant Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-sales-cloud-consultant-exam.html"
+    },
+    {
+      "id": "3147633194117272073",
+      "title": "Salesforce Platform Strategy Designer Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-platform-strategy-designer.html"
+    },
+    {
+      "id": "2946092074616171775",
+      "title": "Salesforce MuleSoft Hyperautomation Developer Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-mulesoft-hyperautomation.html"
+    },
+    {
+      "id": "3606123443812901836",
+      "title": "Salesforce Industry & Data Cloud Certifications 2026 \u2013 Complete Guide",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-industry-data-cloud.html"
+    },
+    {
+      "id": "3815062721549249357",
+      "title": "Salesforce MuleSoft Developer II Exam Guide 2026 (Mule-Dev-301) | APIs, Security & DevOps",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-mulesoft-developer-ii-exam.html"
+    },
+    {
+      "id": "1863779003673276240",
+      "title": "Salesforce Marketing Cloud Account Engagement Specialist Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-marketing-cloud-account_0428349629.html"
+    },
+    {
+      "id": "8022986752257884460",
+      "title": "Salesforce Marketing Cloud Account Engagement Consultant Exam Guide 2025: Practice Questions & Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-marketing-cloud-account.html"
+    },
+    {
+      "id": "5176418793631865204",
+      "title": "Salesforce Marketer Certifications 2026 | All 7 Marketing Credentials",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-marketer-certifications-2025.html"
+    },
+    {
+      "id": "2415688183584858589",
+      "title": "Salesforce CPQ Specialist Exam Guide 2026 | Domains, Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-cpq-specialist-exam-guide.html"
+    },
+    {
+      "id": "6608865986088399104",
+      "title": "Salesforce Identity &amp; Access Management Architect Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-identity-access-management.html"
+    },
+    {
+      "id": "5243730429563700807",
+      "title": "Salesforce Contact Center Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-contact-center-accredited.html"
+    },
+    {
+      "id": "3024264662492552092",
+      "title": "Salesforce Consumer Goods Cloud Trade Promotion Management AP Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-consumer-goods-cloud-trade.html"
+    },
+    {
+      "id": "5522756855665811358",
+      "title": "Salesforce Consumer Goods Cloud Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-consumer-goods-cloud.html"
+    },
+    {
+      "id": "4407362804136354994",
+      "title": "Salesforce Certified Platform Data Architect Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-platform-data.html"
+    },
+    {
+      "id": "3905407470272925910",
+      "title": "Salesforce Certified Data Cloud Consultant Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-data-cloud.html"
+    },
+    {
+      "id": "6489005285652539071",
+      "title": "Salesforce Certified CRM Analytics and Einstein Discovery Consultant Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-crm-analytics-and.html"
+    },
+    {
+      "id": "2108516161975674122",
+      "title": "Salesforce Certified Business Analyst Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-business-analyst.html"
+    },
+    {
+      "id": "4685729264733492333",
+      "title": "Salesforce Certified Account Engagement (Pardot) Consultant Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-account-engagement.html"
+    },
+    {
+      "id": "1193365368754480374",
+      "title": "Advanced Salesforce Certifications Guide 2026 \u2013 Winter '26 Expert Track",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/advanced-salesforce-certifications.html"
+    },
+    {
+      "id": "317995390131749621",
+      "title": "Salesforce Architect Certification Paths 2026 \u2013 Which Track to Pursue First",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-architect-certifications_097757344.html"
+    },
+    {
+      "id": "5777810028292511345",
+      "title": "Salesforce Advanced Administrator Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-advanced-administrator-exam.html"
+    },
+    {
+      "id": "7230250386037358204",
+      "title": "Salesforce Administrator Certifications Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-administrator-certifications_01626311000.html"
+    },
+    {
+      "id": "4262143577650094717",
+      "title": "Salesforce Marketing Cloud Administrator Exam Guide 2026 | Domains & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/marketing-cloud-administrator-exam.html"
+    },
+    {
+      "id": "7706651865309334691",
+      "title": "Free Salesforce Certifications 2026 \u2013 Complete Guide to No-Cost Entry-Level Exams",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/free-salesforce-certifications-2025-no.html"
+    },
+    {
+      "id": "8527114969170342380",
+      "title": "Salesforce Certification Guide 2026 \u2013 Comprehensive Study Resources & Practice Exams",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certification-guide-2025.html"
+    },
+    {
+      "id": "2524027714493229216",
+      "title": "Salesforce Administrator Certifications 2026 | All 11 Admin Credentials",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-administrator-certifications.html"
+    },
+    {
+      "id": "7655208955963185445",
+      "title": "MuleSoft Integration Foundations Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/mulesoft-integration-foundations-exam.html"
+    },
+    {
+      "id": "5482692641016539667",
+      "title": "Financial Services Cloud Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/financial-services-cloud-accredited.html"
+    },
+    {
+      "id": "6218542506880072652",
+      "title": "Salesforce Specialized Cloud Certifications 2026 \u2013 Complete Guide",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-specialized-cloud.html"
+    },
+    {
+      "id": "248528944356608287",
+      "title": "Salesforce Slack Consultant Exam Guide 2026 | Domains, Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-slack-consultant-exam-guide.html"
+    },
+    {
+      "id": "1091984658019558390",
+      "title": "Salesforce Slack Administrator Exam Guide 2026 | Domains, Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/slack-administrator-exam-guide-2025.html"
+    },
+    {
+      "id": "4958928701146343608",
+      "title": "Salesforce Platform Foundations Exam Guide 2026 | Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-platform-foundations-exam.html"
+    },
+    {
+      "id": "5419842979846657540",
+      "title": "Salesforce Platform Developer Exam Guide 2026 | Syllabus, Domains & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-platform-developer-exam.html"
+    },
+    {
+      "id": "1749231610973314774",
+      "title": "Salesforce Platform Developer I Exam Guide 2026 | Domains, Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-platform-developer-i-exam.html"
+    },
+    {
+      "id": "6722881182262973472",
+      "title": "Salesforce Platform Developer II Exam Guide 2026 (PDII) | Domains & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-platform-developer-ii-exam.html"
+    },
+    {
+      "id": "5814717216797102272",
+      "title": "Salesforce Sharing &amp; Visibility Architect Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-sharing-visibility-architect.html"
+    },
+    {
+      "id": "460577390237547946",
+      "title": "Salesforce Service Cloud Consultant Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-service-cloud-consultant.html"
+    },
+    {
+      "id": "2076948721106767855",
+      "title": "Salesforce Marketing Cloud Engagement Administrator Exam Guide 2026 | Objectives & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-marketing-cloud-engagement.html"
+    },
+    {
+      "id": "2356368024738072700",
+      "title": "Salesforce Platform App Builder Exam Guide 2026 | Syllabus & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-platform-app-builder-exam.html"
+    },
+    {
+      "id": "7986256419158516167",
+      "title": "Salesforce Marketing Cloud Engagement Developer Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-marketing-cloud-engagement_01741095849.html"
+    },
+    {
+      "id": "765727699012449554",
+      "title": "Salesforce Marketing Cloud Email Specialist Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-marketing-cloud-email.html"
+    },
+    {
+      "id": "1590542092998334761",
+      "title": "Salesforce JavaScript & Specialized Developer Certifications 2026 \u2013 Complete Guide",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-javascript-specialized.html"
+    },
+    {
+      "id": "4713659893781995136",
+      "title": "Salesforce Marketing Cloud Email Specialist Exam Guide 2026 | Domains & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/marketing-cloud-email-specialist-exam.html"
+    },
+    {
+      "id": "797725130312937498",
+      "title": "Salesforce Marketing Cloud Developer Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-marketing-cloud-developer.html"
+    },
+    {
+      "id": "8336985626101373148",
+      "title": "Salesforce Manufacturing Cloud Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-manufacturing-cloud.html"
+    },
+    {
+      "id": "6947508856543065430",
+      "title": "Salesforce Loyalty Management Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-loyalty-management.html"
+    },
+    {
+      "id": "2812898833000518334",
+      "title": "Salesforce Education & Nonprofit Cloud Certifications 2026 | Exam Guide",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-education-nonprofit-cloud.html"
+    },
+    {
+      "id": "8206260214217235873",
+      "title": "Salesforce JavaScript Developer I Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-javascript-developer-i-exam.html"
+    },
+    {
+      "id": "2274148387712867918",
+      "title": "Salesforce Integration Architect Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-integration-architect-exam.html"
+    },
+    {
+      "id": "7585445448408880245",
+      "title": "Salesforce Development Lifecycle &amp; Deployment Architect Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-development-lifecycle.html"
+    },
+    {
+      "id": "8335821057826926696",
+      "title": "Salesforce Developer Certifications Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-developer-certifications_01869166006.html"
+    },
+    {
+      "id": "4234233293728808992",
+      "title": "Sales Cloud vs Service Cloud Consultant Certification 2026 \u2013 Full Comparison",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/sales-cloud-vs-service-cloud-consultant.html"
+    },
+    {
+      "id": "1031008190782592350",
+      "title": "Salesforce Developer Certifications 2026 | All 15 Developer Credentials",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-developer-certifications.html"
+    },
+    {
+      "id": "2452918238509659011",
+      "title": "Salesforce Designer Certifications 2026 | Platform Strategy & UX Designer",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-designer-certifications-2025.html"
+    },
+    {
+      "id": "3547217661636263393",
+      "title": "Salesforce Consultant Certifications 2026 | All 33 Consultant Credentials",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-consultant-certifications.html"
+    },
+    {
+      "id": "6582078706948644261",
+      "title": "Salesforce Communications Cloud Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-communications-cloud.html"
+    },
+    {
+      "id": "5695919855068521985",
+      "title": "Salesforce Marketing Cloud Engagement Consultant Exam Guide 2026 | Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/marketing-cloud-engagement-consultant.html"
+    },
+    {
+      "id": "6588841864958087618",
+      "title": "Salesforce Certified Slack Developer Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-slack-developer.html"
+    },
+    {
+      "id": "568352519290519484",
+      "title": "Salesforce Certified Revenue Cloud Consultant Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-revenue-cloud.html"
+    },
+    {
+      "id": "5186953189198544267",
+      "title": "Salesforce Certified Industries CPQ Developer Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-industries-cpq.html"
+    },
+    {
+      "id": "6595864395972149444",
+      "title": "Salesforce Certified Field Service Consultant Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-field-service.html"
+    },
+    {
+      "id": "752626189679170960",
+      "title": "Salesforce Certification Prerequisites & Career Pathways 2026 \u2013 Complete Guide",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certification-prerequisites.html"
+    },
+    {
+      "id": "4068785566685858133",
+      "title": "Salesforce Certified Experience Cloud Consultant Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-experience-cloud.html"
+    },
+    {
+      "id": "471416189441693166",
+      "title": "Salesforce Certified Education Cloud Consultant Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-certified-education-cloud.html"
+    },
+    {
+      "id": "5989034190940703837",
+      "title": "Salesforce B2C Solution Architect Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-b2c-solution-architect-exam.html"
+    },
+    {
+      "id": "884851521177394198",
+      "title": "Salesforce B2C Commerce Developer Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-b2c-commerce-developer-exam.html"
+    },
+    {
+      "id": "5417988818367522189",
+      "title": "Salesforce AI Associate Exam Guide 2026 | Domains, Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-ai-associate-exam-guide-2025.html"
+    },
+    {
+      "id": "1069173791412779019",
+      "title": "Salesforce AI Specialist Exam Guide 2026 | Einstein AI, Domains & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-ai-specialist-exam-guide.html"
+    },
+    {
+      "id": "8875690092029954506",
+      "title": "Salesforce B2C Commerce Cloud Developer Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-b2c-commerce-cloud-developer.html"
+    },
+    {
+      "id": "4170799208355221505",
+      "title": "Salesforce B2C Commerce Architect Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-b2c-commerce-architect-exam.html"
+    },
+    {
+      "id": "2078267977269186477",
+      "title": "Salesforce Architect Certifications 2026 | All 16 Architect Credentials",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-architect-certifications.html"
+    },
+    {
+      "id": "2066680239965380990",
+      "title": "Salesforce AI Specialist &amp; Agentforce Certification Guide \u2013 Winter '26 Exam Guide 2025: Practice Questions & Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-ai-specialist-agentforce.html"
+    },
+    {
+      "id": "2842258009455631144",
+      "title": "Salesforce Sales Professional Exam Guide 2026 | Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/sales-professional-exam-guide-2025.html"
+    },
+    {
+      "id": "1006742814137566061",
+      "title": "Salesforce Agentforce Specialist Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-agentforce-specialist-exam.html"
+    },
+    {
+      "id": "1565563131655077306",
+      "title": "Salesforce Accredited Professional Credentials 2026 | All 23 AP Credentials",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-accredited-professional.html"
+    },
+    {
+      "id": "8368050812894578764",
+      "title": "Public Sector Solutions Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/public-sector-solutions-accredited.html"
+    },
+    {
+      "id": "3922811156827146323",
+      "title": "Process Automation Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/process-automation-accredited.html"
+    },
+    {
+      "id": "2998983574854219095",
+      "title": "Salesforce Platform App Builder Exam Guide 2026 (CRT-402) | Domains & Practice Questions",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/platform-app-builder-exam-guide-2025.html"
+    },
+    {
+      "id": "59442471851818758",
+      "title": "Media Cloud Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/media-cloud-accredited-professional.html"
+    },
+    {
+      "id": "574415098476197484",
+      "title": "Marketing Cloud Personalization Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/marketing-cloud-personalization.html"
+    },
+    {
+      "id": "7173370631307980886",
+      "title": "Marketing Cloud Intelligence Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/marketing-cloud-intelligence-accredited.html"
+    },
+    {
+      "id": "8535702752159892044",
+      "title": "Complete Salesforce Certification Roadmap 2026 \u2013 Master Guide to All 85 Certifications",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/complete-salesforce-certification.html"
+    },
+    {
+      "id": "4010297332420118645",
+      "title": "Salesforce CPQ Specialist Exam Guide 2026 | Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/cpq-specialist-exam-guide-2025-practice.html"
+    },
+    {
+      "id": "8403257097187077231",
+      "title": "Marketing Cloud Engagement Foundations Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/marketing-cloud-engagement-foundations.html"
+    },
+    {
+      "id": "3566860732265706463",
+      "title": "Marketing Cloud Advanced Cross-Channel Accredited Professional Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/marketing-cloud-advanced-cross-channel.html"
+    },
+    {
+      "id": "645269464535580043",
+      "title": "Energy and Utilities Cloud Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/energy-and-utilities-cloud-accredited.html"
+    },
+    {
+      "id": "8181797437366678860",
+      "title": "CPQ and Billing Consultant Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/cpq-and-billing-consultant-accredited.html"
+    },
+    {
+      "id": "3600517472016601172",
+      "title": "Salesforce AI Specialist Exam Guide 2026 | Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/ai-specialist-exam-guide-2025-practice.html"
+    },
+    {
+      "id": "603136176164512400",
+      "title": "Salesforce Business Analyst Exam Guide 2026 | Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-business-analyst-exam-guide.html"
+    },
+    {
+      "id": "3818129847085227027",
+      "title": "Salesforce Administrator Exam Guide 2026 | Practice Questions & Study Tips",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-administrator-exam-guide.html"
+    },
+    {
+      "id": "7901817868865883857",
+      "title": "B2B Commerce for Developers Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/b2b-commerce-for-developers-accredited.html"
+    },
+    {
+      "id": "5846540538325822626",
+      "title": "B2B Commerce for Administrators Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/b2b-commerce-for-administrators.html"
+    },
+    {
+      "id": "1609300393219903158",
+      "title": "Advanced Field Service Accredited Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/advanced-field-service-accredited.html"
+    },
+    {
+      "id": "4122308801877675153",
+      "title": "Salesforce Business Analyst Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/business-analyst-certification-2025.html"
+    },
+    {
+      "id": "309874059545219274",
+      "title": "Complete Salesforce Certification Roadmap 2025 \u2013 Master Guide to All 87 Certifications",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-advanced-certification-guide.html"
+    },
+    {
+      "id": "3716900037012059510",
+      "title": "Salesforce Sales Certifications 2025: Career Paths, ROI & Which to Pursue First",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/complete-salesforce-certification.html"
+    },
+    {
+      "id": "468047451942346849",
+      "title": "Salesforce Education &amp; Nonprofit Cloud Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-education-nonprofit-cloud.html"
+    },
+    {
+      "id": "4972369109411364168",
+      "title": "Salesforce Strategy &amp; Business Analyst Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-strategy-business-analyst.html"
+    },
+    {
+      "id": "4212001603342881922",
+      "title": "Salesforce JavaScript &amp; Specialized Developer Certifications Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-javascript-specialized.html"
+    },
+    {
+      "id": "5827827071329983535",
+      "title": "Salesforce Platform Developer II Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-developer-certifications.html"
+    },
+    {
+      "id": "5697372953702832463",
+      "title": "Salesforce Specialized Cloud Certifications Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-specialized-cloud.html"
+    },
+    {
+      "id": "2801229370760047892",
+      "title": "Salesforce Administrator Certifications Path 2025: All Admin Certs & Career Roadmap",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-administrator-certifications.html"
+    },
+    {
+      "id": "7922957830389083353",
+      "title": "Salesforce Certification Prerequisites &amp; Career Pathways \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-certification-prerequisites.html"
+    },
+    {
+      "id": "6650398960330042056",
+      "title": "Free Salesforce Certifications 2025 \u2013 No-Cost Entry-Level Exam Guide",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/free-salesforce-certifications-2025.html"
+    },
+    {
+      "id": "4064358397284187469",
+      "title": "Salesforce Associate &amp; Foundations Certifications 2025 \u2013 Entry-Level Exam Guide",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-associate-foundations.html"
+    },
+    {
+      "id": "653252418108997438",
+      "title": "Salesforce Sales Professional Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-sales-professional.html"
+    },
+    {
+      "id": "3475563550059405971",
+      "title": "Salesforce UX Designer Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-ux-designer-certification.html"
+    },
+    {
+      "id": "7683648307207175769",
+      "title": "Marketing Cloud Email Specialist Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-marketing-cloud.html"
+    },
+    {
+      "id": "3948869668225459181",
+      "title": "Salesforce Developer Certifications 2025: PDI vs PDII vs JS Dev \u2013 Which to Get First?",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-consultant-certifications.html"
+    },
+    {
+      "id": "127617050122128990",
+      "title": "Which Salesforce Architect Certification Should You Get First? Complete Comparison 2025",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/which-salesforce-architect.html"
+    },
+    {
+      "id": "5795427848284011840",
+      "title": "Salesforce Platform Developer I Certification Exam Guide \u2013 Winter '26",
+      "url": "http://salesforcesamples.blogspot.com/2025/11/salesforce-platform-developer-i.html"
+    },
+    {
+      "id": "3114426614729273785",
+      "title": "Salesforce Architect Certification Paths \u2013 Which Track to Pursue First \u2013 2025 Complete Guide",
+      "url": "http://salesforcesamples.blogspot.com/2026/03/salesforce-architect-certification.html"
+    },
+    {
+      "id": "4325208367253429460",
+      "title": "Salesforce Certification Guide 2025 \u2013 Comprehensive Study Resources &amp; Practice Exams",
+      "url": "http://salesforcesamples.blogspot.com/2015/07/div-webkit-touch-callout-none-webkit.html"
+    }
+  ]
+}

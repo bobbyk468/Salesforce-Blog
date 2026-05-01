@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Block Blogger admin and system paths
+Disallow: /blogger-admin/
+Disallow: /admin/
+Disallow: /feeds/
+Disallow: /feed.xml
+Disallow: /search/
+Disallow: /search?
+Disallow: /?m=1
+Disallow: /?q=
+
+# Sitemap
+Sitemap: https://salesforcesamples.blogspot.com/sitemap.xml

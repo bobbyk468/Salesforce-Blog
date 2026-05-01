@@ -1,0 +1,347 @@
+{
+  "total": 68,
+  "generated_at": "2026-04-21",
+  "instructions": "Add all entries to Blogger Settings \u2192 Errors and redirects \u2192 Custom redirects (mark as Permanent/301)",
+  "redirects": [
+    {
+      "from": "/2026/04/energy-and-utilities-cloud-accredited_01476408508.html",
+      "to": "/2026/04/energy-and-utilities-cloud-accredited.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-mulesoft-developer-ii_01177450966.html",
+      "to": "/2026/04/salesforce-mulesoft-developer-ii.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-certified-nonprofit-success_0331284596.html",
+      "to": "/2026/04/salesforce-certified-nonprofit-success.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-slack-consultant_01638536170.html",
+      "to": "/2026/04/salesforce-slack-consultant.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-platform-app-builder_02133027066.html",
+      "to": "/2026/04/salesforce-platform-app-builder.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-mulesoft-hyperautomation_01474895770.html",
+      "to": "/2026/04/salesforce-mulesoft-hyperautomation.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-marketing-cloud-developer_01074124292.html",
+      "to": "/2026/04/salesforce-marketing-cloud-developer.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-advanced-administrator_01629987434.html",
+      "to": "/2026/04/salesforce-advanced-administrator.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-certified-industries-cpq_01575642630.html",
+      "to": "/2026/04/salesforce-certified-industries-cpq.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-administrator-certification_01497251454.html",
+      "to": "/2026/04/salesforce-administrator-certification.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-architect-certification_0336289348.html",
+      "to": "/2026/04/salesforce-architect-certification.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-certification-prerequisites_0399751587.html",
+      "to": "/2026/04/salesforce-certification-prerequisites.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/b2b-commerce-for-administrators_01476127676.html",
+      "to": "/2026/04/b2b-commerce-for-administrators.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-marketing-cloud-account_01104643211.html",
+      "to": "/2026/04/salesforce-marketing-cloud-account.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-certified-omnistudio_01525686684.html",
+      "to": "/2026/04/salesforce-certified-omnistudio.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-javascript-developer-i_02103725146.html",
+      "to": "/2026/04/salesforce-javascript-developer-i.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-marketing-cloud-engagement_01395526628.html",
+      "to": "/2026/04/salesforce-marketing-cloud-engagement.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/platform-app-builder-certification-exam_0214125437.html",
+      "to": "/2026/04/platform-app-builder-certification-exam.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/cpq-specialist-certification-exam-guide_0473566662.html",
+      "to": "/2026/04/cpq-specialist-certification-exam-guide.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-consumer-goods-cloud-trade_01197040933.html",
+      "to": "/2026/04/salesforce-consumer-goods-cloud-trade.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-certified-business-analyst_01275905237.html",
+      "to": "/2026/04/salesforce-certified-business-analyst.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-heroku-developer-accredited_01081462593.html",
+      "to": "/2026/04/salesforce-heroku-developer-accredited.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/cpq-and-billing-consultant-accredited_0708491271.html",
+      "to": "/2026/04/cpq-and-billing-consultant-accredited.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/marketing-cloud-personalization_0208423528.html",
+      "to": "/2026/04/marketing-cloud-personalization.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-omnistudio-developer_02048289559.html",
+      "to": "/2026/04/salesforce-omnistudio-developer.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/order-management-administrator_01621451644.html",
+      "to": "/2026/04/order-management-administrator.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-heroku-architect_0500037439.html",
+      "to": "/2026/04/salesforce-heroku-architect.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/marketing-cloud-engagement-consultant_098040052.html",
+      "to": "/2026/04/marketing-cloud-engagement-consultant.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-consumer-goods-cloud_01603452260.html",
+      "to": "/2026/04/salesforce-consumer-goods-cloud.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/net-zero-cloud-accredited-professional_01254996547.html",
+      "to": "/2026/04/net-zero-cloud-accredited-professional.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-identity-access-management_0357065443.html",
+      "to": "/2026/04/salesforce-identity-access-management.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/ai-specialist-certification-exam-guide_01791385664.html",
+      "to": "/2026/04/ai-specialist-certification-exam-guide.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/sales-cloud-vs-service-cloud-consultant_01866809069.html",
+      "to": "/2026/04/sales-cloud-vs-service-cloud-consultant.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/b2b-commerce-for-developers-accredited_0317803617.html",
+      "to": "/2026/04/b2b-commerce-for-developers-accredited.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/advanced-field-service-accredited_01067002324.html",
+      "to": "/2026/04/advanced-field-service-accredited.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/financial-services-cloud-accredited_0512242205.html",
+      "to": "/2026/04/financial-services-cloud-accredited.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/advanced-salesforce-certifications_01335398493.html",
+      "to": "/2026/04/advanced-salesforce-certifications.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-agentforce-specialist_05533702.html",
+      "to": "/2026/04/salesforce-agentforce-specialist.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/free-salesforce-certifications-2025-no_01293892034.html",
+      "to": "/2026/04/free-salesforce-certifications-2025-no.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-architect-certifications_0538886803.html",
+      "to": "/2026/04/salesforce-architect-certifications.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-certified-nonprofit-cloud_01920026483.html",
+      "to": "/2026/04/salesforce-certified-nonprofit-cloud.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/mulesoft-integration-foundations_01419128697.html",
+      "to": "/2026/04/mulesoft-integration-foundations.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-certified-account-engagement_0100808454.html",
+      "to": "/2026/04/salesforce-certified-account-engagement.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-integration-architect_01781928865.html",
+      "to": "/2026/04/salesforce-integration-architect.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/order-management-developer-accredited_01289342131.html",
+      "to": "/2026/04/order-management-developer-accredited.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-consultant-certifications_01080782964.html",
+      "to": "/2026/04/salesforce-consultant-certifications.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-ai-associate-certification_01934050335.html",
+      "to": "/2026/04/salesforce-ai-associate-certification.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-certified-crm-analytics-and_01373422761.html",
+      "to": "/2026/04/salesforce-certified-crm-analytics-and.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-strategy-business-analyst_0848133624.html",
+      "to": "/2026/04/salesforce-strategy-business-analyst.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-specialized-cloud_01031262748.html",
+      "to": "/2026/04/salesforce-specialized-cloud.html",
+      "note": "swapped"
+    },
+    {
+      "from": "/2026/04/salesforce-ux-designer-certification_01540636108.html",
+      "to": "/2026/04/salesforce-ux-designer-certification_02069968005.html",
+      "note": "ux-designer-dupe"
+    },
+    {
+      "from": "/2026/04/salesforce-marketing-cloud-engagement_0414434787.html",
+      "to": "/2026/04/salesforce-marketing-cloud-engagement.html",
+      "note": "mce-dupe"
+    },
+    {
+      "from": "/2026/04/salesforce-administrator-certifications_0819872810.html",
+      "to": "/2026/04/salesforce-administrator-certifications.html",
+      "note": "admin-dupe"
+    },
+    {
+      "from": "/2026/04/salesforce-business-analyst_0388262076.html",
+      "to": "/2026/04/salesforce-business-analyst_0442521702.html",
+      "note": "ba-dupe"
+    },
+    {
+      "from": "/2026/04/salesforce-javascript-developer-i_01792884731.html",
+      "to": "/2026/04/salesforce-javascript-developer-i.html",
+      "note": "js-dev-dupe"
+    },
+    {
+      "from": "/2026/04/salesforce-developer-certifications_01444985933.html",
+      "to": "/2026/04/salesforce-developer-certifications.html",
+      "note": "dev-cert-dupe"
+    },
+    {
+      "from": "/p/salesforce-certification-failed-retake_0619880221.html",
+      "to": "/p/salesforce-certification-failed-retake_0289124627.html",
+      "note": "retake-page-dupe"
+    },
+    {
+      "from": "/p/how-long-does-it-take-to-get-salesforce_01460830773.html",
+      "to": "/p/how-long-does-it-take-to-get-salesforce_0919322912.html",
+      "note": "how-long-page-dupe"
+    },
+    {
+      "from": "/p/which-salesforce-certification-should-i_02073277306.html",
+      "to": "/p/which-salesforce-certification-should-i_0219350101.html",
+      "note": "which-cert-page-dupe"
+    },
+    {
+      "from": "/2025/11/marketing-cloud-administrator.html",
+      "to": "/2026/04/marketing-cloud-administrator.html",
+      "note": "old-2025"
+    },
+    {
+      "from": "/2025/11/ai-specialist-certification-2025.html",
+      "to": "/2026/04/ai-specialist-certification-exam-guide.html",
+      "note": "old-2025"
+    },
+    {
+      "from": "/2025/11/cpq-specialist-certification-2025.html",
+      "to": "/2026/04/cpq-specialist-certification-exam-guide.html",
+      "note": "old-2025"
+    },
+    {
+      "from": "/2025/11/platform-app-builder-certification-2025.html",
+      "to": "/2026/04/platform-app-builder-certification-exam.html",
+      "note": "old-2025"
+    },
+    {
+      "from": "/2025/11/salesforce-industry-data-cloud.html",
+      "to": "/2026/04/salesforce-certified-data-cloud.html",
+      "note": "old-2025"
+    },
+    {
+      "from": "/2025/11/salesforce-ai-data-analytics.html",
+      "to": "/2026/04/salesforce-agentforce-specialist.html",
+      "note": "old-2025"
+    },
+    {
+      "from": "/2025/11/salesforce-architect-certifications.html",
+      "to": "/2026/04/salesforce-architect-certifications.html",
+      "note": "old-2025"
+    },
+    {
+      "from": "/2025/11/salesforce-marketing-cloud-cpq.html",
+      "to": "/2026/04/marketing-cloud-email-specialist.html",
+      "note": "old-2025"
+    },
+    {
+      "from": "/2025/11/complete-salesforce-administrator.html",
+      "to": "/2026/04/salesforce-administrator-certification.html",
+      "note": "old-2025"
+    }
+  ]
+}
